@@ -10,6 +10,10 @@ on:
         description: release tag for the rendered parts
         required: true
         default: out-ep2-preview
+      frames:
+        description: 'frame range a-b for a test, or all'
+        required: true
+        default: all
       crf:
         description: h264 crf (lower = better)
         required: true
@@ -47,16 +51,21 @@ jobs:
           for f in /tmp/a/*.tar; do tar -xf "$f" -C public; rm "$f"; done
           du -sh public
       - name: render
+        env:
+          FR: ${{ inputs.frames }}
         run: |
           npx remotion browser ensure
           TOTAL=$(npx remotion compositions src/farm.tsx 2>/dev/null | awk -v c="${{ inputs.comp }}" '$1==c {print $4}')
           echo "total frames $TOTAL"
           mkdir -p out
           if [ "${{ matrix.idx }}" = "audio" ]; then
-            npx remotion render src/farm.tsx "${{ inputs.comp }}" out/audio.wav --codec=wav --log=error
+            AF=""; if [ "${{ inputs.frames }}" != "all" ]; then AF="--frames=${{ inputs.frames }}"; fi
+            npx remotion render src/farm.tsx "${{ inputs.comp }}" out/audio.wav --codec=wav $AF --log=error
             gh release upload "${{ inputs.out_tag }}" out/audio.wav --clobber
           else
-            I=${{ matrix.idx }}; A=$(( TOTAL * I / CHUNKS )); B=$(( TOTAL * (I + 1) / CHUNKS - 1 ))
+            S=0; N=$TOTAL
+            if [ "${{ inputs.frames }}" != "all" ]; then S=${FR%-*}; N=$(( ${FR#*-} - S + 1 )); fi
+            I=${{ matrix.idx }}; A=$(( S + N * I / CHUNKS )); B=$(( S + N * (I + 1) / CHUNKS - 1 ))
             P=$(printf 'part_%02d.mp4' $I)
             echo "frames $A-$B -> $P"
             npx remotion render src/farm.tsx "${{ inputs.comp }}" "out/$P" --frames=$A-$B --muted --crf=${{ inputs.crf }} --concurrency=100% --log=error
