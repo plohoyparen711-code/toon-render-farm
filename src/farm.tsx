@@ -1,0 +1,12 @@
+// Рендер-ферма: только композиции эпизодов Ice Age, которые рендерим на GitHub Actions.
+import React from 'react';
+import {Composition, registerRoot} from 'remotion';
+import {Ep2New, EP2N_SEC} from './iceage/Ep2New';
+
+const FarmRoot: React.FC = () => (
+  <>
+    <Composition id="Ep2New30" component={Ep2New} durationInFrames={Math.round(EP2N_SEC * 30)} fps={30} width={1280} height={720} />
+    <Composition id="Ep2New60" component={Ep2New} durationInFrames={Math.round(EP2N_SEC * 60)} fps={60} width={2560} height={1440} />
+  </>
+);
+registerRoot(FarmRoot);

@@ -1,0 +1,2351 @@
+[
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 1,
+  "text": "Picture this.",
+  "start": 0.0,
+  "end": 0.83,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 2,
+  "text": "It's a warm evening, about twenty thousand years ago.",
+  "start": 1.68,
+  "end": 5.04,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 3,
+  "text": "You're standing at the edge of a shallow pool.",
+  "start": 5.34,
+  "end": 7.52,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 4,
+  "text": "The water looks dark and still, and around it the ground is soft, shiny and black in places.",
+  "start": 7.82,
+  "end": 14.57,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 5,
+  "text": "A young bison wades in to drink.",
+  "start": 14.87,
+  "end": 16.89,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 6,
+  "text": "A few steps later, it stops.",
+  "start": 17.19,
+  "end": 19.27,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 7,
+  "text": "It pulls one leg.",
+  "start": 19.57,
+  "end": 20.84,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 8,
+  "text": "The leg doesn't come out.",
+  "start": 21.39,
+  "end": 22.64,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 9,
+  "text": "It pulls harder, and now two legs are stuck.",
+  "start": 23.19,
+  "end": 26.3,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 10,
+  "text": "The bison starts to bellow.",
+  "start": 26.6,
+  "end": 28.61,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 11,
+  "text": "And somewhere in the tall grass behind you, something hears it.",
+  "start": 29.16,
+  "end": 33.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 12,
+  "text": "You can't see it yet.",
+  "start": 33.39,
+  "end": 34.54,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 13,
+  "text": "But it can see you.",
+  "start": 35.09,
+  "end": 36.51,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 14,
+  "text": "It's heavier than a lion.",
+  "start": 37.06,
+  "end": 38.52,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 15,
+  "text": "Its front legs are as thick as your thighs.",
+  "start": 39.07,
+  "end": 41.6,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 16,
+  "text": "And when it opens its mouth, two curved blades slide into view, each one about as long as a kitchen knife.",
+  "start": 41.9,
+  "end": 48.66,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 17,
+  "text": "This is Smilodon, the saber-toothed cat.",
+  "start": 48.96,
+  "end": 52.37,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 18,
+  "text": "And the pool you're standing next to is still there today.",
+  "start": 52.67,
+  "end": 55.79,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 19,
+  "text": "It sits right in the middle of Los Angeles, on Wilshire Boulevard, between a museum, a park and the office towers.",
+  "start": 56.09,
+  "end": 63.02,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 20,
+  "text": "Today it's called the La Brea Tar Pits.",
+  "start": 63.32,
+  "end": 66.18,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 21,
+  "text": "So what was it really like to share the world with this cat?",
+  "start": 66.48,
+  "end": 69.93,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 22,
+  "text": "How big was it, how did it kill, and why are there no saber-toothed cats left?",
+  "start": 70.58,
+  "end": 75.62,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 23,
+  "text": "Let's find out.",
+  "start": 76.27,
+  "end": 77.03,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 24,
+  "text": "And let's start with a simple question.",
+  "start": 77.88,
+  "end": 79.87,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "b",
+  "n": 25,
+  "text": "Where could you have met one?",
+  "start": 80.17,
+  "end": 81.42,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 1,
+  "text": "The answer is: almost anywhere in the Americas.",
+  "start": 82.82,
+  "end": 86.05,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 2,
+  "text": "Smilodon came in three species.",
+  "start": 86.35,
+  "end": 88.65,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 3,
+  "text": "The oldest and smallest, Smilodon gracilis, lived in the eastern United States more than a million years ago.",
+  "start": 89.2,
+  "end": 95.7,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 4,
+  "text": "Then came the two famous ones.",
+  "start": 96.0,
+  "end": 98.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 5,
+  "text": "Smilodon fatalis is the cat of the La Brea Tar Pits.",
+  "start": 98.5,
+  "end": 102.29,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 6,
+  "text": "Its bones have been found from Alberta in Canada, down through California, Texas and Florida, all the way to the tar seeps of Talara in Peru.",
+  "start": 102.59,
+  "end": 112.11,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 7,
+  "text": "Now look at that map again, but this time with today's cities on it.",
+  "start": 112.41,
+  "end": 116.28,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 8,
+  "text": "Los Angeles.",
+  "start": 116.58,
+  "end": 117.61,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 9,
+  "text": "San Diego.",
+  "start": 118.16,
+  "end": 119.26,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 10,
+  "text": "Dallas.",
+  "start": 119.81,
+  "end": 120.5,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 11,
+  "text": "Gainesville in Florida.",
+  "start": 121.05,
+  "end": 122.43,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 12,
+  "text": "Mexico City.",
+  "start": 122.98,
+  "end": 123.98,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 13,
+  "text": "If you live in any of them, a saber-toothed cat once walked through the place where you're sitting right now.",
+  "start": 124.53,
+  "end": 130.73,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 14,
+  "text": "And east of the Andes lived the giant of the family, Smilodon populator.",
+  "start": 131.03,
+  "end": 135.83,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 15,
+  "text": "Its fossils come from Brazil, Argentina and Uruguay, from the grasslands around today's Buenos Aires and Montevideo.",
+  "start": 136.13,
+  "end": 143.92,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 16,
+  "text": "Back then those plains were full of huge prey: giant ground sloths, horses, camel-like animals and armored glyptodonts the size of a small car.",
+  "start": 144.22,
+  "end": 154.74,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "a",
+  "n": 17,
+  "text": "A big menu needs a big predator, and populator was the biggest saber-tooth that ever lived.",
+  "start": 155.04,
+  "end": 161.24,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 1,
+  "text": "So how big are we talking?",
+  "start": 162.64,
+  "end": 164.46,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 2,
+  "text": "We'll get there.",
+  "start": 165.11,
+  "end": 165.85,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 3,
+  "text": "But first, we need to go back to that black pool in Los Angeles, because that's where almost everything we know about Smilodon comes from.",
+  "start": 166.4,
+  "end": 174.22,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 4,
+  "text": "The La Brea Tar Pits aren't really tar.",
+  "start": 174.52,
+  "end": 177.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 5,
+  "text": "They're natural asphalt, crude oil that seeps up from deep underground and thickens in the air.",
+  "start": 177.39,
+  "end": 183.3,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 6,
+  "text": "On a hot day it turns soft and sticky.",
+  "start": 183.6,
+  "end": 186.27,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 7,
+  "text": "Dust and leaves cover it, rain water collects on top, and suddenly it looks like a normal place to drink.",
+  "start": 186.57,
+  "end": 192.85,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 8,
+  "text": "An animal steps in and gets stuck.",
+  "start": 193.15,
+  "end": 195.34,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 9,
+  "text": "A horse, a camel, a young bison like the one in our story.",
+  "start": 195.64,
+  "end": 199.24,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 10,
+  "text": "It struggles and cries for help.",
+  "start": 199.54,
+  "end": 201.46,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 11,
+  "text": "And to a hungry predator, that sound means one thing: dinner that can't run away.",
+  "start": 201.76,
+  "end": 207.02,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 12,
+  "text": "So the predator comes in for an easy meal.",
+  "start": 207.32,
+  "end": 209.83,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 13,
+  "text": "And then the predator gets stuck too.",
+  "start": 210.13,
+  "end": 213.46,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 14,
+  "text": "And its cries bring the next one.",
+  "start": 213.76,
+  "end": 215.67,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 15,
+  "text": "This trap worked again and again for tens of thousands of years.",
+  "start": 215.97,
+  "end": 220.45,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 16,
+  "text": "That's why La Brea is so strange.",
+  "start": 220.75,
+  "end": 222.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 17,
+  "text": "In most fossil sites, plant eaters far outnumber the hunters, just like in nature.",
+  "start": 223.2,
+  "end": 228.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 18,
+  "text": "At La Brea, it's the other way around.",
+  "start": 228.4,
+  "end": 230.53,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 19,
+  "text": "The pits are full of meat eaters.",
+  "start": 230.83,
+  "end": 233.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 20,
+  "text": "The most common is the dire wolf.",
+  "start": 233.39,
+  "end": 235.85,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 21,
+  "text": "And in second place is our cat.",
+  "start": 236.15,
+  "end": 238.16,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 22,
+  "text": "Scientists have pulled more than one hundred sixty six thousand Smilodon bones out of La Brea.",
+  "start": 238.46,
+  "end": 244.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 23,
+  "text": "That's an estimated three thousand individual cats.",
+  "start": 244.4,
+  "end": 247.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 24,
+  "text": "No other extinct cat on Earth is known this well.",
+  "start": 248.2,
+  "end": 251.4,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 25,
+  "text": "We have kittens, teenagers, old cats, healthy cats and badly injured cats.",
+  "start": 251.7,
+  "end": 257.33,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "b",
+  "n": 26,
+  "text": "And those injured cats will become very important later in this story.",
+  "start": 257.63,
+  "end": 261.71,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 1,
+  "text": "But first, let's measure one.",
+  "start": 263.11,
+  "end": 265.0,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 2,
+  "text": "Smilodon fatalis was about the size of a modern lion, or a little heavier, at roughly one hundred sixty to two hundred eighty kilos.",
+  "start": 265.85,
+  "end": 273.82,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 3,
+  "text": "But it was built differently.",
+  "start": 274.12,
+  "end": 275.52,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 4,
+  "text": "A lion is long, light and made for a chase.",
+  "start": 276.07,
+  "end": 279.42,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 5,
+  "text": "Smilodon was short and stocky, like a bear with a cat's head.",
+  "start": 279.72,
+  "end": 283.76,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 6,
+  "text": "It had a short bobbed tail, a massive neck, and front legs so muscular that scientists compare them to a bodybuilder's arms.",
+  "start": 284.06,
+  "end": 291.85,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 7,
+  "text": "Its big cousin in South America was even more extreme.",
+  "start": 292.15,
+  "end": 296.16,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 8,
+  "text": "Estimates for Smilodon populator go from about two hundred twenty to more than four hundred kilos.",
+  "start": 296.46,
+  "end": 302.48,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 9,
+  "text": "At the top of that range, it weighed about as much as five adult men, and stood around one point two meters at the shoulder.",
+  "start": 302.78,
+  "end": 309.51,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 10,
+  "text": "Now stand next to it.",
+  "start": 309.81,
+  "end": 311.34,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 11,
+  "text": "Your head would be roughly level with its head.",
+  "start": 312.19,
+  "end": 314.51,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 12,
+  "text": "But you'd weigh maybe a fifth of what it weighed.",
+  "start": 314.81,
+  "end": 317.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 13,
+  "text": "And it was carrying almost all of that weight in its shoulders and forelegs.",
+  "start": 317.4,
+  "end": 321.37,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 14,
+  "text": "That body tells us how it hunted.",
+  "start": 321.67,
+  "end": 324.03,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 15,
+  "text": "A cat with a short tail and huge forelegs isn't built for long chases.",
+  "start": 324.33,
+  "end": 329.06,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 16,
+  "text": "It's built for ambush.",
+  "start": 329.36,
+  "end": 330.94,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 4,
+  "take": "a",
+  "n": 17,
+  "text": "Wait in the grass, wait behind a tree, then explode out over a short distance, grab the prey and hold it down.",
+  "start": 331.49,
+  "end": 338.68,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 1,
+  "text": "And that's where the famous teeth come in.",
+  "start": 340.08,
+  "end": 342.63,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 2,
+  "text": "The upper canines of Smilodon fatalis stuck out about seventeen to eighteen centimeters, around seven inches.",
+  "start": 342.93,
+  "end": 349.93,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 3,
+  "text": "In populator they were even longer.",
+  "start": 350.23,
+  "end": 352.38,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 4,
+  "text": "They were flat from side to side, like blades, and had fine serrations along the edges, a little like a steak knife.",
+  "start": 352.68,
+  "end": 359.54,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 5,
+  "text": "To use them, Smilodon could open its mouth astonishingly wide.",
+  "start": 359.84,
+  "end": 363.86,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 6,
+  "text": "Some researchers estimate a gape of more than one hundred degrees.",
+  "start": 364.16,
+  "end": 367.63,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 7,
+  "text": "Try it yourself right now.",
+  "start": 367.93,
+  "end": 370.09,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 8,
+  "text": "Open your mouth as wide as you can.",
+  "start": 370.64,
+  "end": 372.7,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 9,
+  "text": "That's maybe forty degrees.",
+  "start": 373.0,
+  "end": 374.71,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 10,
+  "text": "Smilodon could more than double that, so the jaw swung almost completely out of the way of the sabers.",
+  "start": 375.26,
+  "end": 381.48,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 11,
+  "text": "So with weapons like these, it must have had the strongest bite of any cat, right?",
+  "start": 381.78,
+  "end": 386.63,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 12,
+  "text": "No.",
+  "start": 387.28,
+  "end": 387.8,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 13,
+  "text": "And this is the part that surprises almost everyone.",
+  "start": 388.65,
+  "end": 391.37,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 14,
+  "text": "In two thousand seven, a team led by Colin McHenry built a computer model of a Smilodon skull and compared it with a lion's.",
+  "start": 391.67,
+  "end": 399.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 15,
+  "text": "Their result: Smilodon's jaw muscles produced only about one third of the bite force of a lion of the same size.",
+  "start": 400.2,
+  "end": 407.33,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 16,
+  "text": "The most famous predator of the ice age had a weak bite.",
+  "start": 407.63,
+  "end": 411.13,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 17,
+  "text": "Why?",
+  "start": 411.43,
+  "end": 411.93,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 18,
+  "text": "Because the sabers were not built to crush.",
+  "start": 412.78,
+  "end": 415.35,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 19,
+  "text": "They were long, thin and fragile.",
+  "start": 415.65,
+  "end": 417.98,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 20,
+  "text": "If Smilodon bit into a struggling animal and the prey twisted, a saber could snap.",
+  "start": 418.28,
+  "end": 423.32,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 21,
+  "text": "We actually have fossils of broken sabers.",
+  "start": 423.62,
+  "end": 425.98,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 22,
+  "text": "So the cat couldn't afford to bite first and fight later.",
+  "start": 426.28,
+  "end": 430.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 23,
+  "text": "Instead, scientists think it did this.",
+  "start": 430.53,
+  "end": 432.96,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 24,
+  "text": "First, the ambush.",
+  "start": 433.26,
+  "end": 434.77,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 25,
+  "text": "Then those huge forelegs pinned the prey to the ground, and held it so it couldn't move.",
+  "start": 435.62,
+  "end": 440.68,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 26,
+  "text": "Only then did the head come down.",
+  "start": 440.98,
+  "end": 443.07,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 27,
+  "text": "The big neck muscles drove the sabers into the soft throat, cutting the windpipe and big blood vessels.",
+  "start": 443.37,
+  "end": 449.62,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 28,
+  "text": "Death came fast, from blood loss and shock.",
+  "start": 449.92,
+  "end": 452.78,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 29,
+  "text": "So the sabers weren't for wrestling.",
+  "start": 453.08,
+  "end": 454.78,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 30,
+  "text": "They were for one precise, final cut.",
+  "start": 455.08,
+  "end": 458.17,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 31,
+  "text": "All the hard work was done by the arms.",
+  "start": 458.47,
+  "end": 461.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 32,
+  "text": "And that means if a Smilodon ever got hold of you, the first thing you'd feel wouldn't be teeth.",
+  "start": 461.5,
+  "end": 467.21,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "b",
+  "n": 33,
+  "text": "It would be the weight of a two hundred kilo cat pressing you into the dirt.",
+  "start": 467.51,
+  "end": 472.26,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 1,
+  "text": "But here's a question that's harder to answer.",
+  "start": 473.66,
+  "end": 476.13,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 2,
+  "text": "Was this cat a lone hunter, like a tiger, or did it live in groups, like lions?",
+  "start": 476.43,
+  "end": 481.95,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 3,
+  "text": "Remember those injured cats at La Brea?",
+  "start": 482.6,
+  "end": 484.62,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 4,
+  "text": "Scientists have found thousands of Smilodon bones with signs of injury or disease.",
+  "start": 485.27,
+  "end": 490.68,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 5,
+  "text": "Broken bones that healed.",
+  "start": 490.98,
+  "end": 492.42,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 6,
+  "text": "Arthritic joints.",
+  "start": 492.97,
+  "end": 494.12,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 7,
+  "text": "Damaged spines.",
+  "start": 494.67,
+  "end": 495.88,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 8,
+  "text": "In two thousand twenty one, a team from the La Brea Tar Pits museum looked closely at Smilodon hip bones.",
+  "start": 496.43,
+  "end": 502.92,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 9,
+  "text": "Some of them had a serious hip condition that the cats were most likely born with.",
+  "start": 503.22,
+  "end": 507.81,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 10,
+  "text": "Those animals would have limped their whole lives.",
+  "start": 508.11,
+  "end": 510.72,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 11,
+  "text": "They probably couldn't hunt well on their own.",
+  "start": 511.02,
+  "end": 513.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 12,
+  "text": "And yet they grew up and lived to be adults.",
+  "start": 513.39,
+  "end": 516.38,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 13,
+  "text": "How?",
+  "start": 516.68,
+  "end": 517.1,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 14,
+  "text": "One explanation is that they lived in a group, and the group let them share kills.",
+  "start": 517.95,
+  "end": 522.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 15,
+  "text": "A crippled tiger alone in the forest would starve.",
+  "start": 523.27,
+  "end": 526.35,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 16,
+  "text": "A crippled lion in a pride can still eat.",
+  "start": 526.65,
+  "end": 529.76,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 17,
+  "text": "Not everyone agrees.",
+  "start": 530.06,
+  "end": 531.4,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 18,
+  "text": "Some scientists point out that an injured cat could also survive by scavenging, or by stealing food from other predators.",
+  "start": 531.95,
+  "end": 539.26,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 19,
+  "text": "And a tar pit is the perfect place to find an injured scavenger, because it's exactly the kind of animal that would go for a free meal stuck in the asphalt.",
+  "start": 539.56,
+  "end": 548.34,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 20,
+  "text": "But there's another clue, and it's a violent one.",
+  "start": 548.64,
+  "end": 551.33,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 21,
+  "text": "In two thousand nineteen, paleontologists in Argentina described two Smilodon populator skulls with holes in them.",
+  "start": 551.63,
+  "end": 560.36,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 22,
+  "text": "Each hole was in the top of the skull, between the eyes, and each one had the right size and shape to match the saber of another Smilodon.",
+  "start": 560.66,
+  "end": 569.39,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 23,
+  "text": "When the researchers placed a Smilodon canine into the wound, it fit.",
+  "start": 569.69,
+  "end": 574.19,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 24,
+  "text": "And at least one of these cats seems to have survived the attack for a while, because the bone around the hole shows signs of healing.",
+  "start": 574.49,
+  "end": 581.57,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 25,
+  "text": "The researchers can't completely rule out a kick from a big prey animal.",
+  "start": 581.87,
+  "end": 585.69,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 26,
+  "text": "But the most likely story is that Smilodon fought Smilodon.",
+  "start": 585.99,
+  "end": 589.88,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 27,
+  "text": "Maybe over territory, maybe over mates, maybe over food.",
+  "start": 590.18,
+  "end": 594.45,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 28,
+  "text": "Either way, that's not a gentle lifestyle.",
+  "start": 594.75,
+  "end": 597.54,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 29,
+  "text": "So the picture we're left with looks like this.",
+  "start": 597.84,
+  "end": 600.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 30,
+  "text": "A cat that may have lived in groups, may have looked after its injured, and also stabbed its rivals in the head.",
+  "start": 600.5,
+  "end": 607.64,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "a",
+  "n": 31,
+  "text": "Which sounds a lot like a family of lions.",
+  "start": 607.94,
+  "end": 610.43,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 1,
+  "text": "Okay.",
+  "start": 611.83,
+  "end": 612.31,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 2,
+  "text": "Now it's time to put you back at that pool.",
+  "start": 612.86,
+  "end": 615.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 3,
+  "text": "And this time, you have to decide what to do.",
+  "start": 615.4,
+  "end": 617.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 4,
+  "text": "It's evening, twenty thousand years ago.",
+  "start": 618.2,
+  "end": 620.74,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 5,
+  "text": "The bison is stuck in the asphalt and bellowing.",
+  "start": 621.04,
+  "end": 623.51,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 6,
+  "text": "You heard something move in the grass behind you.",
+  "start": 623.81,
+  "end": 626.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 7,
+  "text": "Now you hear it again, closer.",
+  "start": 626.4,
+  "end": 628.63,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 8,
+  "text": "Low, heavy steps.",
+  "start": 628.93,
+  "end": 630.59,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 9,
+  "text": "Then silence.",
+  "start": 631.14,
+  "end": 632.71,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 10,
+  "text": "You have three choices.",
+  "start": 633.56,
+  "end": 634.99,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 11,
+  "text": "Choice one.",
+  "start": 635.84,
+  "end": 636.41,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 12,
+  "text": "You run.",
+  "start": 637.26,
+  "end": 637.84,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 13,
+  "text": "This is the worst thing you could do.",
+  "start": 638.39,
+  "end": 640.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 14,
+  "text": "Running is exactly what prey does, and every cat on Earth reacts to it.",
+  "start": 640.74,
+  "end": 645.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 15,
+  "text": "Smilodon wasn't a marathon runner, but it didn't need to be.",
+  "start": 645.53,
+  "end": 648.75,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 16,
+  "text": "Over a short distance, a big cat is much faster than you.",
+  "start": 649.05,
+  "end": 652.56,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 17,
+  "text": "Twenty meters, maybe thirty, and it would be on you from behind.",
+  "start": 652.86,
+  "end": 656.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 18,
+  "text": "And now you know how the rest goes.",
+  "start": 656.53,
+  "end": 658.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 19,
+  "text": "The forelegs first.",
+  "start": 658.55,
+  "end": 659.68,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 20,
+  "text": "Then the sabers.",
+  "start": 660.23,
+  "end": 661.26,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 21,
+  "text": "Choice two.",
+  "start": 661.81,
+  "end": 662.48,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 22,
+  "text": "You stay perfectly still and hope it hasn't noticed you.",
+  "start": 663.33,
+  "end": 666.52,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 23,
+  "text": "Better, but risky.",
+  "start": 666.82,
+  "end": 668.61,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 24,
+  "text": "An ambush predator is already watching.",
+  "start": 669.16,
+  "end": 671.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 25,
+  "text": "If it has decided you're food, standing still just makes you an easier target.",
+  "start": 671.74,
+  "end": 675.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 26,
+  "text": "And remember, you're not the only meal here.",
+  "start": 676.2,
+  "end": 678.29,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 27,
+  "text": "There's a stuck bison bellowing ten meters away.",
+  "start": 678.59,
+  "end": 681.28,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 28,
+  "text": "Choice three.",
+  "start": 681.58,
+  "end": 682.22,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 29,
+  "text": "You face it, you make yourself big, and you back away slowly.",
+  "start": 683.07,
+  "end": 686.89,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 30,
+  "text": "This is what experts tell people to do today when they meet a cougar or a lion.",
+  "start": 687.19,
+  "end": 691.08,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 31,
+  "text": "Stand tall.",
+  "start": 691.38,
+  "end": 692.21,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 32,
+  "text": "Raise your arms.",
+  "start": 692.76,
+  "end": 693.8,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 33,
+  "text": "Don't turn your back.",
+  "start": 694.35,
+  "end": 695.24,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 34,
+  "text": "Don't run.",
+  "start": 695.79,
+  "end": 696.84,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 35,
+  "text": "Make noise.",
+  "start": 697.39,
+  "end": 698.4,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 36,
+  "text": "If you're attacked, fight back hard, because big cats prefer prey that doesn't fight.",
+  "start": 698.95,
+  "end": 704.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 37,
+  "text": "And here's the thing that might save you.",
+  "start": 704.39,
+  "end": 706.28,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 38,
+  "text": "Look at the menu.",
+  "start": 706.58,
+  "end": 707.64,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 39,
+  "text": "Smilodon was built to hunt big animals: bison, horses, camels, young mammoths.",
+  "start": 708.19,
+  "end": 713.72,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 40,
+  "text": "Chemical studies of its bones suggest it often hunted in forests and woodland, going after big plant eaters.",
+  "start": 714.02,
+  "end": 720.24,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 41,
+  "text": "A grown human is small, bony and loud.",
+  "start": 720.54,
+  "end": 724.01,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 42,
+  "text": "And right next to you is several hundred kilos of meat that can't escape.",
+  "start": 724.31,
+  "end": 728.41,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 43,
+  "text": "So the smartest move is simple.",
+  "start": 728.71,
+  "end": 730.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 44,
+  "text": "Back away from the pool, slowly, facing the grass, and let the cat have the bison.",
+  "start": 730.74,
+  "end": 735.63,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 45,
+  "text": "Give it the easy meal.",
+  "start": 735.93,
+  "end": 737.07,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 46,
+  "text": "But there's one more thing you need to watch.",
+  "start": 737.62,
+  "end": 739.7,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 47,
+  "text": "Your feet.",
+  "start": 740.0,
+  "end": 740.69,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 48,
+  "text": "Because the ground around you is soft and shiny and black.",
+  "start": 741.24,
+  "end": 744.55,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 49,
+  "text": "And every year, for tens of thousands of years, predators came to this exact spot for exactly that easy meal, and never left.",
+  "start": 744.85,
+  "end": 753.78,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 50,
+  "text": "If you step in the asphalt while you're backing away from the cat, it doesn't matter how calm you stay.",
+  "start": 754.08,
+  "end": 758.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 51,
+  "text": "You're the next fossil.",
+  "start": 759.2,
+  "end": 760.43,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 52,
+  "text": "So here's the real lesson of La Brea.",
+  "start": 760.98,
+  "end": 762.92,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 53,
+  "text": "The most dangerous thing at that pool wasn't the saber-toothed cat.",
+  "start": 763.22,
+  "end": 766.8,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "a",
+  "n": 54,
+  "text": "It was the ground.",
+  "start": 767.1,
+  "end": 768.12,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 1,
+  "text": "Which brings us to the big question.",
+  "start": 769.52,
+  "end": 771.34,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 2,
+  "text": "If Smilodon was this powerful, why did it disappear?",
+  "start": 771.64,
+  "end": 775.1,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 3,
+  "text": "For a long time, the answer seemed obvious.",
+  "start": 775.75,
+  "end": 778.18,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 4,
+  "text": "The ice age ended, the climate warmed, and the giant animals died out.",
+  "start": 778.48,
+  "end": 782.66,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 5,
+  "text": "Or humans arrived with spears and hunted the big prey until the predators had nothing left to eat.",
+  "start": 782.96,
+  "end": 788.82,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 6,
+  "text": "In two thousand twenty three, a team of scientists went back to La Brea with a new plan.",
+  "start": 789.12,
+  "end": 794.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 7,
+  "text": "They took one hundred seventy two radiocarbon dates from the bones of Smilodon, dire wolves, bison, horses and other giants.",
+  "start": 794.39,
+  "end": 802.8,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 8,
+  "text": "And they compared them with layers of mud from a nearby lake that recorded pollen, plants and even ash from old fires.",
+  "start": 803.1,
+  "end": 810.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 9,
+  "text": "Here's what they found.",
+  "start": 810.55,
+  "end": 811.36,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 10,
+  "text": "Around thirteen thousand years ago, the big animals at La Brea disappeared, all at about the same time.",
+  "start": 811.91,
+  "end": 818.22,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 11,
+  "text": "And just before they vanished, something changed in the landscape.",
+  "start": 818.52,
+  "end": 822.45,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 12,
+  "text": "The lake mud filled up with charcoal.",
+  "start": 822.75,
+  "end": 824.83,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 13,
+  "text": "There were more wildfires than at any time in the last fifty thousand years.",
+  "start": 825.13,
+  "end": 829.35,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 14,
+  "text": "Forests of juniper and oak turned into open, shrubby land.",
+  "start": 829.65,
+  "end": 833.56,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 15,
+  "text": "What caused the fires?",
+  "start": 833.86,
+  "end": 835.15,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 16,
+  "text": "The climate was getting warmer and drier.",
+  "start": 835.8,
+  "end": 838.11,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 17,
+  "text": "But by then, humans had also arrived in the region.",
+  "start": 838.41,
+  "end": 841.21,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 18,
+  "text": "And people with fire, in a warming landscape, already stressed by drought, seem to have pushed the whole ecosystem over the edge.",
+  "start": 841.51,
+  "end": 849.18,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 19,
+  "text": "The study's answer was not climate or humans.",
+  "start": 849.48,
+  "end": 852.32,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 20,
+  "text": "It was climate and humans, at the same time.",
+  "start": 852.62,
+  "end": 855.58,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 21,
+  "text": "And Smilodon, a specialist that needed big prey and the right kind of cover for its ambushes, lost both.",
+  "start": 855.88,
+  "end": 862.45,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 22,
+  "text": "Across the Americas, the story was similar.",
+  "start": 862.75,
+  "end": 865.05,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 23,
+  "text": "Another study, using dozens of direct dates on Smilodon bones, found that the last saber-toothed cats disappeared from both North and South America within roughly the same time window, around thirteen thousand years ago.",
+  "start": 865.35,
+  "end": 878.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "a",
+  "n": 24,
+  "text": "After about two and a half million years, Smilodon was gone.",
+  "start": 878.74,
+  "end": 882.66,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 1,
+  "text": "So who's left?",
+  "start": 884.06,
+  "end": 885.43,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 2,
+  "text": "First, let's clear up one thing.",
+  "start": 886.08,
+  "end": 887.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 3,
+  "text": "Smilodon is often called the saber-toothed tiger.",
+  "start": 888.27,
+  "end": 891.43,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 4,
+  "text": "But it wasn't a tiger.",
+  "start": 891.73,
+  "end": 893.0,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 5,
+  "text": "It wasn't even close.",
+  "start": 893.55,
+  "end": 894.73,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 6,
+  "text": "Saber-toothed cats belonged to their own branch of the cat family, and that branch has no living members.",
+  "start": 895.28,
+  "end": 901.27,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 7,
+  "text": "When Smilodon died out, the whole line ended.",
+  "start": 901.57,
+  "end": 904.56,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 8,
+  "text": "Today's big cats, lions, tigers, jaguars and cougars, are distant cousins.",
+  "start": 904.86,
+  "end": 910.19,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 9,
+  "text": "And two of them actually shared the ice age with Smilodon.",
+  "start": 910.49,
+  "end": 913.51,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 10,
+  "text": "The jaguar and the cougar lived right alongside it in the Americas.",
+  "start": 913.81,
+  "end": 917.49,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 11,
+  "text": "Smaller, faster and less specialized, they could eat almost anything.",
+  "start": 917.79,
+  "end": 922.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 12,
+  "text": "And they survived.",
+  "start": 922.39,
+  "end": 923.57,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 13,
+  "text": "If you want to see the closest thing to a saber-tooth alive today, look for the clouded leopard in the forests of Southeast Asia.",
+  "start": 924.12,
+  "end": 930.95,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 14,
+  "text": "For the size of its skull, it has some of the longest canine teeth of any living cat, and it can open its mouth unusually wide.",
+  "start": 931.25,
+  "end": 939.3,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 15,
+  "text": "It's no Smilodon.",
+  "start": 939.6,
+  "end": 940.72,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 16,
+  "text": "But it's a small echo of one.",
+  "start": 941.27,
+  "end": 943.24,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 17,
+  "text": "And if you want to meet Smilodon itself, you can.",
+  "start": 943.54,
+  "end": 946.31,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 18,
+  "text": "Go to Wilshire Boulevard in Los Angeles.",
+  "start": 946.61,
+  "end": 948.91,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 19,
+  "text": "Walk past the office towers to the black pool behind the fence.",
+  "start": 949.21,
+  "end": 952.47,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 20,
+  "text": "On a hot day, bubbles of methane still pop up through the asphalt, and the ground still shines.",
+  "start": 952.77,
+  "end": 958.64,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 21,
+  "text": "It's the same trap.",
+  "start": 958.94,
+  "end": 960.0,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 22,
+  "text": "It's still working.",
+  "start": 960.55,
+  "end": 961.78,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 23,
+  "text": "Today it mostly catches insects, birds and the occasional squirrel.",
+  "start": 962.33,
+  "end": 966.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 24,
+  "text": "But over tens of thousands of years, it caught the most famous predator of the ice age, three thousand times over.",
+  "start": 966.55,
+  "end": 973.86,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 25,
+  "text": "And thanks to that, we can still stand face to face with it.",
+  "start": 974.16,
+  "end": 977.79,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 26,
+  "text": "From a safe distance.",
+  "start": 978.09,
+  "end": 979.29,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 27,
+  "text": "On the other side of the fence.",
+  "start": 979.84,
+  "end": 981.37,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 28,
+  "text": "Watching your feet.",
+  "start": 981.67,
+  "end": 982.67,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 29,
+  "text": "So which ice age giant should we put you next to next time?",
+  "start": 983.52,
+  "end": 987.09,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 30,
+  "text": "The biggest bear that ever lived?",
+  "start": 987.74,
+  "end": 989.22,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 31,
+  "text": "A cave lion?",
+  "start": 989.87,
+  "end": 990.78,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 32,
+  "text": "Or a woolly rhino with a horn as long as your arm?",
+  "start": 991.43,
+  "end": 994.52,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 33,
+  "text": "Tell us in the comments.",
+  "start": 995.17,
+  "end": 996.25,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "a",
+  "n": 34,
+  "text": "This is Ice Age Encounters.",
+  "start": 996.8,
+  "end": 998.82,
+  "pause_after": 1.4
+ }
+]

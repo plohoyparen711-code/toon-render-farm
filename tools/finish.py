@@ -1,0 +1,28 @@
+"""Download the parts of a farm render, join them and mix the sound to -14 LUFS / TP -1.
+
+  python tools/finish.py out-ep2-preview <output.mp4>
+"""
+import json, re, subprocess, sys
+from pathlib import Path
+
+GH = r'C:\Program Files\GitHub CLI\gh.exe'
+tag, out = sys.argv[1], Path(sys.argv[2]).resolve()
+work = Path(__file__).resolve().parents[1] / '_parts' / tag
+work.mkdir(parents=True, exist_ok=True)
+for old in work.glob('*'): old.unlink()
+subprocess.run([GH, 'release', 'download', tag, '-D', str(work), '--clobber'], check=True)
+parts = sorted(work.glob('part_*.mp4'))
+print(len(parts), 'parts')
+(work / 'list.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts), encoding='utf-8')
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', 'video.mp4'], cwd=work, check=True)
+# loudness: pass 1 measures, pass 2 applies linear normalisation
+r = subprocess.run(['ffmpeg', '-hide_banner', '-i', 'audio.wav', '-af', 'loudnorm=I=-14:TP=-1:LRA=11:print_format=json', '-f', 'null', '-'],
+                   cwd=work, capture_output=True, text=True)
+m = json.loads(r.stderr[r.stderr.rfind('{'):r.stderr.rfind('}') + 1])
+af = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+      f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'video.mp4', '-i', 'audio.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+                '-af', af, '-ar', '48000', '-c:a', 'aac', '-b:a', '320k', '-shortest', '-movflags', '+faststart', 'final.mp4'], cwd=work, check=True)
+out.parent.mkdir(parents=True, exist_ok=True)
+(work / 'final.mp4').replace(out)
+print('DONE', out, out.stat().st_size // 2**20, 'MB')

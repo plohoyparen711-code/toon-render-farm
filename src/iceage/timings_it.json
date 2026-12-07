@@ -1,0 +1,2351 @@
+[
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 1,
+  "text": "Immagina questa scena.",
+  "start": 0.0,
+  "end": 1.29,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 2,
+  "text": "È una sera calda, circa ventimila anni fa.",
+  "start": 2.14,
+  "end": 4.95,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 3,
+  "text": "Sei fermo sul bordo di una pozza poco profonda.",
+  "start": 5.25,
+  "end": 7.82,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 4,
+  "text": "L'acqua sembra scura e immobile, e tutto intorno il terreno è morbido, lucido e nero a chiazze.",
+  "start": 8.12,
+  "end": 14.81,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 5,
+  "text": "Un giovane bisonte entra nell'acqua per bere.",
+  "start": 15.11,
+  "end": 17.56,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 6,
+  "text": "Dopo pochi passi, si ferma.",
+  "start": 17.86,
+  "end": 19.53,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 7,
+  "text": "Tira una zampa.",
+  "start": 20.08,
+  "end": 20.93,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 8,
+  "text": "La zampa non esce.",
+  "start": 21.48,
+  "end": 22.45,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 9,
+  "text": "Tira più forte, e ora due zampe sono bloccate.",
+  "start": 23.0,
+  "end": 26.16,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 10,
+  "text": "Il bisonte inizia a muggire.",
+  "start": 26.46,
+  "end": 28.2,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 11,
+  "text": "E da qualche parte nell'erba alta dietro di te, qualcosa lo sente.",
+  "start": 28.75,
+  "end": 32.38,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 12,
+  "text": "Non riesci ancora a vederlo.",
+  "start": 32.68,
+  "end": 34.01,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 13,
+  "text": "Ma lui vede te.",
+  "start": 34.56,
+  "end": 35.77,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 14,
+  "text": "È più pesante di un leone.",
+  "start": 36.32,
+  "end": 37.94,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 15,
+  "text": "Le sue zampe anteriori sono spesse quanto le tue cosce.",
+  "start": 38.24,
+  "end": 40.99,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 16,
+  "text": "E quando apre la bocca, compaiono due lame ricurve, ciascuna lunga più o meno come un coltello da cucina.",
+  "start": 41.29,
+  "end": 47.51,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 17,
+  "text": "Questo è lo Smilodon, la tigre dai denti a sciabola.",
+  "start": 47.81,
+  "end": 51.32,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 18,
+  "text": "E la pozza accanto a cui ti trovi esiste ancora oggi.",
+  "start": 51.62,
+  "end": 54.32,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 19,
+  "text": "Si trova proprio nel cuore di Los Angeles, su Wilshire Boulevard, tra un museo, un parco e i grattacieli.",
+  "start": 54.62,
+  "end": 60.66,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 20,
+  "text": "Oggi si chiama La Brea Tar Pits.",
+  "start": 60.96,
+  "end": 63.28,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 21,
+  "text": "Ma com'era davvero condividere il mondo con questo felino?",
+  "start": 63.58,
+  "end": 66.47,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 22,
+  "text": "Quanto era grande, come uccideva e perché non esistono più tigri dai denti a sciabola?",
+  "start": 67.12,
+  "end": 72.14,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 23,
+  "text": "Scopriamolo insieme.",
+  "start": 72.79,
+  "end": 73.77,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 24,
+  "text": "E iniziamo con una domanda semplice.",
+  "start": 74.62,
+  "end": 76.38,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 25,
+  "text": "Dove avresti potuto incontrarlo?",
+  "start": 76.68,
+  "end": 78.38,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 1,
+  "text": "La risposta è: quasi ovunque nelle Americhe.",
+  "start": 79.78,
+  "end": 82.71,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 2,
+  "text": "Esistevano tre specie di Smilodon.",
+  "start": 83.01,
+  "end": 85.13,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 3,
+  "text": "La più antica e la più piccola, Smilodon gracilis, visse negli Stati Uniti orientali più di un milione di anni fa.",
+  "start": 85.68,
+  "end": 92.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 4,
+  "text": "Poi arrivarono le due specie più famose.",
+  "start": 92.39,
+  "end": 94.64,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 5,
+  "text": "Smilodon fatalis è il felino di La Brea Tar Pits.",
+  "start": 94.94,
+  "end": 97.85,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 6,
+  "text": "Le sue ossa sono state trovate dall'Alberta in Canada, scendendo per la California, il Texas e la Florida, fino alle pozze d'asfalto di Talara in Perù.",
+  "start": 98.15,
+  "end": 106.82,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 7,
+  "text": "Ora guarda di nuovo quella mappa, ma questa volta con le città di oggi.",
+  "start": 107.12,
+  "end": 111.01,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 8,
+  "text": "Los Angeles.",
+  "start": 111.31,
+  "end": 112.18,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 9,
+  "text": "San Diego.",
+  "start": 112.73,
+  "end": 113.49,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 10,
+  "text": "Dallas.",
+  "start": 114.04,
+  "end": 114.71,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 11,
+  "text": "Gainesville in Florida.",
+  "start": 115.26,
+  "end": 116.56,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 12,
+  "text": "Città del Messico.",
+  "start": 117.11,
+  "end": 118.14,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 13,
+  "text": "Se vivi in una di queste città, una tigre dai denti a sciabola un tempo ha camminato proprio dove sei seduto adesso.",
+  "start": 118.69,
+  "end": 124.98,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 14,
+  "text": "E a est delle Ande viveva il gigante della famiglia, Smilodon populator.",
+  "start": 125.28,
+  "end": 129.66,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 15,
+  "text": "I suoi fossili provengono da Brasile, Argentina e Uruguay, dalle pianure erbose attorno alle odierne Buenos Aires e Montevideo.",
+  "start": 129.96,
+  "end": 137.18,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 16,
+  "text": "A quei tempi quelle pianure erano piene di prede gigantesche: bradipi terrestri giganti, cavalli, animali simili a cammelli e gliptodonti corazzati grandi quanto una piccola automobile.",
+  "start": 137.48,
+  "end": 149.47,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 17,
+  "text": "Un menu enorme richiede un predatore enorme, e populator era la più grande tigre dai denti a sciabola mai esistita.",
+  "start": 149.77,
+  "end": 156.77,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 1,
+  "text": "Quindi, di che dimensioni stiamo parlando?",
+  "start": 158.17,
+  "end": 160.62,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 2,
+  "text": "Ci arriveremo subito.",
+  "start": 161.27,
+  "end": 162.38,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 3,
+  "text": "Ma prima dobbiamo tornare a quella pozza nera a Los Angeles, perché quasi tutto ciò che sappiamo sullo Smilodon viene da lì.",
+  "start": 162.93,
+  "end": 169.55,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 4,
+  "text": "Le La Brea Tar Pits non sono davvero catrame.",
+  "start": 169.85,
+  "end": 172.48,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 5,
+  "text": "Sono asfalto naturale, petrolio greggio che filtra dalle profondità del sottosuolo e si addensa a contatto con l'aria.",
+  "start": 172.78,
+  "end": 179.41,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 6,
+  "text": "In una giornata calda diventa morbido e appiccicoso.",
+  "start": 179.71,
+  "end": 182.8,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 7,
+  "text": "Polvere e foglie lo coprono, l'acqua piovana si raccoglie in superficie, e all'improvviso sembra un normale abbeveratoio.",
+  "start": 183.1,
+  "end": 190.34,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 8,
+  "text": "Un animale ci mette una zampa dentro e rimane bloccato.",
+  "start": 190.64,
+  "end": 193.53,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 9,
+  "text": "Un cavallo, un cammello, un giovane bisonte come quello della nostra storia.",
+  "start": 193.83,
+  "end": 197.99,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 10,
+  "text": "Si dimena e grida aiuto.",
+  "start": 198.29,
+  "end": 200.01,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 11,
+  "text": "E per un predatore affamato, quel suono significa una cosa sola: una cena che non può scappare.",
+  "start": 200.56,
+  "end": 206.66,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 12,
+  "text": "Così il predatore si avvicina per un pasto facile.",
+  "start": 206.96,
+  "end": 209.59,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 13,
+  "text": "E poi resta bloccato anche lui.",
+  "start": 209.89,
+  "end": 212.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 14,
+  "text": "E le sue grida attirano il prossimo.",
+  "start": 212.55,
+  "end": 214.49,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 15,
+  "text": "Questa trappola ha funzionato ancora e ancora per decine di migliaia di anni.",
+  "start": 214.79,
+  "end": 219.02,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 16,
+  "text": "Ecco perché La Brea è così strana.",
+  "start": 219.32,
+  "end": 221.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 17,
+  "text": "Nella maggior parte dei siti fossili, gli erbivori superano di gran lunga i cacciatori, proprio come in natura.",
+  "start": 221.55,
+  "end": 227.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 18,
+  "text": "A La Brea è il contrario.",
+  "start": 227.53,
+  "end": 228.98,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 19,
+  "text": "Le pozze sono piene di carnivori.",
+  "start": 229.28,
+  "end": 231.45,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 20,
+  "text": "Il più comune è il metalupo.",
+  "start": 231.75,
+  "end": 233.21,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 21,
+  "text": "E al secondo posto c'è il nostro felino.",
+  "start": 233.51,
+  "end": 235.42,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 22,
+  "text": "Gli scienziati hanno estratto da La Brea più di centosessantaseimila ossa di Smilodon.",
+  "start": 235.72,
+  "end": 240.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 23,
+  "text": "Corrispondono a circa tremila esemplari diversi.",
+  "start": 241.27,
+  "end": 243.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 24,
+  "text": "Nessun altro felino estinto sulla Terra è conosciuto così bene.",
+  "start": 244.27,
+  "end": 247.75,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 25,
+  "text": "Abbiamo cuccioli, giovani, esemplari anziani, felini sani e felini gravemente feriti.",
+  "start": 248.05,
+  "end": 253.53,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 26,
+  "text": "E proprio quei felini feriti diventeranno molto importanti più avanti in questa storia.",
+  "start": 253.83,
+  "end": 258.39,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 1,
+  "text": "Ma prima, misuriamone uno.",
+  "start": 259.79,
+  "end": 262.08,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 2,
+  "text": "Smilodon fatalis aveva più o meno le dimensioni di un leone moderno, o era leggermente più pesante, tra i centosessanta e i duecentoottanta chili circa.",
+  "start": 262.93,
+  "end": 272.58,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 3,
+  "text": "Ma era costruito in modo diverso.",
+  "start": 272.88,
+  "end": 274.64,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 4,
+  "text": "Un leone è lungo, snello e fatto per inseguire.",
+  "start": 274.94,
+  "end": 278.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 5,
+  "text": "Lo Smilodon era corto e tarchiato, come un orso con la testa di un felino.",
+  "start": 278.55,
+  "end": 283.08,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 6,
+  "text": "Aveva una coda corta e mozza, un collo massiccio e zampe anteriori così muscolose che gli scienziati le paragonano alle braccia di un culturista.",
+  "start": 283.38,
+  "end": 291.94,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 7,
+  "text": "Il suo grande cugino sudamericano era ancora più estremo.",
+  "start": 292.24,
+  "end": 295.43,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 8,
+  "text": "Le stime per Smilodon populator vanno da circa duecentoventi fino a oltre quattrocento chili.",
+  "start": 295.73,
+  "end": 301.32,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 9,
+  "text": "Al massimo di questa stima, pesava quanto cinque uomini adulti e raggiungeva circa un metro e venti alla spalla.",
+  "start": 301.62,
+  "end": 308.06,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 10,
+  "text": "Ora mettiti in piedi accanto a lui.",
+  "start": 308.36,
+  "end": 310.28,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 11,
+  "text": "La tua testa sarebbe grosso modo all'altezza della sua.",
+  "start": 311.13,
+  "end": 313.98,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 12,
+  "text": "Ma tu peseresti forse un quinto di quanto pesava lui.",
+  "start": 314.28,
+  "end": 317.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 13,
+  "text": "E portava quasi tutto quel peso sulle spalle e sulle zampe anteriori.",
+  "start": 317.5,
+  "end": 322.21,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 14,
+  "text": "Quel corpo ci racconta come cacciava.",
+  "start": 322.51,
+  "end": 324.7,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 15,
+  "text": "Un felino con la coda corta e zampe anteriori enormi non è fatto per lunghi inseguimenti.",
+  "start": 325.0,
+  "end": 329.72,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 16,
+  "text": "È fatto per l'imboscata.",
+  "start": 330.02,
+  "end": 331.42,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 17,
+  "text": "Aspettare nell'erba, aspettare dietro un albero, poi esplodere su una breve distanza, afferrare la preda e tenerla bloccata a terra.",
+  "start": 331.97,
+  "end": 340.0,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 1,
+  "text": "Ed è qui che entrano in gioco i famosi denti.",
+  "start": 341.4,
+  "end": 343.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 2,
+  "text": "I canini superiori di Smilodon fatalis sporgevano per circa diciassette o diciotto centimetri.",
+  "start": 344.27,
+  "end": 349.7,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 3,
+  "text": "Nel populator erano ancora più lunghi.",
+  "start": 350.0,
+  "end": 352.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 4,
+  "text": "Erano piatti ai lati, come lame, e avevano sottili seghettature lungo i bordi, un po' come un coltello da bistecca.",
+  "start": 352.5,
+  "end": 359.24,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 5,
+  "text": "Per usarli, lo Smilodon poteva aprire la bocca in modo sorprendente.",
+  "start": 359.54,
+  "end": 363.39,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 6,
+  "text": "Alcuni ricercatori stimano un'apertura superiore ai cento gradi.",
+  "start": 363.69,
+  "end": 367.36,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 7,
+  "text": "Prova tu stesso proprio adesso.",
+  "start": 367.66,
+  "end": 369.7,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 8,
+  "text": "Apri la bocca il più possibile.",
+  "start": 370.25,
+  "end": 371.85,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 9,
+  "text": "Saranno forse quaranta gradi.",
+  "start": 372.15,
+  "end": 373.9,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 10,
+  "text": "Lo Smilodon poteva più che raddoppiare quell'angolo, così la mandibola si spostava quasi completamente fuori dalla traiettoria delle sciabole.",
+  "start": 374.45,
+  "end": 381.87,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 11,
+  "text": "Con armi del genere, doveva avere il morso più forte tra tutti i felini, giusto?",
+  "start": 382.17,
+  "end": 386.45,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 12,
+  "text": "No.",
+  "start": 387.1,
+  "end": 387.5,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 13,
+  "text": "Ed è proprio questo il dettaglio che sorprende quasi tutti.",
+  "start": 388.35,
+  "end": 391.48,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 14,
+  "text": "Nel duemilasette, un team guidato da Colin McHenry ha costruito un modello computerizzato di un cranio di Smilodon e lo ha confrontato con quello di un leone.",
+  "start": 391.78,
+  "end": 400.38,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 15,
+  "text": "Il risultato: i muscoli della mascella dello Smilodon producevano solo circa un terzo della forza del morso di un leone delle stesse dimensioni.",
+  "start": 400.68,
+  "end": 408.76,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 16,
+  "text": "Il predatore più famoso dell'era glaciale aveva un morso debole.",
+  "start": 409.06,
+  "end": 412.76,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 17,
+  "text": "Perché?",
+  "start": 413.06,
+  "end": 413.56,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 18,
+  "text": "Perché i denti a sciabola non erano fatti per frantumare.",
+  "start": 414.41,
+  "end": 417.37,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 19,
+  "text": "Erano lunghi, sottili e fragili.",
+  "start": 417.67,
+  "end": 420.12,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 20,
+  "text": "Se lo Smilodon avesse morso un animale che si dimenava e la preda si fosse girata, una sciabola avrebbe potuto spezzarsi.",
+  "start": 420.67,
+  "end": 427.18,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 21,
+  "text": "Abbiamo persino fossili di canini spezzati.",
+  "start": 427.48,
+  "end": 429.76,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 22,
+  "text": "Quindi il felino non poteva permettersi di mordere prima e lottare dopo.",
+  "start": 430.06,
+  "end": 434.29,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 23,
+  "text": "Gli scienziati pensano invece che facesse così.",
+  "start": 434.59,
+  "end": 436.83,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 24,
+  "text": "Prima l'imboscata.",
+  "start": 437.13,
+  "end": 438.42,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 25,
+  "text": "Poi quelle enormi zampe anteriori schiacciavano la preda a terra e la tenevano ferma perché non potesse muoversi.",
+  "start": 439.27,
+  "end": 445.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 26,
+  "text": "Solo allora la testa scendeva.",
+  "start": 445.5,
+  "end": 447.44,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 27,
+  "text": "I potenti muscoli del collo spingevano le sciabole nella gola morbida, recidendo la trachea e i grandi vasi sanguigni.",
+  "start": 447.99,
+  "end": 454.33,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 28,
+  "text": "La morte arrivava in fretta, per perdita di sangue e shock.",
+  "start": 454.63,
+  "end": 458.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 29,
+  "text": "Quindi le sciabole non servivano per lottare.",
+  "start": 458.4,
+  "end": 460.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 30,
+  "text": "Servivano per un unico taglio preciso e definitivo.",
+  "start": 461.27,
+  "end": 464.58,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 31,
+  "text": "Tutto il lavoro duro lo facevano le zampe anteriori.",
+  "start": 464.88,
+  "end": 467.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 32,
+  "text": "E questo significa che se uno Smilodon riuscisse mai ad afferrarti, la prima cosa che sentiresti non sarebbero i denti.",
+  "start": 467.74,
+  "end": 474.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 33,
+  "text": "Sarebbe il peso di un felino da duecento chili che ti schiaccia nella polvere.",
+  "start": 474.74,
+  "end": 479.04,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 1,
+  "text": "Ma ecco una domanda a cui è più difficile rispondere.",
+  "start": 480.44,
+  "end": 483.73,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 2,
+  "text": "Questo felino era un cacciatore solitario, come una tigre, oppure viveva in gruppo, come i leoni?",
+  "start": 484.03,
+  "end": 490.17,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 3,
+  "text": "Ricordi quei felini feriti a La Brea?",
+  "start": 490.82,
+  "end": 492.77,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 4,
+  "text": "Gli scienziati hanno trovato migliaia di ossa di Smilodon con segni di ferite o malattie.",
+  "start": 493.42,
+  "end": 498.61,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 5,
+  "text": "Ossa rotte e poi guarite.",
+  "start": 498.91,
+  "end": 500.52,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 6,
+  "text": "Articolazioni artrosiche.",
+  "start": 501.07,
+  "end": 502.54,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 7,
+  "text": "Colonne vertebrali danneggiate.",
+  "start": 503.09,
+  "end": 504.51,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 8,
+  "text": "Nel duemilaventuno, un team del museo delle La Brea Tar Pits ha esaminato da vicino le ossa dell'anca dello Smilodon.",
+  "start": 505.06,
+  "end": 512.36,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 9,
+  "text": "Alcune presentavano una grave malformazione congenita dell'anca, presente molto probabilmente fin dalla nascita.",
+  "start": 512.66,
+  "end": 519.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 10,
+  "text": "Quegli animali avrebbero zoppicato per tutta la vita.",
+  "start": 519.53,
+  "end": 522.47,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 11,
+  "text": "Probabilmente non sarebbero riusciti a cacciare bene da soli.",
+  "start": 522.77,
+  "end": 525.65,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 12,
+  "text": "Eppure sono cresciuti fino a diventare adulti.",
+  "start": 525.95,
+  "end": 528.6,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 13,
+  "text": "Come?",
+  "start": 528.9,
+  "end": 529.28,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 14,
+  "text": "Una spiegazione è che vivessero in gruppo e che il gruppo permettesse loro di condividere le prede.",
+  "start": 530.13,
+  "end": 535.97,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 15,
+  "text": "Una tigre storpia, sola nella foresta, morirebbe di fame.",
+  "start": 536.27,
+  "end": 539.84,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 16,
+  "text": "Un leone ferito in un branco può ancora mangiare.",
+  "start": 540.14,
+  "end": 542.63,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 17,
+  "text": "Non tutti sono d'accordo.",
+  "start": 542.93,
+  "end": 544.31,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 18,
+  "text": "Alcuni scienziati fanno notare che un felino ferito poteva sopravvivere anche nutrendosi di carogne o rubando il cibo ad altri predatori.",
+  "start": 544.86,
+  "end": 552.3,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 19,
+  "text": "E una pozza di asfalto è il posto perfetto per trovare uno spazzino ferito, perché è esattamente il tipo di animale che si avvicinerebbe a un pasto gratuito incastrato nel bitume.",
+  "start": 552.6,
+  "end": 562.22,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 20,
+  "text": "Ma c'è un altro indizio, ed è violento.",
+  "start": 562.52,
+  "end": 565.01,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 21,
+  "text": "Nel duemiladiciannove, alcuni paleontologi in Argentina hanno descritto due crani di Smilodon populator con dei fori.",
+  "start": 565.31,
+  "end": 571.96,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 22,
+  "text": "Ogni foro si trovava sulla sommità del cranio, tra gli occhi, e aveva proprio le dimensioni e la forma del canino a sciabola di un altro Smilodon.",
+  "start": 572.26,
+  "end": 580.74,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 23,
+  "text": "Quando i ricercatori hanno inserito un canino di Smilodon nella ferita, combaciava perfettamente.",
+  "start": 581.04,
+  "end": 586.05,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 24,
+  "text": "E almeno uno di questi felini sembra essere sopravvissuto all'attacco per un po', perché l'osso attorno al foro mostra segni di guarigione.",
+  "start": 586.35,
+  "end": 594.26,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 25,
+  "text": "I ricercatori non possono escludere del tutto il calcio di una grande preda.",
+  "start": 594.56,
+  "end": 598.36,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 26,
+  "text": "Ma la storia più probabile è che gli Smilodon combattessero tra loro.",
+  "start": 598.66,
+  "end": 602.31,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 27,
+  "text": "Forse per il territorio, forse per le femmine, forse per il cibo.",
+  "start": 602.61,
+  "end": 606.57,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 28,
+  "text": "In ogni caso, non era una vita pacifica.",
+  "start": 606.87,
+  "end": 609.18,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 29,
+  "text": "Quindi il quadro che otteniamo è questo.",
+  "start": 609.48,
+  "end": 611.74,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 30,
+  "text": "Un felino che forse viveva in gruppo, forse si prendeva cura dei suoi feriti, e allo stesso tempo pugnalava i rivali alla testa.",
+  "start": 612.04,
+  "end": 619.86,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 31,
+  "text": "Il che suona molto simile a una famiglia di leoni.",
+  "start": 620.16,
+  "end": 623.2,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 1,
+  "text": "Okay.",
+  "start": 624.6,
+  "end": 625.45,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 2,
+  "text": "Ora è il momento di riportarti a quella pozza.",
+  "start": 626.0,
+  "end": 628.44,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 3,
+  "text": "E questa volta devi decidere cosa fare.",
+  "start": 628.74,
+  "end": 631.04,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 4,
+  "text": "È sera, ventimila anni fa.",
+  "start": 631.34,
+  "end": 633.29,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 5,
+  "text": "Il bisonte è bloccato nell'asfalto e muggisce.",
+  "start": 633.84,
+  "end": 636.33,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 6,
+  "text": "Hai sentito qualcosa muoversi nell'erba dietro di te.",
+  "start": 636.63,
+  "end": 639.3,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 7,
+  "text": "Ora lo senti di nuovo, più vicino.",
+  "start": 639.6,
+  "end": 641.8,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 8,
+  "text": "Passi bassi e pesanti.",
+  "start": 642.1,
+  "end": 643.79,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 9,
+  "text": "Poi il silenzio.",
+  "start": 644.34,
+  "end": 645.72,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 10,
+  "text": "Hai tre scelte.",
+  "start": 646.57,
+  "end": 647.48,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 11,
+  "text": "Scelta uno.",
+  "start": 648.33,
+  "end": 648.96,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 12,
+  "text": "Corri via.",
+  "start": 649.81,
+  "end": 651.43,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 13,
+  "text": "È la cosa peggiore che tu possa fare.",
+  "start": 651.98,
+  "end": 653.93,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 14,
+  "text": "Scappare è esattamente ciò che fa una preda, e ogni felino sulla Terra reagisce a questo stimolo.",
+  "start": 654.23,
+  "end": 659.59,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 15,
+  "text": "Lo Smilodon non era un maratoneta, ma non aveva bisogno di esserlo.",
+  "start": 659.89,
+  "end": 663.53,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 16,
+  "text": "Su brevi distanze, un grande felino è molto più veloce di te.",
+  "start": 663.83,
+  "end": 667.35,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 17,
+  "text": "Venti metri, forse trenta, e ti sarebbe addosso alle spalle.",
+  "start": 667.65,
+  "end": 670.89,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 18,
+  "text": "E ormai sai come va il resto.",
+  "start": 671.19,
+  "end": 673.0,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 19,
+  "text": "Prima le zampe anteriori.",
+  "start": 673.3,
+  "end": 674.79,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 20,
+  "text": "Poi le sciabole.",
+  "start": 675.34,
+  "end": 676.43,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 21,
+  "text": "Scelta due.",
+  "start": 676.98,
+  "end": 677.67,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 22,
+  "text": "Resti immobile e speri che non ti abbia notato.",
+  "start": 678.52,
+  "end": 680.86,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 23,
+  "text": "Meglio, ma rischioso.",
+  "start": 681.16,
+  "end": 683.25,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 24,
+  "text": "Un predatore da imboscata ti sta già osservando.",
+  "start": 683.8,
+  "end": 686.31,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 25,
+  "text": "Se ha deciso che sei cibo, restare fermo ti rende solo un bersaglio più facile.",
+  "start": 686.61,
+  "end": 690.69,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 26,
+  "text": "E ricorda: qui non sei l'unico pasto.",
+  "start": 690.99,
+  "end": 693.47,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 27,
+  "text": "A dieci metri di distanza c'è un bisonte incastrato che muggisce.",
+  "start": 693.77,
+  "end": 697.17,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 28,
+  "text": "Scelta tre.",
+  "start": 697.47,
+  "end": 698.15,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 29,
+  "text": "Lo affronti, ti fai sembrare grande e indietreggi lentamente.",
+  "start": 699.0,
+  "end": 702.62,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 30,
+  "text": "È proprio ciò che gli esperti consigliano oggi quando si incontra un puma o un leone.",
+  "start": 702.92,
+  "end": 706.91,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 31,
+  "text": "Stai dritto.",
+  "start": 707.21,
+  "end": 708.5,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 32,
+  "text": "Alza le braccia.",
+  "start": 709.05,
+  "end": 709.92,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 33,
+  "text": "Non voltargli le spalle.",
+  "start": 710.47,
+  "end": 711.83,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 34,
+  "text": "Non correre.",
+  "start": 712.38,
+  "end": 713.24,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 35,
+  "text": "Fai rumore.",
+  "start": 713.79,
+  "end": 714.55,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 36,
+  "text": "Se vieni attaccato, reagisci con forza, perché i grandi felini preferiscono prede che non combattono.",
+  "start": 715.1,
+  "end": 720.58,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 37,
+  "text": "Ed ecco cosa potrebbe salvarti.",
+  "start": 720.88,
+  "end": 722.68,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 38,
+  "text": "Guarda il menu.",
+  "start": 723.23,
+  "end": 723.93,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 39,
+  "text": "Lo Smilodon era costruito per cacciare grandi animali: bisonti, cavalli, cammelli, giovani mammut.",
+  "start": 724.48,
+  "end": 730.77,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 40,
+  "text": "Studi chimici sulle sue ossa suggeriscono che cacciasse spesso nei boschi e nelle foreste, puntando ai grandi erbivori.",
+  "start": 731.07,
+  "end": 737.34,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 41,
+  "text": "Un essere umano adulto è piccolo, ossuto e rumoroso.",
+  "start": 737.64,
+  "end": 741.72,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 42,
+  "text": "E proprio accanto a te ci sono diverse centinaia di chili di carne che non possono scappare.",
+  "start": 742.02,
+  "end": 747.1,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 43,
+  "text": "Quindi la mossa più intelligente è semplice.",
+  "start": 747.4,
+  "end": 749.99,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 44,
+  "text": "Allontanati lentamente dalla pozza, tenendo lo sguardo sull'erba, e lascia il bisonte al felino.",
+  "start": 750.29,
+  "end": 755.51,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 45,
+  "text": "Concedigli il pasto facile.",
+  "start": 755.81,
+  "end": 757.27,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 46,
+  "text": "Ma c'è un'altra cosa a cui devi fare attenzione.",
+  "start": 757.82,
+  "end": 759.95,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 47,
+  "text": "I tuoi piedi.",
+  "start": 760.25,
+  "end": 760.99,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 48,
+  "text": "Perché il terreno intorno a te è morbido, lucido e nero.",
+  "start": 761.54,
+  "end": 765.07,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 49,
+  "text": "E ogni anno, per decine di migliaia di anni, i predatori sono venuti esattamente in questo punto per quel pasto facile, e non ne sono più usciti.",
+  "start": 765.37,
+  "end": 773.65,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 50,
+  "text": "Se metti un piede nell'asfalto mentre indietreggi davanti al felino, non importa quanto tu resti calmo.",
+  "start": 773.95,
+  "end": 779.08,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 51,
+  "text": "Sarai il prossimo fossile.",
+  "start": 779.38,
+  "end": 780.72,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 52,
+  "text": "Ecco quindi la vera lezione di La Brea.",
+  "start": 781.27,
+  "end": 783.59,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 53,
+  "text": "La cosa più pericolosa in quella pozza non era la tigre dai denti a sciabola.",
+  "start": 783.89,
+  "end": 787.78,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 54,
+  "text": "Era il terreno.",
+  "start": 788.08,
+  "end": 789.12,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 1,
+  "text": "Il che ci porta alla grande domanda.",
+  "start": 790.52,
+  "end": 792.68,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 2,
+  "text": "Se lo Smilodon era così potente, perché è scomparso?",
+  "start": 792.98,
+  "end": 796.55,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 3,
+  "text": "Per molto tempo la risposta è sembrata ovvia.",
+  "start": 797.2,
+  "end": 799.65,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 4,
+  "text": "L'era glaciale è finita, il clima si è riscaldato e gli animali giganti si sono estinti.",
+  "start": 799.95,
+  "end": 804.86,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 5,
+  "text": "Oppure sono arrivati gli esseri umani con le lance e hanno cacciato le grandi prede finché ai predatori non è rimasto più nulla da mangiare.",
+  "start": 805.16,
+  "end": 812.15,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 6,
+  "text": "Nel duemilaventitré, un team di scienziati è tornato a La Brea con un nuovo piano.",
+  "start": 812.45,
+  "end": 816.72,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 7,
+  "text": "Hanno raccolto centosettantadue datazioni al radiocarbonio dalle ossa di Smilodon, metalupi, bisonti, cavalli e altri giganti.",
+  "start": 817.02,
+  "end": 825.56,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 8,
+  "text": "E le hanno confrontate con gli strati di fango di un lago vicino, che conservavano pollini, piante e persino cenere di antichi incendi.",
+  "start": 825.86,
+  "end": 833.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 9,
+  "text": "Ecco cosa hanno scoperto.",
+  "start": 833.5,
+  "end": 834.79,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 10,
+  "text": "Circa tredicimila anni fa, i grandi animali a La Brea sono scomparsi quasi tutti nello stesso momento.",
+  "start": 835.34,
+  "end": 841.13,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 11,
+  "text": "E poco prima che svanissero, qualcosa è cambiato nel paesaggio.",
+  "start": 841.43,
+  "end": 844.9,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 12,
+  "text": "Il fango del lago si è riempito di carbone vegetale.",
+  "start": 845.2,
+  "end": 848.04,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 13,
+  "text": "C'erano più incendi boschivi che in qualsiasi altro momento degli ultimi cinquantamila anni.",
+  "start": 848.34,
+  "end": 853.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 14,
+  "text": "Foreste di ginepri e querce si sono trasformate in terre aperte e arbustive.",
+  "start": 853.53,
+  "end": 857.91,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 15,
+  "text": "Cosa ha causato gli incendi?",
+  "start": 858.21,
+  "end": 859.7,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 16,
+  "text": "Il clima stava diventando più caldo e più secco.",
+  "start": 860.35,
+  "end": 863.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 17,
+  "text": "Ma ormai anche gli esseri umani erano arrivati nella regione.",
+  "start": 863.5,
+  "end": 866.43,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 18,
+  "text": "E gli esseri umani con il fuoco, in un paesaggio già riscaldato e indebolito dalla siccità, sembrano aver spinto l'intero ecosistema oltre il limite.",
+  "start": 866.73,
+  "end": 875.34,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 19,
+  "text": "La risposta dello studio non è stata clima oppure esseri umani.",
+  "start": 875.64,
+  "end": 879.63,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 20,
+  "text": "È stata clima ed esseri umani, nello stesso momento.",
+  "start": 879.93,
+  "end": 884.05,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 21,
+  "text": "E lo Smilodon, uno specialista che aveva bisogno di grandi prede e della copertura giusta per le imboscate, ha perso entrambi.",
+  "start": 884.35,
+  "end": 891.23,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 22,
+  "text": "In tutte le Americhe la storia è stata simile.",
+  "start": 891.53,
+  "end": 893.95,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 23,
+  "text": "Un altro studio, basato su decine di datazioni dirette sulle ossa di Smilodon, ha scoperto che le ultime tigri dai denti a sciabola sono scomparse sia dal Nord che dal Sud America nello stesso arco di tempo, circa tredicimila anni fa.",
+  "start": 894.25,
+  "end": 907.76,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 24,
+  "text": "Dopo circa due milioni e mezzo di anni, lo Smilodon non c'era più.",
+  "start": 908.06,
+  "end": 911.97,
+  "pause_after": 1.4
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 1,
+  "text": "Quindi chi è rimasto?",
+  "start": 913.37,
+  "end": 914.75,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 2,
+  "text": "Prima di tutto, chiariamo una cosa.",
+  "start": 915.4,
+  "end": 917.25,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 3,
+  "text": "Lo Smilodon viene spesso chiamato tigre dai denti a sciabola.",
+  "start": 917.55,
+  "end": 920.87,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 4,
+  "text": "Ma non era una tigre.",
+  "start": 921.17,
+  "end": 922.31,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 5,
+  "text": "Neanche lontanamente.",
+  "start": 922.86,
+  "end": 924.2,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 6,
+  "text": "I felini dai denti a sciabola appartenevano a un ramo tutto loro della famiglia dei felidi, e quel ramo non ha membri viventi.",
+  "start": 924.75,
+  "end": 931.8,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 7,
+  "text": "Quando lo Smilodon si estinse, l'intera linea finì.",
+  "start": 932.1,
+  "end": 935.12,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 8,
+  "text": "I grandi felini di oggi, leoni, tigri, giaguari e puma, sono cugini lontani.",
+  "start": 935.42,
+  "end": 940.55,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 9,
+  "text": "E due di loro hanno davvero condiviso l'era glaciale con lo Smilodon.",
+  "start": 940.85,
+  "end": 944.39,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 10,
+  "text": "Il giaguaro e il puma vivevano proprio accanto a lui nelle Americhe.",
+  "start": 944.69,
+  "end": 948.09,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 11,
+  "text": "Più piccoli, più veloci e meno specializzati, potevano mangiare quasi di tutto.",
+  "start": 948.39,
+  "end": 952.89,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 12,
+  "text": "E sono sopravvissuti.",
+  "start": 953.19,
+  "end": 954.83,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 13,
+  "text": "Se vuoi vedere l'animale vivente più vicino a un dente a sciabola, cerca il leopardo nebuloso nelle foreste del Sud-est asiatico.",
+  "start": 955.38,
+  "end": 961.91,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 14,
+  "text": "In proporzione alle dimensioni del suo cranio, ha alcuni dei canini più lunghi di qualsiasi felino vivente e può aprire la bocca in modo insolitamente ampio.",
+  "start": 962.21,
+  "end": 970.71,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 15,
+  "text": "Non è uno Smilodon.",
+  "start": 971.01,
+  "end": 972.12,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 16,
+  "text": "Ma ne è una piccola eco.",
+  "start": 972.67,
+  "end": 974.16,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 17,
+  "text": "E se vuoi incontrare proprio lo Smilodon, puoi farlo.",
+  "start": 974.46,
+  "end": 977.36,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 18,
+  "text": "Vai su Wilshire Boulevard a Los Angeles.",
+  "start": 977.66,
+  "end": 979.87,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 19,
+  "text": "Supera i grattacieli fino alla pozza nera dietro la recinzione.",
+  "start": 980.17,
+  "end": 983.38,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 20,
+  "text": "In una giornata calda, bolle di metano salgono ancora attraverso l'asfalto e il terreno brilla ancora.",
+  "start": 983.68,
+  "end": 989.68,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 21,
+  "text": "È la stessa trappola.",
+  "start": 989.98,
+  "end": 990.97,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 22,
+  "text": "Funziona ancora.",
+  "start": 991.52,
+  "end": 992.37,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 23,
+  "text": "Oggi cattura soprattutto insetti, uccelli e qualche scoiattolo distratto.",
+  "start": 992.92,
+  "end": 997.2,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 24,
+  "text": "Ma nel corso di decine di migliaia di anni ha catturato il predatore più famoso dell'era glaciale, tremila volte.",
+  "start": 997.5,
+  "end": 1004.08,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 25,
+  "text": "E grazie a questo, possiamo ancora trovarci faccia a faccia con lui.",
+  "start": 1004.38,
+  "end": 1008.45,
+  "pause_after": 0.3
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 26,
+  "text": "A distanza di sicurezza.",
+  "start": 1008.75,
+  "end": 1010.0,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 27,
+  "text": "Dall'altra parte della recinzione.",
+  "start": 1010.55,
+  "end": 1012.26,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 28,
+  "text": "Guardando dove metti i piedi.",
+  "start": 1012.81,
+  "end": 1014.33,
+  "pause_after": 0.85
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 29,
+  "text": "Allora, accanto a quale gigante dell'era glaciale dovremmo metterti la prossima volta?",
+  "start": 1015.18,
+  "end": 1019.71,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 30,
+  "text": "Il più grande orso mai esistito?",
+  "start": 1020.36,
+  "end": 1022.07,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 31,
+  "text": "Un leone delle caverne?",
+  "start": 1022.72,
+  "end": 1023.93,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 32,
+  "text": "Oppure un rinoceronte lanoso con un corno lungo quanto il tuo braccio?",
+  "start": 1024.58,
+  "end": 1028.38,
+  "pause_after": 0.65
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 33,
+  "text": "Scrivicelo nei commenti.",
+  "start": 1029.03,
+  "end": 1030.27,
+  "pause_after": 0.55
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 34,
+  "text": "Questo è Ice Age Encounters.",
+  "start": 1030.82,
+  "end": 1033.01,
+  "pause_after": 1.4
+ }
+]

@@ -1,0 +1,64 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      comp:
+        description: composition id (Ep2New30 = 720p30 preview, Ep2New60 = 1440p60 final)
+        required: true
+        default: Ep2New30
+      out_tag:
+        description: release tag for the rendered parts
+        required: true
+        default: out-ep2-preview
+      crf:
+        description: h264 crf (lower = better)
+        required: true
+        default: '16'
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  CHUNKS: 20
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release view "${{ inputs.out_tag }}" >/dev/null 2>&1 || gh release create "${{ inputs.out_tag }}" --title "${{ inputs.out_tag }}" --notes "rendered parts"
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 21
+      matrix:
+        idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, audio]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci
+      - name: system libs for headless chrome
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64 >/dev/null
+      - name: assets
+        run: |
+          mkdir -p public /tmp/a
+          gh release download assets -p '*.tar' -D /tmp/a
+          for f in /tmp/a/*.tar; do tar -xf "$f" -C public; rm "$f"; done
+          du -sh public
+      - name: render
+        run: |
+          npx remotion browser ensure
+          TOTAL=$(npx remotion compositions src/farm.tsx 2>/dev/null | awk -v c="${{ inputs.comp }}" '$1==c {print $4}')
+          echo "total frames $TOTAL"
+          mkdir -p out
+          if [ "${{ matrix.idx }}" = "audio" ]; then
+            npx remotion render src/farm.tsx "${{ inputs.comp }}" out/audio.wav --codec=wav --log=error
+            gh release upload "${{ inputs.out_tag }}" out/audio.wav --clobber
+          else
+            I=${{ matrix.idx }}; A=$(( TOTAL * I / CHUNKS )); B=$(( TOTAL * (I + 1) / CHUNKS - 1 ))
+            P=$(printf 'part_%02d.mp4' $I)
+            echo "frames $A-$B -> $P"
+            npx remotion render src/farm.tsx "${{ inputs.comp }}" "out/$P" --frames=$A-$B --muted --crf=${{ inputs.crf }} --concurrency=100% --log=error
+            gh release upload "${{ inputs.out_tag }}" "out/$P" --clobber
+          fi
