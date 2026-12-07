@@ -16,7 +16,7 @@ if not SKIP_DL:
     for old in work.glob('*'): old.unlink()
 # 12-07: gh release download через VPN ~10 МБ/мин, curl по публичным ссылкам в 4 потока ~40 МБ/мин
 from concurrent.futures import ThreadPoolExecutor
-assets = json.loads(subprocess.run([GH, 'release', 'view', tag, '--json', 'assets'], capture_output=True, text=True, check=True).stdout)['assets']
+assets = [] if SKIP_DL else json.loads(subprocess.run([GH, 'release', 'view', tag, '--json', 'assets'], capture_output=True, text=True, check=True).stdout)['assets']
 def _get(a):
     subprocess.run(['curl', '-sSL', '--retry', '5', '-o', str(work / a['name']), a['url']], check=True)
     print('got', a['name'], flush=True)
@@ -32,7 +32,7 @@ AUD = 'audio.flac' if (work / 'audio.flac').exists() else 'audio.wav'
 if len(sys.argv) > 3: AUD = str(Path(sys.argv[3]).resolve())     # звук, отрендеренный локально
 # loudness: pass 1 measures, pass 2 applies linear normalisation
 r = subprocess.run(['ffmpeg', '-hide_banner', '-i', AUD, '-af', 'loudnorm=I=-14:TP=-1:LRA=11:print_format=json', '-f', 'null', '-'],
-                   cwd=work, capture_output=True, text=True)
+                   cwd=work, capture_output=True, text=True, encoding='utf-8', errors='replace')
 m = json.loads(r.stderr[r.stderr.rfind('{'):r.stderr.rfind('}') + 1])
 af = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
       f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
