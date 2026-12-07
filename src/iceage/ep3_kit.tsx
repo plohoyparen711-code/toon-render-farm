@@ -7,7 +7,7 @@
 // Все кадры в системе 1920×1080 (viewBox), композиция может быть 720p.
 import {FARM} from './farm_flag';
 import React from 'react';
-import {Easing, interpolate, OffthreadVideo, staticFile, useVideoConfig} from 'remotion';
+import {Easing, Freeze, interpolate, OffthreadVideo, staticFile, useVideoConfig} from 'remotion';
 import {Quad, quadGait, quadStand, QuadPose, Species} from './quad';
 import {CAVE_LION} from './cavelion';
 import {CaveLionFront, CaveLionBack} from './cavelion_views';
@@ -124,6 +124,17 @@ export type MoveCams = {lens: number; sensor: number; w: number; h: number; n: n
 // scale — размер к ригу (Arctodus 1.2, волк 0.85); face — чей рисунок анфас/со спины; kind: smilo — смилодон сбоку, rear — медведь на дыбах;
 // path — имя своего пути из cams.paths (несколько зверей в одном пролёте); hold — стоит в точке u0 пути
 export type MoveLion = Walk & {flip?: boolean; rev?: boolean; view?: 'side' | 'front' | 'back'; du?: number; scale?: number; face?: 'lion' | 'bear'; kind?: 'quad' | 'smilo' | 'rear'; rear?: (t: number) => BearRearPose; path?: string; hold?: boolean; off?: [number, number]};
+// ферма GitHub: кадры пролёта лежат одним видео (фон mp4, передний план webm с прозрачностью), показываем кадр fr (30 к/с)
+const MoveVid: React.FC<{src: string; fr: number; alpha?: boolean}> = ({src, fr, alpha}) => {
+  const {fps} = useVideoConfig();
+  return (
+    <foreignObject x={0} y={0} width={1920} height={1080}>
+      <Freeze frame={Math.round((fr * fps) / 30)}>
+        <OffthreadVideo src={staticFile(src)} muted transparent={alpha} style={{width: 1920, height: 1080, display: 'block'}} />
+      </Freeze>
+    </foreignObject>
+  );
+};
 export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLion; lions?: MoveLion[]; from?: number; dim?: number; grade?: string; nofg?: boolean}> = ({t, f, id, cams, lion, lions, from = 0, dim = 0, grade, nofg}) => {
   const ep = React.useContext(EpCtx);
   const fi = Math.min(cams.n - 1, from + f);
@@ -195,9 +206,9 @@ export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLi
   const all = [...(lions ?? []), ...(lion ? [lion] : [])];
   return (
     <g>
-      <Pic src={`iceage/${ep}/moves/${id}/bg/${pad}.${FARM ? 'jpg' : 'png'}`} x={0} y={0} w={1920} h={1080} />
+      {FARM ? <MoveVid src={`iceage/${ep}/moves/${id}/bg.mp4`} fr={fr} /> : <Pic src={`iceage/${ep}/moves/${id}/bg/${pad}.png`} x={0} y={0} w={1920} h={1080} />}
       <g transform={`scale(${1920 / cams.w})`}>{all.map(one)}</g>
-      {!nofg && all.length > 0 && <Pic src={`iceage/${ep}/moves/${id}/fg/${pad}.${FARM ? 'webp' : 'png'}`} x={0} y={0} w={1920} h={1080} />}
+      {!nofg && all.length > 0 && (FARM ? <MoveVid src={`iceage/${ep}/moves/${id}/fg.webm`} fr={fr} alpha /> : <Pic src={`iceage/${ep}/moves/${id}/fg/${pad}.png`} x={0} y={0} w={1920} h={1080} />)}
       {grade === 'dusk' && <rect width={1920} height={1080} fill="#3a2a4a" opacity={0.28} style={{mixBlendMode: 'multiply'}} />}
       {grade === 'cold' && <rect width={1920} height={1080} fill="#9fb4c8" opacity={0.22} style={{mixBlendMode: 'multiply'}} />}
       {dim > 0 && <rect width={1920} height={1080} fill="#0e0b09" opacity={dim} />}

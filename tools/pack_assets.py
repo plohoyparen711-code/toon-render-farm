@@ -13,6 +13,7 @@ PUB = HERE.parent / 'econ_channel' / 'video' / 'public'
 OUT = HERE / '_tar'
 LIMIT = 1800 * 1024 * 1024
 GH = r'C:\Program Files\GitHub CLI\gh.exe'
+REPO = 'plohoyparen711-code/toon-render-farm'
 EP3_CLIPS = ['ai_03_mammoths', 'ai_07_hunters_fire', 'ai_lioness_po']
 
 
@@ -63,35 +64,59 @@ class Packer:
         return self.names
 
 
+def pack_move(name):
+    """one Blender move -> bg.mp4 (h264) + fg.webm (vp9 with alpha) + cams.json -> _tar/moves_<name>.tar"""
+    src = PUB / 'iceage' / 'ep2' / 'moves' / name; tmp = OUT / 'mv' / name; tmp.mkdir(parents=True, exist_ok=True)
+    crf = os.environ.get('MOVE_CRF', '14')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', str(src / 'bg' / '%04d.png'), '-c:v', 'libx264', '-crf', crf,
+                    '-pix_fmt', 'yuv420p', '-g', '15', str(tmp / 'bg.mp4')], check=True)
+    if (src / 'fg' / '0000.png').exists():
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', str(src / 'fg' / '%04d.png'), '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p',
+                        '-crf', str(int(crf) + 10), '-b:v', '0', '-g', '15', '-row-mt', '1', str(tmp / 'fg.webm')], check=True)
+    name_t = OUT / f'moves_{name}.tar'
+    with tarfile.open(name_t, 'w') as tf:
+        for p in tmp.iterdir(): tf.add(p, f'iceage/ep2/moves/{name}/{p.name}')
+    return name_t
+
+
+def upload(paths):
+    for m in paths:
+        print('upload', m.name, flush=True)
+        subprocess.run([GH, 'release', 'upload', 'assets', str(m), '--clobber', '--repo', REPO], check=True)
+
+
+def watch(log, total):
+    """upload each move as soon as the Blender batch log says it is done; stops after ALLDONE"""
+    import time
+    done = set()
+    while True:
+        txt = Path(log).read_text(encoding='utf-8', errors='ignore')
+        new = [ln.split()[2] for ln in txt.splitlines() if ' done ' in ln and ln.split()[2] not in done]
+        for n in new:
+            time.sleep(20)   # the batch copies frames right after 'done'
+            upload([pack_move(n)]); done.add(n); print('moves uploaded', len(done), flush=True)
+        if 'ALLDONE' in txt and not new: break
+        time.sleep(30)
+    print('WATCH DONE', len(done))
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--only', default='base,footage,moves'); ap.add_argument('--no-upload', action='store_true')
-    a = ap.parse_args(); parts = a.only.split(','); OUT.mkdir(exist_ok=True)
-    made = []
+    ap = argparse.ArgumentParser(); ap.add_argument('--only', default='base,footage'); ap.add_argument('--no-upload', action='store_true')
+    ap.add_argument('--moves', default=''); ap.add_argument('--watch', default='')
+    a = ap.parse_args(); OUT.mkdir(exist_ok=True)
+    if a.watch: return watch(a.watch, 0)
+    if a.moves:
+        made = [pack_move(n) for n in a.moves.split(',')]
+        if not a.no_upload: upload(made)
+        return
+    parts = a.only.split(','); made = []
     for part in parts:
         for old in OUT.glob(f'{part}_*.tar'): old.unlink()
         pk = Packer(part)
-        if part == 'base':
-            for p in files_base(): pk.add_file(p)
-        elif part == 'footage':
-            for p in files_footage(): pk.add_file(p)
-        elif part == 'moves':
-            frames = sorted((PUB / 'iceage' / 'ep2' / 'moves').rglob('*.png'))
-            with ProcessPoolExecutor(max_workers=os.cpu_count()) as ex:
-                for arc, data in ex.map(convert, frames, chunksize=16): pk.add_bytes(arc, data)
-            for cj in (PUB / 'iceage' / 'ep2' / 'moves').rglob('*.json'): pk.add_file(cj)
+        for p in (files_base() if part == 'base' else files_footage()): pk.add_file(p)
         names = pk.close(); made += names
         print(part, [f'{n.name} {n.stat().st_size // 2**20} MB' for n in names], flush=True)
-    if a.no_upload: return
-    subprocess.run([GH, 'release', 'view', 'assets'], capture_output=True).returncode == 0 or \
-        subprocess.run([GH, 'release', 'create', 'assets', '--title', 'assets', '--notes', 'render inputs'], check=True)
-    # remove stale parts of the re-packed groups, then upload
-    have = subprocess.run([GH, 'release', 'view', 'assets', '--json', 'assets', '-q', '.assets[].name'], capture_output=True, text=True).stdout.split()
-    for h in have:
-        if any(h.startswith(f'{p}_') for p in parts) and h not in [m.name for m in made]:
-            subprocess.run([GH, 'release', 'delete-asset', 'assets', h, '-y'], check=True)
-    for m in made:
-        print('upload', m.name, flush=True)
-        subprocess.run([GH, 'release', 'upload', 'assets', str(m), '--clobber'], check=True)
+    if not a.no_upload: upload(made)
     print('UPLOADED')
 
 
