@@ -64,9 +64,9 @@ class Packer:
         return self.names
 
 
-def pack_move(name):
+def pack_move(name, src_root=None):
     """one Blender move -> bg.mp4 (h264) + fg.webm (vp9 with alpha) + cams.json -> _tar/moves_<name>.tar"""
-    src = PUB / 'iceage' / 'ep2' / 'moves' / name; tmp = OUT / 'mv' / name; tmp.mkdir(parents=True, exist_ok=True)
+    src = (Path(src_root) / name) if src_root else PUB / 'iceage' / 'ep2' / 'moves' / name; tmp = OUT / 'mv' / name; tmp.mkdir(parents=True, exist_ok=True)
     crf = os.environ.get('MOVE_CRF', '14')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', str(src / 'bg' / '%04d.png'), '-c:v', 'libx264', '-crf', crf,
                     '-pix_fmt', 'yuv420p', '-g', '15', str(tmp / 'bg.mp4')], check=True)
@@ -85,7 +85,7 @@ def upload(paths):
         subprocess.run([GH, 'release', 'upload', 'assets', str(m), '--clobber', '--repo', REPO], check=True)
 
 
-def watch(log, total):
+def watch(log, total, src_root=None):
     """upload each move as soon as the Blender batch log says it is done; stops after ALLDONE"""
     import time
     done = set()
@@ -94,7 +94,9 @@ def watch(log, total):
         new = [ln.split()[2] for ln in txt.splitlines() if ' done ' in ln and ln.split()[2] not in done]
         for n in new:
             time.sleep(20)   # the batch copies frames right after 'done'
-            upload([pack_move(n)]); done.add(n); print('moves uploaded', len(done), flush=True)
+            upload([pack_move(n, src_root)]); done.add(n)
+            if src_root:   # 1440: кадры большие, после загрузки удаляем
+                import shutil; shutil.rmtree(Path(src_root) / n, ignore_errors=True); print('moves uploaded', len(done), flush=True)
         if 'ALLDONE' in txt and not new: break
         time.sleep(30)
     print('WATCH DONE', len(done))
@@ -102,9 +104,9 @@ def watch(log, total):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--only', default='base,footage'); ap.add_argument('--no-upload', action='store_true')
-    ap.add_argument('--moves', default=''); ap.add_argument('--watch', default='')
+    ap.add_argument('--moves', default=''); ap.add_argument('--watch', default=''); ap.add_argument('--src', default='')
     a = ap.parse_args(); OUT.mkdir(exist_ok=True)
-    if a.watch: return watch(a.watch, 0)
+    if a.watch: return watch(a.watch, 0, a.src or None)
     if a.moves:
         made = [pack_move(n) for n in a.moves.split(',')]
         if not a.no_upload: upload(made)
