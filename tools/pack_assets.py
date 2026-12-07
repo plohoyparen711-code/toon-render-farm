@@ -14,6 +14,8 @@ OUT = HERE / '_tar'
 LIMIT = 1800 * 1024 * 1024
 GH = r'C:\Program Files\GitHub CLI\gh.exe'
 REPO = 'plohoyparen711-code/toon-render-farm'
+EP = os.environ.get('EP', 'ep2')   # ep1: ходы из blender/out/ep1/moves (--src)
+SRC = HERE.parent / 'econ_channel' / 'video' / 'src' / 'iceage'
 EP3_CLIPS = ['ai_03_mammoths', 'ai_07_hunters_fire', 'ai_lioness_po']
 
 
@@ -28,6 +30,13 @@ def files_base():
 
 def files_footage():
     yield from (p for p in (PUB / 'iceage' / 'ep2').rglob('*') if p.is_file() and 'moves' not in p.relative_to(PUB / 'iceage' / 'ep2').parts[:1])
+
+
+def files_ep1():
+    """эп.1: озвучка IT + своя съёмка/фото Commons (ходы идут отдельными moves_ep1_*.tar)"""
+    yield PUB / 'iceage' / 'narration_it.wav'
+    for d in ('footage', 'photos'):
+        yield from (p for p in (PUB / 'iceage' / 'ep1' / d).rglob('*') if p.is_file())
 
 
 def convert(p: Path):
@@ -66,16 +75,22 @@ class Packer:
 
 def pack_move(name, src_root=None):
     """one Blender move -> bg.mp4 (h264) + fg.webm (vp9 with alpha) + cams.json -> _tar/moves_<name>.tar"""
-    src = (Path(src_root) / name) if src_root else PUB / 'iceage' / 'ep2' / 'moves' / name; tmp = OUT / 'mv' / name; tmp.mkdir(parents=True, exist_ok=True)
+    src = (Path(src_root) / name) if src_root else PUB / 'iceage' / EP / 'moves' / name; tmp = OUT / 'mv' / name; tmp.mkdir(parents=True, exist_ok=True)
     crf = os.environ.get('MOVE_CRF', '14')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', str(src / 'bg' / '%04d.png'), '-c:v', 'libx264', '-crf', crf,
                     '-pix_fmt', 'yuv420p', '-g', '15', str(tmp / 'bg.mp4')], check=True)
     if (src / 'fg' / '0000.png').exists():
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '30', '-i', str(src / 'fg' / '%04d.png'), '-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p',
                         '-crf', str(int(crf) + 10), '-b:v', '0', '-g', '15', '-row-mt', '1', str(tmp / 'fg.webm')], check=True)
-    name_t = OUT / f'moves_{name}.tar'
+    if src_root and (src / 'cams.json').exists():   # локальная копия видео для превью + камера для Remotion
+        import shutil
+        loc = PUB / 'iceage' / EP / 'moves' / name; loc.mkdir(parents=True, exist_ok=True)
+        for p in tmp.iterdir(): shutil.copy2(p, loc / p.name)
+        (loc / 'QUICK').unlink(missing_ok=True)   # временный ход для раскладки заменён настоящим
+        (SRC / f'{EP}cams').mkdir(exist_ok=True); shutil.copy2(src / 'cams.json', SRC / f'{EP}cams' / f'{name}_move.json')
+    name_t = OUT / (f'moves_{name}.tar' if EP == 'ep2' else f'moves_{EP}_{name}.tar')
     with tarfile.open(name_t, 'w') as tf:
-        for p in tmp.iterdir(): tf.add(p, f'iceage/ep2/moves/{name}/{p.name}')
+        for p in tmp.iterdir(): tf.add(p, f'iceage/{EP}/moves/{name}/{p.name}')
     return name_t
 
 
@@ -115,7 +130,7 @@ def main():
     for part in parts:
         for old in OUT.glob(f'{part}_*.tar'): old.unlink()
         pk = Packer(part)
-        for p in (files_base() if part == 'base' else files_footage()): pk.add_file(p)
+        for p in {'base': files_base, 'ep1': files_ep1}.get(part, files_footage)(): pk.add_file(p)
         names = pk.close(); made += names
         print(part, [f'{n.name} {n.stat().st_size // 2**20} MB' for n in names], flush=True)
     if not a.no_upload: upload(made)

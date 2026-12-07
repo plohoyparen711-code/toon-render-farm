@@ -19,6 +19,8 @@ import {HAND, FONT, k01, pop, SvgImg} from './scenes';
 import europe from './europe.json';
 import eurasia from './eurasia.json';
 import namerica from './namerica.json';
+import americas from './americas.json';
+const AMERICAS = {land: (americas as {countries: {d: string}[]}).countries.map((c) => ({d: c.d})), rivers: [] as {d: string}[]};
 // SvgImg держит кадр до загрузки картинки только при монтировании: ключ по адресу — новая картинка = новый компонент
 const Pic: React.FC<React.ComponentProps<typeof SvgImg>> = (p) => <SvgImg key={p.src} {...p} />;
 import padfly from './padfly_cams.json';
@@ -123,7 +125,9 @@ export const FlyShot: React.FC<SP & {from?: number}> = ({f, from = 0}) => {
 export type MoveCams = {lens: number; sensor: number; w: number; h: number; n: number; step: number; cams: number[][][]; path: number[][]; pu?: number[]; paths?: Record<string, number[][]>};
 // scale — размер к ригу (Arctodus 1.2, волк 0.85); face — чей рисунок анфас/со спины; kind: smilo — смилодон сбоку, rear — медведь на дыбах;
 // path — имя своего пути из cams.paths (несколько зверей в одном пролёте); hold — стоит в точке u0 пути
-export type MoveLion = Walk & {flip?: boolean; rev?: boolean; view?: 'side' | 'front' | 'back'; du?: number; scale?: number; face?: 'lion' | 'bear'; kind?: 'quad' | 'smilo' | 'rear'; rear?: (t: number) => BearRearPose; path?: string; hold?: boolean; off?: [number, number]};
+// kind 'node' (эп.1): любой рисунок в единицах рига (node(t, f)), dx(t) — сколько метров прошёл по пути; sink — на сколько метров увяз (низ обрезан по земле + пятно асфальта)
+export type MoveLion = Walk & {flip?: boolean; rev?: boolean; view?: 'side' | 'front' | 'back'; du?: number; scale?: number; face?: 'lion' | 'bear'; kind?: 'quad' | 'smilo' | 'rear' | 'node'; rear?: (t: number) => BearRearPose; path?: string; hold?: boolean; off?: [number, number];
+  node?: (t: number, f: number) => React.ReactNode; dx?: (t: number) => number; shadow?: number; sink?: (t: number) => number; pitch?: (t: number) => number};
 // ферма GitHub: кадры пролёта лежат одним видео (фон mp4, передний план webm с прозрачностью), показываем кадр fr (30 к/с)
 const MoveVid: React.FC<{src: string; fr: number; alpha?: boolean}> = ({src, fr, alpha}) => {
   const {fps} = useVideoConfig();
@@ -135,7 +139,7 @@ const MoveVid: React.FC<{src: string; fr: number; alpha?: boolean}> = ({src, fr,
     </foreignObject>
   );
 };
-export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLion; lions?: MoveLion[]; from?: number; dim?: number; grade?: string; nofg?: boolean}> = ({t, f, id, cams, lion, lions, from = 0, dim = 0, grade, nofg}) => {
+export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLion; lions?: MoveLion[]; from?: number; dim?: number; grade?: string; nofg?: boolean}> = ({t, f, d, id, cams, lion, lions, from = 0, dim = 0, grade, nofg}) => {
   const ep = React.useContext(EpCtx);
   const fi = Math.min(cams.n - 1, from + f);
   const ci = Math.min(cams.cams.length - 1, Math.floor(fi / cams.step)), fr = ci * cams.step;
@@ -149,11 +153,68 @@ export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLi
     const s = project(M, cams.lens, cams.sensor, cams.w, cams.h, [lerp(A[0], B[0], uu) + (off ? off[0] : 0), lerp(A[1], B[1], uu) + (off ? off[1] : 0), lerp(A[2], B[2], uu)]);
     return {s, k: (s.FPX / s.z) * MU};
   };
-  const one = (ln: MoveLion, j: number): React.ReactNode => {
+  // авто-старт: если в середине склейки зверь оказался бы за краем кадра (длинный путь, камера ушла вперёд),
+  // сдвигаем его старт так, чтобы к середине склейки он был в центре кадра; иначе кадр оставался пустым
+  const tMid = Math.max(0.5, (d ?? 4) * 0.5);
+  const fMid = Math.min(cams.n - 1, from + Math.round(tMid * 30));
+  const Mm = cams.cams[Math.min(cams.cams.length - 1, Math.floor(fMid / cams.step))];
+  const sxm = (u: number, PT: number[][]) => {
+    const uc = Math.max(0, Math.min(1, u)), i = Math.min(PT.length - 2, Math.floor(uc * (PT.length - 1))), uu = uc * (PT.length - 1) - i;
+    const A = PT[i], B = PT[i + 1];
+    return project(Mm, cams.lens, cams.sensor, cams.w, cams.h, [lerp(A[0], B[0], uu), lerp(A[1], B[1], uu), lerp(A[2], B[2], uu)]);
+  };
+  const autoU = (ln: MoveLion, PT: number[][], plen: number): number => {
+    const u0 = ln.u0 ?? 0;
+    if (ln.hold || plen < 1 || (ln.view && ln.view !== 'side')) return u0;
+    const v = ln.walk === false ? 0 : (ln as {run?: boolean}).run ? 3.2 : (ln.speed ?? 1.2);
+    const du = (ln.rev ? -1 : 1) * (v * tMid) / plen;
+    const W = cams.w;
+    const s = sxm(u0 + du, PT);
+    if (s.z > 0 && s.x > 0.12 * W && s.x < 0.88 * W) return u0;
+    let best = u0, bd = 1e9;
+    for (let u = 0; u <= 1; u += 0.004) {
+      const q = sxm(u + du, PT);
+      if (q.z <= 2) continue;
+      const dd = Math.abs(q.x - 0.5 * W) + Math.abs(u - u0) * 60;
+      if (dd < bd) { bd = dd; best = u; }
+    }
+    return best;
+  };  const one = (ln0: MoveLion, j: number): React.ReactNode => {
     const tt = t + j * 0.37;   // у каждого в группе своя фаза шага
-    const sc = ln.scale ?? 1;
-    const PT = (ln.path && cams.paths?.[ln.path]) || cams.path;
+    const sc = ln0.scale ?? 1;
+    const PT = (ln0.path && cams.paths?.[ln0.path]) || cams.path;
     const plen = Math.hypot(PT[PT.length - 1][0] - PT[0][0], PT[PT.length - 1][1] - PT[0][1]);
+    const ln = {...ln0, u0: autoU(ln0, PT, plen)};
+    // увязание: рисунок опускается на sink м, всё ниже линии земли обрезается, вокруг ног — чёрное блестящее пятно
+    const sunk = (s: {x: number; y: number}, k: number, body: React.ReactNode, sh: number) => {
+      const sk = ln.sink ? Math.max(0, ln.sink(t)) : 0;
+      if (sk <= 0) return body;
+      const cid = `snk-${id}-${j}`;
+      return (
+        <g>
+          <clipPath id={cid}><rect x={-20000} y={-20000} width={40000} height={20000 + s.y + 1} /></clipPath>
+          <g clipPath={`url(#${cid})`}><g transform={`translate(0 ${(sk / MU) * k})`}>{body}</g></g>
+          <g transform={`translate(${s.x.toFixed(2)} ${s.y.toFixed(2)}) scale(${k.toFixed(5)})`}>
+            <ellipse cx={-sh * 0.35} cy={0} rx={sh * 1.25} ry={46} fill="#17120f" />
+            <path d={`M${-sh * 1.0} -6 q${sh * 0.4} -14 ${sh * 0.9} -4`} stroke="#8b8794" strokeWidth={9} fill="none" strokeLinecap="round" opacity={0.7} />
+          </g>
+        </g>
+      );
+    };
+    if (ln.kind === 'node' && ln.node) {
+      const {s, k: k0} = at((ln.u0 ?? 0) + (ln.rev ? -1 : 1) * (ln.dx ? ln.dx(t) : 0) / plen, ln.path, ln.off);
+      const k = k0 * sc, sh = ln.shadow ?? 300;
+      return (
+        <g key={j}>
+          {sunk(s, k, (
+            <g transform={`translate(${s.x.toFixed(2)} ${s.y.toFixed(2)}) scale(${(ln.flip ? -k : k).toFixed(5)} ${k.toFixed(5)})`}>
+              {sh > 0 && <ellipse cx={0} cy={4} rx={sh} ry={sh * 0.09} fill="#b3b3b3" style={{mixBlendMode: 'multiply'}} />}
+              {ln.node(tt, f)}
+            </g>
+          ), sh)}
+        </g>
+      );
+    }
     if (ln.kind === 'rear') {
       const {s, k} = at(ln.u0 ?? 0, ln.path, ln.off);
       return (
@@ -193,12 +254,17 @@ export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLi
       );
     }
     const a = animal(tt, f, ln.hold ? {...ln, walk: false} : ln);
+    if (ln.pitch) a.p.pitch = ln.pitch(t);
     const {s, k: k0} = at((ln.u0 ?? 0) + (ln.rev ? -1 : 1) * a.dx / plen, ln.path, ln.off);
     const k = k0 * sc;
     return (
-      <g key={j} transform={`translate(${s.x.toFixed(2)} ${s.y.toFixed(2)}) scale(${(ln.flip ? -k : k).toFixed(5)} ${k.toFixed(5)})`}>
-        <ellipse cx={-170} cy={6} rx={460} ry={30} fill="#b3b3b3" style={{mixBlendMode: 'multiply'}} />
-        <Quad sp={a.sp} p={a.p} id={`mv-${id}${j}`} />
+      <g key={j}>
+        {sunk(s, k, (
+          <g transform={`translate(${s.x.toFixed(2)} ${s.y.toFixed(2)}) scale(${(ln.flip ? -k : k).toFixed(5)} ${k.toFixed(5)})`}>
+            {!ln.sink && <ellipse cx={-170} cy={6} rx={460} ry={30} fill="#b3b3b3" style={{mixBlendMode: 'multiply'}} />}
+            <Quad sp={a.sp} p={a.p} id={`mv-${id}${j}`} />
+          </g>
+        ), 460)}
       </g>
     );
   };
@@ -206,9 +272,9 @@ export const MovePlate: React.FC<SP & {id: string; cams: MoveCams; lion?: MoveLi
   const all = [...(lions ?? []), ...(lion ? [lion] : [])];
   return (
     <g>
-      {FARM ? <MoveVid src={`iceage/${ep}/moves/${id}/bg.mp4`} fr={fr} /> : <Pic src={`iceage/${ep}/moves/${id}/bg/${pad}.png`} x={0} y={0} w={1920} h={1080} />}
+      {FARM || ep === 'ep1' ? <MoveVid src={`iceage/${ep}/moves/${id}/bg.mp4`} fr={fr} /> : <Pic src={`iceage/${ep}/moves/${id}/bg/${pad}.png`} x={0} y={0} w={1920} h={1080} />}
       <g transform={`scale(${1920 / cams.w})`}>{all.map(one)}</g>
-      {!nofg && all.length > 0 && (FARM ? <MoveVid src={`iceage/${ep}/moves/${id}/fg.webm`} fr={fr} alpha /> : <Pic src={`iceage/${ep}/moves/${id}/fg/${pad}.png`} x={0} y={0} w={1920} h={1080} />)}
+      {!nofg && all.length > 0 && (FARM || ep === 'ep1' ? <MoveVid src={`iceage/${ep}/moves/${id}/fg.webm`} fr={fr} alpha /> : <Pic src={`iceage/${ep}/moves/${id}/fg/${pad}.png`} x={0} y={0} w={1920} h={1080} />)}
       {grade === 'dusk' && <rect width={1920} height={1080} fill="#3a2a4a" opacity={0.28} style={{mixBlendMode: 'multiply'}} />}
       {grade === 'cold' && <rect width={1920} height={1080} fill="#9fb4c8" opacity={0.22} style={{mixBlendMode: 'multiply'}} />}
       {dim > 0 && <rect width={1920} height={1080} fill="#0e0b09" opacity={dim} />}
@@ -293,6 +359,7 @@ const CITIES: Record<string, [number, number]> = {
   Milano: [9.19, 45.46], Torino: [7.69, 45.07], Verona: [10.99, 45.44], Venezia: [12.33, 45.44], Bologna: [11.34, 44.49],
   Anchorage: [-149.9, 61.22], Denver: [-104.99, 39.74], Chicago: [-87.63, 41.88], 'Los Angeles': [-118.24, 34.05], Dallas: [-96.8, 32.78], 'Città del Messico': [-99.13, 19.43],
   Fairbanks: [-147.7, 64.84], Dawson: [-139.43, 64.06],
+  'San Diego': [-117.16, 32.72], Gainesville: [-82.32, 29.65], 'Buenos Aires': [-58.38, -34.6], Montevideo: [-56.16, -34.9], Talara: [-81.27, -4.58], Edmonton: [-113.49, 53.55],
   Roma: [12.5, 41.9], Londra: [-0.13, 51.5], Parigi: [2.35, 48.86], Berlino: [13.4, 52.52], Madrid: [-3.7, 40.42], Varsavia: [21.0, 52.23],
 };
 // ареал пещерного льва в Европе во время последнего оледенения (упрощённо): к северу от ~55° — ледниковый щит
@@ -341,8 +408,8 @@ type Label = {text: string; lon: number; lat: number; at: number; size?: number;
 const MAP = {sea: '#bccbc7', seaLine: '#cfdcd6', land: '#efe4c6', coast: '#5a4330', river: '#93b2b4', mtn: '#ddcda6', mtnShade: '#c6b38a', range: '#c98d58', rangeEdge: '#9a5a32'};
 
 export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; at: number; dx?: number; dy?: number}[]; range?: number; ice?: boolean; note?: {text: string; at: number; x: number; y: number};
-  world?: boolean; na?: boolean; rangePath?: string; shelf?: number; places?: Place[]; labels?: Label[]}> = ({t, d, from, to, pins = [], range = -1, ice = false, note, world = false, na = false, rangePath, shelf = -1, places = [], labels = []}) => {
-  const DATA = (na ? namerica : world ? eurasia : europe) as {land: {d: string}[]; rivers: {d: string}[]; lakes?: {d: string}[]};
+  world?: boolean; na?: boolean; am?: boolean; rangePath?: string; shelf?: number; places?: Place[]; labels?: Label[]}> = ({t, d, from, to, pins = [], range = -1, ice = false, note, world = false, na = false, am = false, rangePath, shelf = -1, places = [], labels = []}) => {
+  const DATA = (am ? AMERICAS : na ? namerica : world ? eurasia : europe) as {land: {d: string}[]; rivers: {d: string}[]; lakes?: {d: string}[]};
   const RNG = rangePath ?? (na ? RANGE_NA : world ? RANGE_WORLD : RANGE);
   const shk = shelf >= 0 ? k01(t, shelf, shelf + 1.4, Easing.inOut(Easing.quad)) : 0;
   // движение: перелёт from→to, затем медленный дрейф до конца кадра (карта не стоит мёртво)
