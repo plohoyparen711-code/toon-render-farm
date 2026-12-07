@@ -434,9 +434,9 @@ export const CatTree: React.FC<SP & {stage: 0 | 1}> = ({t, d, stage}) => {
       <path d={`M960 720 C900 640 640 600 520 ${720 - 330 * g}`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" opacity={g} />
       <path d={`M960 720 C1020 640 1240 600 1380 ${720 - 300 * g}`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" opacity={g} />
       <Note x={520} y={330} text="denti a sciabola" t={t} at={0.8} size={50} />
-      <g opacity={k01(t, 1.0, 1.4)}><Txt x={520} y={460} s={46}>Smilodon</Txt><Txt x={520} y={520} s={40} c={RED}>✝ nessun membro vivente</Txt></g>
+      <g opacity={k01(t, 1.0, 1.4)}><Txt x={330} y={470} s={46}>Smilodon</Txt><Txt x={330} y={530} s={40} c={RED}>✝ nessun membro vivente</Txt></g>
       <Note x={1380} y={360} text="felini di oggi" t={t} at={1.2} size={50} />
-      {stage === 1 && live.map((n, i) => <Txt key={n} x={1380} y={450 + i * 54} s={42} o={k01(t, 0.3 + i * 0.25, 0.6 + i * 0.25)} c={i === 2 || i === 3 ? RED : INK}>{n}</Txt>)}
+      {stage === 1 && live.map((n, i) => <Txt key={n} x={1600} y={450 + i * 54} s={42} o={k01(t, 0.3 + i * 0.25, 0.6 + i * 0.25)} c={i === 2 || i === 3 ? RED : INK}>{n}</Txt>)}
     </Dolly>
   );
 };

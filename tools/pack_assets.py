@@ -11,7 +11,7 @@ from PIL import Image
 HERE = Path(__file__).resolve().parents[1]
 PUB = HERE.parent / 'econ_channel' / 'video' / 'public'
 OUT = HERE / '_tar'
-LIMIT = 1800 * 1024 * 1024
+LIMIT = int(os.environ.get('PART_MB', '1800')) * 1024 * 1024   # PART_MB=150: мелкие куски, грузятся параллельно
 GH = r'C:\Program Files\GitHub CLI\gh.exe'
 REPO = 'plohoyparen711-code/toon-render-farm'
 EP = os.environ.get('EP', 'ep2')   # ep1: ходы из blender/out/ep1/moves (--src)
@@ -21,7 +21,7 @@ EP3_CLIPS = ['ai_03_mammoths', 'ai_07_hunters_fire', 'ai_lioness_po']
 
 def files_base():
     yield from (p for p in (PUB / 'fonts').rglob('*') if p.is_file())
-    yield PUB / 'iceage' / 'narration_ep2_it.wav'
+    if EP == 'ep2': yield PUB / 'iceage' / 'narration_ep2_it.wav'
     for d in ('audio', 'art', 'footage', 'poses', 'ref'):
         yield from (p for p in (PUB / 'iceage' / d).rglob('*') if p.is_file())
     for c in EP3_CLIPS:
@@ -94,10 +94,17 @@ def pack_move(name, src_root=None):
     return name_t
 
 
+def _up(m):
+    for k in range(3):
+        if subprocess.run([GH, 'release', 'upload', 'assets', str(m), '--clobber', '--repo', REPO]).returncode == 0:
+            print('uploaded', m.name, flush=True); return
+    raise SystemExit(f'upload failed {m.name}')
+
+
 def upload(paths):
-    for m in paths:
-        print('upload', m.name, flush=True)
-        subprocess.run([GH, 'release', 'upload', 'assets', str(m), '--clobber', '--repo', REPO], check=True)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(int(os.environ.get('UP_THREADS', '1'))) as ex:
+        list(ex.map(_up, paths))
 
 
 def watch(log, total, src_root=None):
