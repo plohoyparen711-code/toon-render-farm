@@ -61,7 +61,8 @@ jobs:
           if [ "${{ matrix.idx }}" = "audio" ]; then
             AF=""; if [ "${{ inputs.frames }}" != "all" ]; then AF="--frames=${{ inputs.frames }}"; fi
             npx remotion render src/farm.tsx "${{ inputs.comp }}" out/audio.wav --codec=wav $AF --log=error
-            npx remotion ffmpeg -y -loglevel error -i out/audio.wav -c:a flac -compression_level 8 out/audio.flac
+            sudo apt-get install -y -qq ffmpeg >/dev/null
+            ffmpeg -y -loglevel error -i out/audio.wav -c:a flac -compression_level 8 out/audio.flac
             gh release upload "${{ inputs.out_tag }}" out/audio.flac --clobber
           else
             S=0; N=$TOTAL
