@@ -24,6 +24,7 @@ const AMERICAS = {land: (americas as {countries: {d: string}[]}).countries.map((
 // SvgImg держит кадр до загрузки картинки только при монтировании: ключ по адресу — новая картинка = новый компонент
 const Pic: React.FC<React.ComponentProps<typeof SvgImg>> = (p) => <SvgImg key={p.src} {...p} />;
 import padfly from './padfly_cams.json';
+import RELIEF from './relief.json';
 
 export type SP = {t: number; f: number; d: number};
 // эпизод: от него пути к картинкам (iceage/<ep>/plates|moves|footage|art); Ep2 оборачивает ролик в <EpCtx.Provider value="ep2">
@@ -343,12 +344,13 @@ export const PhotoObj: React.FC<SP & {id: string; credit: string}> = ({t, d, id,
 /* ---------------- подписи: рукописные, на бумажной плашке ---------------- */
 export const Note: React.FC<{x: number; y: number; text: string; t: number; at?: number; size?: number; anchor?: 'start' | 'middle' | 'end'}> = ({x, y, text, t, at = 0.3, size = 58, anchor = 'middle'}) => {
   const s = pop(t, at, 0.4);
+  const dark = React.useContext(ThemeCtx) === 'dark';
   if (s <= 0) return null;
   const w = text.length * size * 0.42 + 50, x0 = anchor === 'middle' ? -w / 2 : anchor === 'end' ? -w : 0;
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) rotate(-1.5)`}>
-      <rect x={x0} y={-size * 0.95} width={w} height={size * 1.3} rx={6} fill={PAPER} stroke={INK} strokeWidth={3} />
-      <text x={x0 + w / 2} y={0} textAnchor="middle" fontFamily={HAND} fontWeight={700} fontSize={size} fill={INK}>{text}</text>
+      <rect x={x0} y={-size * 0.95} width={w} height={size * 1.3} rx={6} fill={dark ? '#1c1814' : PAPER} fillOpacity={dark ? 0.92 : 1} stroke={dark ? '#c9a96a' : INK} strokeWidth={dark ? 2.5 : 3} />
+      <text x={x0 + w / 2} y={0} textAnchor="middle" fontFamily={HAND} fontWeight={700} fontSize={size} fill={dark ? '#f1e4c6' : INK}>{text}</text>
     </g>
   );
 };
@@ -405,10 +407,22 @@ const SHELF = 'M12.15,-44.45 L12.45,-45.3 L12.9,-45.75 L13.6,-45.85 L13.95,-45.4
 const PO_OLD = 'M12.35,-44.95 C12.9,-44.75 13.4,-44.5 13.8,-44.1 C14.2,-43.7 14.5,-43.3 14.6,-42.95';
 type Place = {n: string; lon: number; lat: number; at: number; kind?: 'fossil' | 'city'; dx?: number; dy?: number};
 type Label = {text: string; lon: number; lat: number; at: number; size?: number; rot?: number};
-const MAP = {sea: '#bccbc7', seaLine: '#cfdcd6', land: '#efe4c6', coast: '#5a4330', river: '#93b2b4', mtn: '#ddcda6', mtnShade: '#c6b38a', range: '#c98d58', rangeEdge: '#9a5a32'};
+const MAP_PAPER = {sea: '#bccbc7', seaLine: '#cfdcd6', seaLine2: '#cfdcd6', land: '#efe4c6', coast: '#5a4330', river: '#93b2b4', mtn: '#ddcda6', mtnShade: '#c6b38a', range: '#c98d58', rangeEdge: '#9a5a32',
+  label: '#5a4330', halo: '#efe4c6', paper: '#f2eadb', pin: '#a64a30', frame: '#f2eadb', frameLine: '#5a4330', shelf: '#e7dcb2', snow: '#fbf8f0', mtnLine: '#5a4330',
+  ice: '#f7f9f8', iceLine: '#a9bfc9', vig: '#5a4630', vigO: 0.22, grain: '0 0 0 0 0.35  0 0 0 0 0.27  0 0 0 0 0.18  0 0 0 0.09 0', grainBlend: 'multiply', glow: 0, seaIn: '#bccbc7'};
+// 12-08: тёмная «ночная» карта для эп.4 — глубокое море, тёплая тёмная суша, золотистый берег со свечением, кремовые подписи
+const MAP_DARK = {sea: '#0a171d', seaLine: '#163845', seaLine2: '#1f4c5c', land: '#352e24', coast: '#e0c78e', river: '#4f93a6', mtn: '#8a7856', mtnShade: '#54483a', range: '#e2783a', rangeEdge: '#f2a05a',
+  label: '#f4e8cc', halo: '#110e0b', paper: '#1a1612', pin: '#ef6a3c', frame: '#0b0a08', frameLine: '#c9a96a', shelf: '#3d3a2c', snow: '#f1e8d4', mtnLine: '#241e17',
+  ice: '#d6e6ee', iceLine: '#8fb3c4', vig: '#000000', vigO: 0.6, grain: '0 0 0 0 1  0 0 0 0 0.95  0 0 0 0 0.85  0 0 0 0.05 0', grainBlend: 'screen', glow: 1, seaIn: '#173844'};
+type MapPal = typeof MAP_PAPER;
+// 12-08: настоящий рельеф суши и дна (ice_age/tools/relief_layers.py): слой проявляется, когда масштаб карты дорастает до его детальности
+const RELIEF_FADE: Record<string, [number, number]> = {world: [0, 0], eu: [0, 0], yamal: [16, 26], wrangel: [16, 26], iberia: [55, 80], italy: [60, 90], aegean: [60, 90], germany: [60, 90], roma: [200, 260], sicily: [200, 260]};
+// тема вставок (карта, подписи): 'paper' — эп.1–3, 'dark' — эп.4
+export const ThemeCtx = React.createContext<'paper' | 'dark'>('paper');
 
 export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; at: number; dx?: number; dy?: number}[]; range?: number; ice?: boolean; note?: {text: string; at: number; x: number; y: number};
   world?: boolean; na?: boolean; am?: boolean; rangePath?: string; shelf?: number; places?: Place[]; labels?: Label[]}> = ({t, d, from, to, pins = [], range = -1, ice = false, note, world = false, na = false, am = false, rangePath, shelf = -1, places = [], labels = []}) => {
+  const MAP: MapPal = React.useContext(ThemeCtx) === 'dark' ? MAP_DARK : MAP_PAPER;
   const DATA = (am ? AMERICAS : na ? namerica : world ? eurasia : europe) as {land: {d: string}[]; rivers: {d: string}[]; lakes?: {d: string}[]};
   const RNG = rangePath ?? (na ? RANGE_NA : world ? RANGE_WORLD : RANGE);
   const shk = shelf >= 0 ? k01(t, shelf, shelf + 1.4, Easing.inOut(Easing.quad)) : 0;
@@ -421,6 +435,8 @@ export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; a
   const X = (lon: number) => 960 + (lon - v.lon) * v.s * cs, Y = (lat: number) => 540 - (lat - v.lat) * v.s;
   const mat = `matrix(${v.s * cs} 0 0 ${v.s} ${960 - v.lon * v.s * cs} ${540 + v.lat * v.s})`;
   const sw = 1 / v.s;
+  const relief = MAP.glow > 0 && !na && !am;
+  const vb = {lon0: v.lon - 1000 / (v.s * cs), lon1: v.lon + 1000 / (v.s * cs), lat0: v.lat - 580 / v.s, lat1: v.lat + 580 / v.s};
   const rk = range >= 0 ? k01(t, range, range + 1.8, Easing.inOut(Easing.quad)) : 0;
   const hs = 14 / v.s;
   // значки гор: шаг вдоль хребта ~ 26 px на экране, размер от масштаба
@@ -447,40 +463,53 @@ export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; a
         </pattern>
         <clipPath id="eu-wipe"><rect x={0} y={0} width={1920 * rk} height={1080} /></clipPath>
         <radialGradient id="eu-vig" cx="50%" cy="50%" r="72%">
-          <stop offset="62%" stopColor="#5a4630" stopOpacity={0} /><stop offset="100%" stopColor="#5a4630" stopOpacity={0.22} />
+          <stop offset="58%" stopColor={MAP.vig} stopOpacity={0} /><stop offset="100%" stopColor={MAP.vig} stopOpacity={MAP.vigO} />
         </radialGradient>
         <filter id="eu-grain" x="0" y="0" width="100%" height="100%">
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={3} />
-          <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.27  0 0 0 0 0.18  0 0 0 0.09 0" />
+          <feColorMatrix values={MAP.grain} />
         </filter>
+      <radialGradient id="eu-sea" cx="50%" cy="45%" r="75%"><stop offset="0%" stopColor={MAP.seaIn} /><stop offset="100%" stopColor={MAP.sea} /></radialGradient>
+        <filter id="eu-glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation={6} /></filter>
+        <radialGradient id="eu-landlit" cx="48%" cy="40%" r="70%"><stop offset="0%" stopColor="#8a7350" stopOpacity={0.55} /><stop offset="60%" stopColor="#5a4a35" stopOpacity={0.18} /><stop offset="100%" stopColor="#000" stopOpacity={0.25} /></radialGradient>
       </defs>
-      <rect width={1920} height={1080} fill={MAP.sea} />
+      <rect width={1920} height={1080} fill="url(#eu-sea)" />
       <g transform={mat}>
+        {relief && RELIEF.map((L) => {
+          const [f0, f1] = RELIEF_FADE[L.name] ?? [0, 0];
+          const o = f1 > f0 ? Math.min(1, Math.max(0, (v.s - f0) / (f1 - f0))) : 1;
+          if (o <= 0 || L.lon1 < vb.lon0 || L.lon0 > vb.lon1 || L.lat1 < vb.lat0 || L.lat0 > vb.lat1) return null;
+          if (L.name === 'world' && !world && vb.lon0 > -15 && vb.lon1 < 62 && vb.lat0 > 26 && vb.lat1 < 72) return null;
+          return <g key={L.name} opacity={o}><SvgImg src={`iceage/relief/${L.name}.webp`} x={L.lon0} y={-L.lat1} w={L.lon1 - L.lon0} h={L.lat1 - L.lat0} fit="none" /></g>;
+        })}
+        {!relief && <>
         {/* береговой ореол на воде: две мягкие полосы вдоль берега */}
         {DATA.land.map((c, i) => <path key={`h1${i}`} d={c.d} fill="none" stroke={MAP.seaLine} strokeWidth={sw * 34} strokeLinejoin="round" opacity={0.55} />)}
-        {DATA.land.map((c, i) => <path key={`h2${i}`} d={c.d} fill="none" stroke={MAP.seaLine} strokeWidth={sw * 14} strokeLinejoin="round" />)}
+        {DATA.land.map((c, i) => <path key={`h2${i}`} d={c.d} fill="none" stroke={MAP.seaLine2} strokeWidth={sw * 14} strokeLinejoin="round" />)}
         {/* только береговая линия: сначала обводка всех кусков, потом заливка поверх — внутренние границы стран исчезают */}
-        {na && shk > 0 && <path d={SHELF_NA} fill="#e7dcb2" opacity={shk} stroke={MAP.coast} strokeWidth={sw * 2.2} strokeDasharray={`${sw * 10} ${sw * 7}`} strokeLinejoin="round" />}
+        {na && shk > 0 && <path d={SHELF_NA} fill={MAP.shelf} opacity={shk} stroke={MAP.coast} strokeWidth={sw * 2.2} strokeDasharray={`${sw * 10} ${sw * 7}`} strokeLinejoin="round" />}
+        {MAP.glow > 0 && <g filter="url(#eu-glow)" opacity={0.75}>{DATA.land.map((c, i) => <path key={`g${i}`} d={c.d} fill="none" stroke={MAP.coast} strokeWidth={sw * 10} strokeLinejoin="round" />)}</g>}
         {DATA.land.map((c, i) => <path key={`o${i}`} d={c.d} fill={MAP.coast} stroke={MAP.coast} strokeWidth={sw * 6} strokeLinejoin="round" />)}
         {DATA.land.map((c, i) => <path key={`f${i}`} d={c.d} fill={MAP.land} stroke={MAP.land} strokeWidth={sw * 3.2} strokeLinejoin="round" />)}
+        </>}
         {(DATA.lakes ?? []).map((l, i) => <path key={`lk${i}`} d={l.d} fill={MAP.sea} stroke={MAP.coast} strokeWidth={sw * 2} strokeLinejoin="round" />)}
-        {DATA.rivers.map((r, i) => <path key={`r${i}`} d={r.d} fill="none" stroke={MAP.river} strokeWidth={sw * 2.6} strokeLinecap="round" strokeLinejoin="round" />)}
+        {DATA.rivers.map((r, i) => <path key={`r${i}`} d={r.d} fill="none" stroke={MAP.river} opacity={relief ? 0.55 : 1} strokeWidth={sw * (relief ? 2 : 2.6)} strokeLinecap="round" strokeLinejoin="round" />)}
       </g>
       {/* горы */}
       <g clipPath="url(#eu-land)">
-        {glyphs.map((g, i) => (
+        {!relief && glyphs.map((g, i) => (
           <g key={i} transform={`translate(${g.x.toFixed(1)} ${g.y.toFixed(1)})`}>
             <path d={`M${-g.s} ${g.s * 0.35} L${-g.s * 0.1} ${-g.s * 0.75} L${g.s * 0.9} ${g.s * 0.35} Z`} fill={MAP.mtn} />
             <path d={`M${-g.s * 0.1} ${-g.s * 0.75} L${g.s * 0.9} ${g.s * 0.35} L${g.s * 0.15} ${g.s * 0.35} Z`} fill={MAP.mtnShade} />
-            <path d={`M${-g.s * 0.36} ${-g.s * 0.42} L${-g.s * 0.1} ${-g.s * 0.75} L${g.s * 0.18} ${-g.s * 0.42} L${-g.s * 0.02} ${-g.s * 0.5} Z`} fill="#fbf8f0" />
-            <path d={`M${-g.s} ${g.s * 0.35} L${-g.s * 0.1} ${-g.s * 0.75} L${g.s * 0.9} ${g.s * 0.35}`} fill="none" stroke={MAP.coast} strokeWidth={2.4} strokeLinejoin="round" strokeLinecap="round" />
+            <path d={`M${-g.s * 0.36} ${-g.s * 0.42} L${-g.s * 0.1} ${-g.s * 0.75} L${g.s * 0.18} ${-g.s * 0.42} L${-g.s * 0.02} ${-g.s * 0.5} Z`} fill={MAP.snow} />
+            <path d={`M${-g.s} ${g.s * 0.35} L${-g.s * 0.1} ${-g.s * 0.75} L${g.s * 0.9} ${g.s * 0.35}`} fill="none" stroke={MAP.mtnLine} strokeWidth={2.4} strokeLinejoin="round" strokeLinecap="round" />
           </g>
         ))}
       </g>
       {/* ареал: мягкая заливка + тонкая штриховка + пунктирный край, проявляется слева направо */}
       {rk > 0 && (
         <g clipPath="url(#eu-land)"><g clipPath="url(#eu-wipe)"><g transform={mat}>
-          <path d={RNG} fill={MAP.range} opacity={0.22} />
+          <path d={RNG} fill={MAP.range} opacity={relief ? 0.13 : 0.22} />
           <path d={RNG} fill="url(#eu-hatch)" />
           <path d={RNG} fill="none" stroke={MAP.rangeEdge} strokeWidth={sw * 3} strokeDasharray={`${sw * 12} ${sw * 9}`} strokeLinecap="round" opacity={0.75} />
         </g></g></g>
@@ -488,14 +517,14 @@ export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; a
       {shk > 0 && !na && (
         <g opacity={shk}>
           <g transform={mat}>
-            <path d={SHELF} fill="#e7dcb2" stroke={MAP.coast} strokeWidth={sw * 2.2} strokeDasharray={`${sw * 10} ${sw * 7}`} strokeLinejoin="round" />
+            <path d={SHELF} fill={MAP.shelf} stroke={MAP.coast} strokeWidth={sw * 2.2} strokeDasharray={`${sw * 10} ${sw * 7}`} strokeLinejoin="round" />
             {!na && <path d={PO_OLD} fill="none" stroke={MAP.river} strokeWidth={sw * 3.2} strokeLinecap="round" />}
           </g>
         </g>
       )}
       {labels.map((l, i) => {
         const o = k01(t, l.at, l.at + 0.6); if (o <= 0) return null;
-        return <text key={`lb${i}`} x={X(l.lon)} y={Y(l.lat)} transform={`rotate(${l.rot ?? 0} ${X(l.lon)} ${Y(l.lat)})`} textAnchor="middle" fontFamily={HAND} fontWeight={700} fontSize={l.size ?? 46} fill={MAP.coast} opacity={0.8 * o} letterSpacing={3}>{l.text}</text>;
+        return <text key={`lb${i}`} x={X(l.lon)} y={Y(l.lat)} transform={`rotate(${l.rot ?? 0} ${X(l.lon)} ${Y(l.lat)})`} textAnchor="middle" fontFamily={HAND} fontWeight={700} fontSize={l.size ?? 46} fill={MAP.label} opacity={0.85 * o} letterSpacing={3}>{l.text}</text>;
       })}
       {places.map((p) => {
         const s = pop(t, p.at, 0.35); if (s <= 0) return null;
@@ -503,9 +532,9 @@ export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; a
         return (
           <g key={`pl${p.n}`} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s})`}>
             {p.kind === 'fossil'
-              ? <g><circle r={17} fill={PAPER} stroke={MAP.coast} strokeWidth={2.5} /><path d="M-8 6 L8 -6 M-10 3 a3.5 3.5 0 1 1 3 -5 M10 -3 a3.5 3.5 0 1 1 -3 5" stroke={MAP.coast} strokeWidth={4} fill="none" strokeLinecap="round" /></g>
-              : <g><circle r={13} fill={PAPER} opacity={0.9} /><circle r={7.5} fill="#a64a30" stroke={MAP.coast} strokeWidth={2.5} /></g>}
-            <text x={p.dx ?? 22} y={p.dy ?? -14} fontFamily={HAND} fontWeight={700} fontSize={42} fill={MAP.coast} stroke={MAP.land} strokeWidth={9} paintOrder="stroke" strokeLinejoin="round">{p.n}</text>
+              ? <g><circle r={17} fill={MAP.paper} stroke={MAP.coast} strokeWidth={2.5} /><path d="M-8 6 L8 -6 M-10 3 a3.5 3.5 0 1 1 3 -5 M10 -3 a3.5 3.5 0 1 1 -3 5" stroke={MAP.coast} strokeWidth={4} fill="none" strokeLinecap="round" /></g>
+              : <g><circle r={13} fill={MAP.paper} opacity={0.9} /><circle r={7.5} fill={MAP.pin} stroke={MAP.coast} strokeWidth={2.5} /></g>}
+            <text x={p.dx ?? 22} y={p.dy ?? -14} fontFamily={HAND} fontWeight={700} fontSize={42} fill={MAP.label} stroke={MAP.halo} strokeWidth={9} paintOrder="stroke" strokeLinejoin="round">{p.n}</text>
           </g>
         );
       })}
@@ -518,7 +547,7 @@ export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; a
             <path d={ICE_NA_S} fill="none" stroke="#b9d3de" strokeWidth={sw * 2.5} strokeDasharray={`${sw * 14} ${sw * 10}`} transform="translate(-0.5 -0.5)" />
           </g></g>
         ) : <g transform={mat} opacity={0.88}>
-          <path d={ICE} fill="#f7f9f8" stroke="#a9bfc9" strokeWidth={sw * 3} strokeLinejoin="round" />
+          <path d={ICE} fill={MAP.ice} stroke={MAP.iceLine} strokeWidth={sw * 3} strokeLinejoin="round" />
         </g>
       )}
       {pins.map((p) => {
@@ -527,19 +556,20 @@ export const EuroMap: React.FC<SP & {from: MapV; to?: MapV; pins?: {n: string; a
         const x = X(c[0]), y = Y(c[1]);
         return (
           <g key={p.n} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s})`}>
-            <circle r={13} fill={PAPER} opacity={0.9} />
-            <circle r={7.5} fill="#a64a30" stroke={MAP.coast} strokeWidth={2.5} />
-            <text x={(p.dx ?? 16)} y={(p.dy ?? -12)} fontFamily={HAND} fontWeight={700} fontSize={44} fill={MAP.coast} stroke={MAP.land} strokeWidth={9} paintOrder="stroke" strokeLinejoin="round">{p.n}</text>
+            {MAP.glow > 0 && <circle r={22} fill={MAP.pin} opacity={0.35} filter="url(#eu-glow)" />}
+            <circle r={13} fill={MAP.paper} opacity={0.9} />
+            <circle r={7.5} fill={MAP.pin} stroke={MAP.coast} strokeWidth={2.5} />
+            <text x={(p.dx ?? 16)} y={(p.dy ?? -12)} fontFamily={HAND} fontWeight={700} fontSize={44} fill={MAP.label} stroke={MAP.halo} strokeWidth={9} paintOrder="stroke" strokeLinejoin="round">{p.n}</text>
           </g>
         );
       })}
-      <rect width={1920} height={1080} filter="url(#eu-grain)" style={{mixBlendMode: 'multiply'}} />
+      <rect width={1920} height={1080} filter="url(#eu-grain)" style={{mixBlendMode: MAP.grainBlend as React.CSSProperties['mixBlendMode']}} />
       <rect width={1920} height={1080} fill="url(#eu-vig)" />
       {note && <Note x={note.x} y={note.y} text={note.text} t={t} at={note.at} />}
       {/* рамка: бумажное поле и двойная тонкая линия */}
-      <rect width={1920} height={1080} fill="none" stroke={PAPER} strokeWidth={56} />
-      <rect x={38} y={38} width={1844} height={1004} fill="none" stroke={MAP.coast} strokeWidth={2.5} opacity={0.7} />
-      <rect x={46} y={46} width={1828} height={988} fill="none" stroke={MAP.coast} strokeWidth={1.2} opacity={0.45} />
+      <rect width={1920} height={1080} fill="none" stroke={MAP.frame} strokeWidth={56} />
+      <rect x={38} y={38} width={1844} height={1004} fill="none" stroke={MAP.frameLine} strokeWidth={2.5} opacity={0.7} />
+      <rect x={46} y={46} width={1828} height={988} fill="none" stroke={MAP.frameLine} strokeWidth={1.2} opacity={0.45} />
     </g>
   );
 };

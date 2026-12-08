@@ -39,6 +39,25 @@ def files_ep1():
         yield from (p for p in (PUB / 'iceage' / 'ep1' / d).rglob('*') if p.is_file())
 
 
+EP4_AUDIO = ['ep1_music_mystery', 'ep1_music_earth', 'ep1_music_presence', 'ep1_music_himalaya', 'ep1_music_desolation', 'sfx_bone_snap', 'sfx_fire_crackle', 'sfx_step_heavy']
+
+
+def files_ep4a():
+    """эп.4, часть без Blender: озвучка, музыка/звуки, рельеф карты, фото, съёмка Commons/ИИ, арт (кроме стоп-кадров st_*)"""
+    yield PUB / 'iceage' / 'narration_ep4_it.wav'
+    for a in EP4_AUDIO: yield PUB / 'iceage' / 'audio' / f'{a}.wav'
+    yield from (p for p in (PUB / 'iceage' / 'relief').rglob('*') if p.is_file())
+    yield from (p for p in (PUB / 'iceage' / 'ep4' / 'photos').rglob('*') if p.is_file())
+    yield from (p for p in (PUB / 'iceage' / 'ep4' / 'footage').rglob('*') if p.is_file() and not p.name.startswith('r_'))
+    yield from (p for p in (PUB / 'iceage' / 'ep4' / 'art').rglob('*') if p.is_file() and not p.name.startswith('st_'))
+
+
+def files_ep4b():
+    """эп.4, Blender: 3D-сцены r_*.mp4 и стоп-кадры st_*.jpg (1440p)"""
+    yield from (p for p in (PUB / 'iceage' / 'ep4' / 'footage').glob('r_*.mp4'))
+    yield from (p for p in (PUB / 'iceage' / 'ep4' / 'art').glob('st_*.jpg'))
+
+
 def convert(p: Path):
     """returns (arcname, bytes) for one move frame"""
     rel = p.relative_to(PUB).as_posix()
@@ -137,7 +156,7 @@ def main():
     for part in parts:
         for old in OUT.glob(f'{part}_*.tar'): old.unlink()
         pk = Packer(part)
-        for p in {'base': files_base, 'ep1': files_ep1}.get(part, files_footage)(): pk.add_file(p)
+        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b}.get(part, files_footage)(): pk.add_file(p)
         names = pk.close(); made += names
         print(part, [f'{n.name} {n.stat().st_size // 2**20} MB' for n in names], flush=True)
     if not a.no_upload: upload(made)

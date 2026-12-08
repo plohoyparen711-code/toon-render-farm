@@ -1,0 +1,34 @@
+{
+ "neumark_bones": {
+  "p": "ph_geiseltal.jpg"
+ },
+ "mammoth_molar": {
+  "p": "ph_mammoth_molar.jpg"
+ },
+ "mammoth_tusk": {
+  "p": "ph_mammoth_tusk.jpg"
+ },
+ "polyphemus": {
+  "p": "ph_polyphemus.jpg"
+ },
+ "polyphemus_2": {
+  "p": "ph_polyphemus2.jpg",
+  "portrait": true,
+  "credit": "Deiadameian · CC BY-SA 4.0"
+ },
+ "empedocles": {
+  "p": "ph_empedocles.jpg",
+  "portrait": true,
+  "credit": "Rijksmuseum · CC0"
+ },
+ "giza": {
+  "v": "giza_pyramids",
+  "at": 37.5,
+  "s": 1.5,
+  "cx": 720,
+  "cy": 400
+ },
+ "tusk_rings": {
+  "p": "ph_mammoth_skel.jpg"
+ }
+}

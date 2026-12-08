@@ -21,10 +21,10 @@ const usePreload = (url: string) => {
     im.decode().then(() => continueRender(h), () => continueRender(h));
   }, [url, h]);
 };
-export const SvgImg: React.FC<{src: string; x?: number; y?: number; w?: number; h?: number; style?: React.CSSProperties; fit?: 'slice' | 'meet'}> = ({src, x = 0, y = 0, w = 1920, h = 1080, style, fit = 'slice'}) => {
+export const SvgImg: React.FC<{src: string; x?: number; y?: number; w?: number; h?: number; style?: React.CSSProperties; fit?: 'slice' | 'meet' | 'none'}> = ({src, x = 0, y = 0, w = 1920, h = 1080, style, fit = 'slice'}) => {
   const url = staticFile(src);
   usePreload(url);
-  return <image href={url} x={x} y={y} width={w} height={h} preserveAspectRatio={`xMidYMid ${fit}`} style={style} />;
+  return <image href={url} x={x} y={y} width={w} height={h} preserveAspectRatio={fit === 'none' ? 'none' : `xMidYMid ${fit}`} style={style} />;
 };
 // 12-04: фоны сцен с героями нарисованы кодом; картинка остаётся только там, где кодового фона нет (F4)
 const CODE_BG: Record<string, React.FC> = {F1b: WaterholeBG, F2: PoolCloseBG, F3: TallGrassBG, F5: PampasBG, F6: HuntBG, F7: MuseumBG, F8: TarSectionBG,
