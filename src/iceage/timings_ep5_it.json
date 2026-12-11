@@ -1,0 +1,1712 @@
+[
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 1,
+  "text": "Il primo ottobre del duemilaventiquattro, in un laboratorio negli Stati Uniti, sono nati due cuccioli bianchi.",
+  "start": 0.0,
+  "end": 6.325,
+  "pause_after": 0.15,
+  "score": 0.94
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 2,
+  "text": "Gli scienziati li hanno chiamati Romolo e Remo, come i gemelli allattati dalla lupa che fondarono Roma.",
+  "start": 6.475,
+  "end": 12.555,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 3,
+  "text": "Per mesi la loro esistenza è rimasta segreta.",
+  "start": 12.705,
+  "end": 15.902,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 4,
+  "text": "Poi, nella primavera del duemilaventicinque, la foto di uno dei due è finita sulla copertina della rivista Time, e i giornali di tutto il mondo hanno dato la notizia: il lupo terribile è tornato in vita, dopo circa tredicimila anni.",
+  "start": 16.052,
+  "end": 30.818,
+  "pause_after": 0.15,
+  "score": 0.94
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 5,
+  "text": "Il lupo terribile.",
+  "start": 30.968,
+  "end": 32.572,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 6,
+  "text": "Il predatore che cacciava cavalli e bisonti nell'America dell'Era Glaciale, che si contendeva le prede con la tigre dai denti a sciabola, e che in un solo luogo, in California, ha lasciato le ossa di più di quattromila esemplari.",
+  "start": 33.272,
+  "end": 46.222,
+  "pause_after": 0.15,
+  "score": 0.97
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 7,
+  "text": "Nei prossimi minuti scoprirai quanto era grande davvero, dove avresti potuto incontrarlo rispetto alle città di oggi, perché il suo DNA ha sorpreso tutti gli scienziati, e cosa faresti se un branco ti circondasse al tramonto.",
+  "start": 46.372,
+  "end": 60.027,
+  "pause_after": 0.15,
+  "score": 0.97
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 8,
+  "text": "Ma soprattutto, alla fine, risponderemo a una domanda.",
+  "start": 60.177,
+  "end": 63.732,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 9,
+  "text": "Romolo e Remo sono davvero lupi terribili?",
+  "start": 63.882,
+  "end": 66.912,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 1,
+  "take": "it",
+  "n": 10,
+  "text": "Oppure sono qualcos'altro?",
+  "start": 67.612,
+  "end": 69.484,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 1,
+  "text": "Per capirlo, dobbiamo prima conoscere l'originale.",
+  "start": 70.734,
+  "end": 73.894,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 2,
+  "text": "Il suo nome scientifico oggi è Aenocyon dirus, che significa, più o meno, lupo terribile.",
+  "start": 74.044,
+  "end": 80.659,
+  "pause_after": 0.15,
+  "score": 0.87
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 3,
+  "text": "E se speri di trovarne le ossa in Italia, resterai deluso: il lupo terribile non ha mai messo piede in Europa.",
+  "start": 80.809,
+  "end": 87.247,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 4,
+  "text": "Era un animale esclusivamente americano.",
+  "start": 87.397,
+  "end": 89.982,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 5,
+  "text": "Il suo regno si estendeva dal sud del Canada fino al Sud America.",
+  "start": 90.382,
+  "end": 94.227,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 6,
+  "text": "Se oggi passeggi per Los Angeles, per le praterie del Texas o lungo le spiagge della Florida, stai camminando nel suo territorio di caccia.",
+  "start": 94.377,
+  "end": 102.117,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 7,
+  "text": "I suoi resti sono stati trovati perfino vicino a Città del Messico e sulla costa del Perù, nei pozzi di catrame di Talara.",
+  "start": 102.267,
+  "end": 109.117,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 8,
+  "text": "Per più di duecentomila anni è stato uno dei predatori più comuni del continente.",
+  "start": 109.267,
+  "end": 114.062,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 9,
+  "text": "Mentre in Europa i nostri lupi grigi cacciavano accanto ai leoni delle caverne, in America un altro grande canide dominava le praterie.",
+  "start": 114.212,
+  "end": 121.877,
+  "pause_after": 0.15,
+  "score": 0.95
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 10,
+  "text": "Eppure anche l'Italia ha avuto i suoi canidi feroci.",
+  "start": 122.027,
+  "end": 125.102,
+  "pause_after": 0.15,
+  "score": 0.83
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 11,
+  "text": "Circa un milione e mezzo di anni fa, sulle colline della Toscana, nel Valdarno, viveva un cacciatore simile al licaone africano, il cane selvatico che oggi caccia in branchi nella savana.",
+  "start": 125.252,
+  "end": 135.762,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 12,
+  "text": "E durante l'ultima Era Glaciale, i lupi grigi erano ovunque, dalle Alpi alla Puglia: le loro ossa si trovano in decine di grotte italiane, accanto a quelle di cavalli, cervi e uri.",
+  "start": 135.912,
+  "end": 146.812,
+  "pause_after": 0.15,
+  "score": 0.97
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 13,
+  "text": "Ma nessuno di loro era un lupo terribile.",
+  "start": 146.962,
+  "end": 149.752,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 14,
+  "text": "E per lunghissimo tempo, gli scienziati hanno pensato che fosse semplicemente un cugino più grosso del lupo grigio.",
+  "start": 149.902,
+  "end": 156.017,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 15,
+  "text": "Si sbagliavano.",
+  "start": 156.167,
+  "end": 157.257,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 2,
+  "take": "it",
+  "n": 16,
+  "text": "Ma ci arriveremo.",
+  "start": 157.957,
+  "end": 158.992,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 1,
+  "text": "Quanto era grande davvero?",
+  "start": 160.242,
+  "end": 161.941,
+  "pause_after": 0.5,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 2,
+  "text": "Prima di tutto, dimentica i lupi giganti dei film e delle serie tv.",
+  "start": 162.441,
+  "end": 166.633,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 3,
+  "text": "Il lupo terribile non era alto come un cavallo.",
+  "start": 166.783,
+  "end": 169.808,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 4,
+  "text": "Nel Trono di Spade, i metalupi degli Stark crescono fino a diventare grandi come pony.",
+  "start": 169.958,
+  "end": 174.77,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 5,
+  "text": "La realtà era meno spettacolare, ma molto più pericolosa.",
+  "start": 174.92,
+  "end": 179.105,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 6,
+  "text": "Era lungo circa un metro e mezzo, senza contare la coda, e la sua schiena ti sarebbe arrivata più o meno all'altezza dei fianchi.",
+  "start": 179.255,
+  "end": 186.45,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 7,
+  "text": "Ma pesava tra i sessanta e i settanta chili.",
+  "start": 186.6,
+  "end": 189.5,
+  "pause_after": 0.15,
+  "score": 0.41
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 8,
+  "text": "Più di quasi tutti i lupi grigi di oggi, e il doppio del lupo che vive sui nostri Appennini, che raramente supera i trentacinque chili.",
+  "start": 189.65,
+  "end": 197.08,
+  "pause_after": 0.15,
+  "score": 0.75
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 9,
+  "text": "La differenza vera era nella testa.",
+  "start": 197.23,
+  "end": 199.472,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 10,
+  "text": "Il cranio era più largo e più pesante, i denti più grossi, e i muscoli della mascella enormi.",
+  "start": 199.622,
+  "end": 206.14,
+  "pause_after": 0.15,
+  "score": 0.94
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 11,
+  "text": "Il suo morso era uno dei più potenti mai misurati in un canide: era fatto per spezzare le ossa, non solo per strappare la carne.",
+  "start": 206.29,
+  "end": 214.355,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 12,
+  "text": "Le zampe erano più corte e robuste di quelle di un lupo grigio.",
+  "start": 214.505,
+  "end": 218.059,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 13,
+  "text": "Non era un maratoneta capace di inseguire una preda per chilometri: era un lottatore, costruito per afferrare e trattenere animali molto più grandi di lui.",
+  "start": 218.209,
+  "end": 227.513,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 3,
+  "take": "it",
+  "n": 14,
+  "text": "Se il lupo grigio è un corridore, il lupo terribile era un pugile.",
+  "start": 227.663,
+  "end": 231.556,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 1,
+  "text": "E sappiamo tutto questo grazie a un luogo molto speciale: i pozzi di catrame di La Brea, nel cuore di Los Angeles.",
+  "start": 232.806,
+  "end": 239.886,
+  "pause_after": 0.15,
+  "score": 0.91
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 2,
+  "text": "Il nome stesso è curioso: in spagnolo, la brea significa il catrame.",
+  "start": 240.036,
+  "end": 245.252,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 3,
+  "text": "Da più di cent'anni i paleontologi scavano in questi pozzi neri e appiccicosi, e ne hanno estratto milioni di fossili: ossa, denti, semi, insetti, perfino pollini.",
+  "start": 245.402,
+  "end": 256.788,
+  "pause_after": 0.15,
+  "score": 0.85
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 4,
+  "text": "In alcuni punti le ossa sono così fitte che sembrano un mosaico.",
+  "start": 256.938,
+  "end": 261.277,
+  "pause_after": 0.15,
+  "score": 0.92
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 5,
+  "text": "Lì, sotto i grattacieli, sono stati trovati i resti di più di quattromila lupi terribili.",
+  "start": 261.427,
+  "end": 267.203,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 6,
+  "text": "È il mammifero più comune di tutto il sito, molto più dei cavalli, dei bisonti e perfino della tigre dai denti a sciabola.",
+  "start": 267.353,
+  "end": 274.758,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 7,
+  "text": "Ma perché così tanti predatori?",
+  "start": 274.908,
+  "end": 277.053,
+  "pause_after": 0.5,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 8,
+  "text": "La risposta è una trappola.",
+  "start": 277.553,
+  "end": 279.498,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 9,
+  "text": "Un bisonte o un cavallo restava incastrato nel catrame e cominciava a lamentarsi.",
+  "start": 279.898,
+  "end": 284.573,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 10,
+  "text": "I suoi versi attiravano i predatori, che arrivavano per un pasto facile e restavano incastrati a loro volta.",
+  "start": 284.723,
+  "end": 290.638,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 11,
+  "text": "E il fatto che i lupi terribili siano così numerosi fa pensare che arrivassero in gruppo, a branchi interi.",
+  "start": 290.788,
+  "end": 296.948,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 12,
+  "text": "Le ossa raccontano anche una vita durissima.",
+  "start": 297.098,
+  "end": 299.858,
+  "pause_after": 0.15,
+  "score": 0.71
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 13,
+  "text": "Molti crani hanno denti spezzati e consumati: segno che mangiavano le carcasse fino all'ultimo osso, e che il cibo, a volte, scarseggiava.",
+  "start": 300.008,
+  "end": 308.828,
+  "pause_after": 0.15,
+  "score": 0.95
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 14,
+  "text": "E uno studio del duemilaventitré ha trovato in molti scheletri malattie delle articolazioni, simili a quelle di alcuni cani di razza di oggi.",
+  "start": 308.978,
+  "end": 316.773,
+  "pause_after": 0.15,
+  "score": 0.96
+ },
+ {
+  "chapter": 4,
+  "take": "it",
+  "n": 15,
+  "text": "Forse un segnale che, negli ultimi millenni, i branchi erano diventati piccoli e molto imparentati tra loro.",
+  "start": 316.923,
+  "end": 323.463,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 1,
+  "text": "Cosa cacciava un branco di lupi terribili?",
+  "start": 324.713,
+  "end": 327.288,
+  "pause_after": 0.5,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 2,
+  "text": "Quasi tutto ciò che si muoveva nelle praterie: cavalli selvatici, bisonti, cammelli americani, e forse perfino i piccoli dei bradipi giganti.",
+  "start": 327.788,
+  "end": 336.973,
+  "pause_after": 0.15,
+  "score": 0.86
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 3,
+  "text": "Le analisi chimiche delle ossa mostrano che la sua dieta era fatta soprattutto di grandi erbivori, in particolare di cavalli.",
+  "start": 337.123,
+  "end": 344.283,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 4,
+  "text": "Un lupo da solo non poteva abbattere un bisonte di settecento chili.",
+  "start": 344.433,
+  "end": 348.216,
+  "pause_after": 0.15,
+  "score": 0.52
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 5,
+  "text": "Ma un branco di dieci, coordinato, sì.",
+  "start": 348.366,
+  "end": 351.271,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 6,
+  "text": "Probabilmente circondavano la preda, la stancavano, e poi la afferravano tutti insieme, alle zampe e al collo, proprio come fanno oggi i lupi grigi con gli alci.",
+  "start": 351.421,
+  "end": 361.201,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 7,
+  "text": "E non erano soli.",
+  "start": 361.351,
+  "end": 362.437,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 8,
+  "text": "Sulle stesse prede puntavano anche la tigre dai denti a sciabola, il leone americano e l'orso dal muso corto.",
+  "start": 362.837,
+  "end": 369.312,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 9,
+  "text": "Lo Smilodon era più forte nel corpo a corpo, ma cacciava da solo o in piccoli gruppi.",
+  "start": 369.462,
+  "end": 374.687,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 10,
+  "text": "I lupi terribili avevano il numero.",
+  "start": 374.837,
+  "end": 377.045,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 11,
+  "text": "Un branco poteva contare dieci, forse quindici animali, e comunicava con ululati che si sentivano a chilometri di distanza.",
+  "start": 377.195,
+  "end": 384.766,
+  "pause_after": 0.15,
+  "score": 0.87
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 12,
+  "text": "Di notte, nelle praterie della California, quel coro doveva essere uno dei suoni più inquietanti dell'Era Glaciale.",
+  "start": 384.916,
+  "end": 391.496,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 5,
+  "take": "it",
+  "n": 13,
+  "text": "Davanti a una carcassa contesa, un branco intero poteva probabilmente scacciare perfino un felino di trecento chili.",
+  "start": 391.646,
+  "end": 398.445,
+  "pause_after": 1.25,
+  "score": 0.7
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 1,
+  "text": "Per più di un secolo, tutti lo hanno considerato un parente stretto del lupo grigio.",
+  "start": 399.695,
+  "end": 404.218,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 2,
+  "text": "Lo chiamavano Canis dirus, nello stesso genere dei lupi e dei cani.",
+  "start": 404.368,
+  "end": 409.379,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 3,
+  "text": "Poi, nel duemilaventuno, un gruppo internazionale di scienziati è riuscito a leggere il suo DNA antico, estratto da ossa vecchie di decine di migliaia di anni.",
+  "start": 409.529,
+  "end": 419.179,
+  "pause_after": 0.15,
+  "score": 0.9
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 4,
+  "text": "Era un lavoro difficilissimo: il DNA antico si rompe in frammenti minuscoli, e su decine di ossa analizzate, solo poche contenevano ancora materiale utilizzabile.",
+  "start": 419.329,
+  "end": 429.249,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 5,
+  "text": "E il risultato ha sorpreso tutti.",
+  "start": 429.399,
+  "end": 431.733,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 6,
+  "text": "Il lupo terribile non era affatto un lupo.",
+  "start": 431.883,
+  "end": 434.595,
+  "pause_after": 0.7,
+  "score": 0.88
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 7,
+  "text": "La sua stirpe si era separata da quella dei lupi grigi e dei coyote circa cinque o sei milioni di anni fa, più o meno quando i nostri antenati si separavano da quelli degli scimpanzé.",
+  "start": 435.295,
+  "end": 445.125,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 8,
+  "text": "Per milioni di anni si era evoluto da solo, in America, isolato dagli altri canidi.",
+  "start": 445.275,
+  "end": 450.615,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 9,
+  "text": "E anche quando i lupi grigi arrivarono dall'Asia e vissero accanto a lui per migliaia di anni, i due non si incrociarono mai.",
+  "start": 450.765,
+  "end": 457.81,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 10,
+  "text": "I lupi grigi si incrociano facilmente con i coyote e con i cani.",
+  "start": 457.96,
+  "end": 461.628,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 11,
+  "text": "Il lupo terribile no.",
+  "start": 461.778,
+  "end": 463.307,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 12,
+  "text": "Era troppo diverso.",
+  "start": 464.007,
+  "end": 465.38,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 13,
+  "text": "Per questo gli scienziati gli hanno dato un nuovo nome: Aenocyon.",
+  "start": 466.08,
+  "end": 469.985,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 14,
+  "text": "E lo stesso studio ha suggerito un'altra sorpresa: forse non era grigio, ma aveva una pelliccia rossiccia, bruno-dorata.",
+  "start": 470.135,
+  "end": 477.605,
+  "pause_after": 0.15,
+  "score": 0.92
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 15,
+  "text": "Il lupo terribile, quindi, non era un super-lupo.",
+  "start": 477.755,
+  "end": 480.951,
+  "pause_after": 0.15,
+  "score": 0.81
+ },
+ {
+  "chapter": 6,
+  "take": "it",
+  "n": 16,
+  "text": "Era l'ultimo sopravvissuto di una famiglia antichissima.",
+  "start": 481.101,
+  "end": 484.565,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 1,
+  "text": "Ma i lupi terribili hanno mai incontrato un essere umano?",
+  "start": 485.815,
+  "end": 489.126,
+  "pause_after": 0.5,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 2,
+  "text": "Quasi certamente sì.",
+  "start": 489.626,
+  "end": 491.14,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 3,
+  "text": "I primi uomini arrivarono in America dall'Asia, attraverso il ponte di terra della Beringia, quando il livello del mare era più basso.",
+  "start": 491.54,
+  "end": 498.962,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 4,
+  "text": "Secondo alcuni studi, certe impronte umane nel Nuovo Messico hanno più di ventimila anni.",
+  "start": 499.112,
+  "end": 504.743,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 5,
+  "text": "Per migliaia di anni, quindi, uomini e lupi terribili hanno cacciato le stesse prede nelle stesse praterie: cavalli, bisonti, mammut.",
+  "start": 504.893,
+  "end": 514.083,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 6,
+  "text": "E con quegli uomini, forse, arrivò anche un altro animale: il cane.",
+  "start": 514.233,
+  "end": 518.823,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 7,
+  "text": "I resti di cani più antichi trovati in America hanno circa diecimila anni, e i loro antenati venivano dall'Eurasia.",
+  "start": 518.973,
+  "end": 525.5,
+  "pause_after": 0.15,
+  "score": 0.87
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 8,
+  "text": "Tutti i cani del mondo, dal chihuahua al pastore maremmano, discendono dal lupo grigio, addomesticato durante l'Era Glaciale.",
+  "start": 525.65,
+  "end": 533.205,
+  "pause_after": 0.15,
+  "score": 0.86
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 9,
+  "text": "Mai dal lupo terribile.",
+  "start": 533.355,
+  "end": 535.13,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 10,
+  "text": "Forse perché era troppo specializzato, troppo legato alle grandi prede.",
+  "start": 535.83,
+  "end": 539.729,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 11,
+  "text": "Il lupo grigio invece era flessibile: mangiava quasi di tutto, si adattava a tutto, e alcuni di loro impararono a vivere accanto agli accampamenti umani, nutrendosi degli avanzi.",
+  "start": 539.879,
+  "end": 550.419,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 12,
+  "text": "Da quei lupi coraggiosi sono nati i nostri cani.",
+  "start": 550.569,
+  "end": 553.46,
+  "pause_after": 0.15,
+  "score": 0.89
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 13,
+  "text": "Pensaci: il cane che dorme sul tuo divano discende da un lupo che ha fatto amicizia con l'uomo.",
+  "start": 553.61,
+  "end": 559.14,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 14,
+  "text": "Il lupo terribile non lo ha mai fatto.",
+  "start": 559.29,
+  "end": 561.427,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 7,
+  "take": "it",
+  "n": 15,
+  "text": "E forse, anche per questo, oggi non c'è più.",
+  "start": 561.577,
+  "end": 565.022,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 1,
+  "text": "Ma perché proprio Romolo e Remo?",
+  "start": 566.272,
+  "end": 568.783,
+  "pause_after": 0.5,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 2,
+  "text": "Per noi italiani il lupo è un simbolo antichissimo.",
+  "start": 569.283,
+  "end": 572.678,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 3,
+  "text": "Secondo la leggenda, i due gemelli furono abbandonati sulle rive del Tevere, e una lupa li allattò in una grotta ai piedi del Palatino, il Lupercale.",
+  "start": 572.828,
+  "end": 581.622,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 4,
+  "text": "Ancora oggi, ai Musei Capitolini, si può vedere la Lupa Capitolina, la statua di bronzo diventata il simbolo di Roma.",
+  "start": 581.772,
+  "end": 589.032,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 5,
+  "text": "E c'è una curiosità che pochi conoscono: secondo le analisi più recenti, la lupa sarebbe stata fusa nel Medioevo, e non in epoca etrusca come si è creduto per secoli.",
+  "start": 589.182,
+  "end": 598.882,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 6,
+  "text": "I due gemelli sotto di lei, invece, furono aggiunti solo nel Quattrocento.",
+  "start": 599.032,
+  "end": 603.23,
+  "pause_after": 0.15,
+  "score": 0.77
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 7,
+  "text": "Dare quei nomi a due cuccioli nati in laboratorio non è stato un caso: era il modo perfetto per raccontare una rinascita.",
+  "start": 603.38,
+  "end": 610.492,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 8,
+  "text": "Torniamo allora al laboratorio.",
+  "start": 610.642,
+  "end": 612.477,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 9,
+  "text": "L'azienda americana Colossal Biosciences ha recuperato il DNA del lupo terribile da due fossili: un dente di tredicimila anni trovato in Ohio, e un cranio di settantaduemila anni trovato in Idaho.",
+  "start": 612.877,
+  "end": 625.464,
+  "pause_after": 0.15,
+  "score": 0.87
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 10,
+  "text": "Poi gli scienziati hanno preso cellule di un lupo grigio vivo e hanno modificato il suo DNA in venti punti, in quattordici geni diversi: quelli legati alle dimensioni del corpo, alla forma del cranio, ai denti e al colore della pelliccia.",
+  "start": 625.614,
+  "end": 639.999,
+  "pause_after": 0.15,
+  "score": 0.9
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 11,
+  "text": "Gli embrioni sono stati impiantati in cani domestici, che hanno fatto da madri surrogate.",
+  "start": 640.149,
+  "end": 645.1,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 12,
+  "text": "E così, nell'ottobre del duemilaventiquattro, sono nati Romolo e Remo.",
+  "start": 645.25,
+  "end": 650.02,
+  "pause_after": 0.15,
+  "score": 0.9
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 13,
+  "text": "A gennaio del duemilaventicinque è arrivata anche una sorellina: Khaleesi, come la regina dei draghi del Trono di Spade, la serie che ha reso famosi i lupi terribili in tutto il mondo.",
+  "start": 650.17,
+  "end": 660.295,
+  "pause_after": 0.15,
+  "score": 0.97
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 14,
+  "text": "La notizia ha fatto il giro del mondo in poche ore.",
+  "start": 660.445,
+  "end": 663.495,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 15,
+  "text": "Per la prima volta, sembrava che un animale estinto da migliaia di anni fosse tornato a camminare sulla Terra.",
+  "start": 663.645,
+  "end": 669.77,
+  "pause_after": 0.15,
+  "score": 0.95
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 16,
+  "text": "Oggi vivono in una riserva recintata di circa ottocento ettari, in un luogo tenuto segreto.",
+  "start": 669.92,
+  "end": 675.53,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 17,
+  "text": "A sei mesi pesavano già più di trenta chili, e da adulti dovrebbero superare i sessanta.",
+  "start": 675.68,
+  "end": 681.285,
+  "pause_after": 0.15,
+  "score": 0.6
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 18,
+  "text": "Hanno la testa larga, le zampe massicce e la pelliccia bianca, anche se l'originale, forse, era rossiccio.",
+  "start": 681.435,
+  "end": 688.245,
+  "pause_after": 0.15,
+  "score": 0.94
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 19,
+  "text": "Somigliano moltissimo alle ricostruzioni del lupo terribile.",
+  "start": 688.395,
+  "end": 691.971,
+  "pause_after": 0.15,
+  "score": 0.86
+ },
+ {
+  "chapter": 8,
+  "take": "it",
+  "n": 20,
+  "text": "Ma prima di capire cosa sono davvero, proviamo a immaginare l'incontro con quello vero.",
+  "start": 692.121,
+  "end": 697.333,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 1,
+  "text": "Sei sulle rive di un grande fiume, in quello che oggi è l'Idaho, quindicimila anni fa.",
+  "start": 698.583,
+  "end": 703.932,
+  "pause_after": 0.15,
+  "score": 0.72
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 2,
+  "text": "Il sole è tramontato da poco e la prateria diventa grigia.",
+  "start": 704.082,
+  "end": 707.687,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 3,
+  "text": "In lontananza senti un ululato.",
+  "start": 707.837,
+  "end": 710.122,
+  "pause_after": 0.4,
+  "score": 0.8
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 4,
+  "text": "Poi un altro, più vicino.",
+  "start": 710.522,
+  "end": 712.567,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 5,
+  "text": "Quando ti volti, ne vedi uno, fermo tra l'erba alta, a trenta metri da te.",
+  "start": 712.967,
+  "end": 717.708,
+  "pause_after": 0.15,
+  "score": 0.93
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 6,
+  "text": "Poi due.",
+  "start": 717.858,
+  "end": 718.726,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 7,
+  "text": "Poi sei.",
+  "start": 719.426,
+  "end": 720.396,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 8,
+  "text": "È un branco di lupi terribili, e ti sta studiando.",
+  "start": 721.096,
+  "end": 724.291,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 9,
+  "text": "Hai pochi secondi e tre scelte.",
+  "start": 724.441,
+  "end": 726.656,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 10,
+  "text": "Scelta uno.",
+  "start": 726.806,
+  "end": 727.771,
+  "pause_after": 0.7,
+  "score": 0.35
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 11,
+  "text": "Ti volti e corri verso il fiume.",
+  "start": 728.471,
+  "end": 730.471,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 12,
+  "text": "Errore gravissimo.",
+  "start": 730.621,
+  "end": 732.061,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 13,
+  "text": "Per un lupo, qualcosa che scappa è una preda.",
+  "start": 732.761,
+  "end": 735.685,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 14,
+  "text": "La fuga accende il suo istinto di caccia, e il branco ti raggiungerebbe in pochi secondi.",
+  "start": 735.835,
+  "end": 740.858,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 15,
+  "text": "Scelta due.",
+  "start": 741.008,
+  "end": 741.988,
+  "pause_after": 0.7,
+  "score": 0.35
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 16,
+  "text": "Ti arrampichi sull'unico albero vicino.",
+  "start": 742.688,
+  "end": 744.93,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 17,
+  "text": "Può salvarti per un po': i lupi non sanno arrampicarsi.",
+  "start": 745.33,
+  "end": 748.918,
+  "pause_after": 0.15,
+  "score": 0.85
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 18,
+  "text": "Ma un branco è paziente.",
+  "start": 749.068,
+  "end": 750.655,
+  "pause_after": 0.4,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 19,
+  "text": "Possono aspettarti sotto per ore, e la notte è lunga e fredda.",
+  "start": 751.055,
+  "end": 755.523,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 20,
+  "text": "Scelta tre.",
+  "start": 755.673,
+  "end": 756.583,
+  "pause_after": 0.7,
+  "score": 0.35
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 21,
+  "text": "Resti in piedi, ti fai il più grande possibile, alzi le braccia, gridi forte e guardi il branco senza mai voltarti.",
+  "start": 757.283,
+  "end": 764.507,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 22,
+  "text": "Raccogli un bastone o una pietra.",
+  "start": 764.657,
+  "end": 766.839,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 23,
+  "text": "Osserva le orecchie e la coda: se sono alte e rigide, il lupo è sicuro di sé.",
+  "start": 766.989,
+  "end": 771.849,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 24,
+  "text": "Se il branco comincia ad allargarsi a ventaglio intorno a te, sta cercando di circondarti, ed è il momento di muoverti, senza correre.",
+  "start": 771.999,
+  "end": 780.004,
+  "pause_after": 0.15,
+  "score": 0.96
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 25,
+  "text": "E indietreggi lentamente, passo dopo passo, verso un punto dove nessuno può prenderti alle spalle: una roccia, una parete, l'acqua.",
+  "start": 780.154,
+  "end": 788.724,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 26,
+  "text": "Questa volta, a differenza dell'elefante, gridare funziona.",
+  "start": 788.874,
+  "end": 792.691,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 27,
+  "text": "I lupi cercano prede facili, e un animale che si difende, che fa rumore e non scappa, è un rischio che spesso non vale la pena correre.",
+  "start": 792.841,
+  "end": 801.056,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 28,
+  "text": "Dopo un lungo minuto, il capobranco abbassa la testa.",
+  "start": 801.206,
+  "end": 804.506,
+  "pause_after": 0.15,
+  "score": 0.83
+ },
+ {
+  "chapter": 9,
+  "take": "it",
+  "n": 29,
+  "text": "E uno dopo l'altro, i lupi spariscono nell'erba.",
+  "start": 804.656,
+  "end": 807.811,
+  "pause_after": 1.25,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 1,
+  "text": "E allora, Romolo e Remo sono davvero lupi terribili?",
+  "start": 809.061,
+  "end": 812.852,
+  "pause_after": 0.5,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 2,
+  "text": "Per Colossal, sì: li presenta come i primi animali al mondo riportati dall'estinzione.",
+  "start": 813.352,
+  "end": 818.987,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 3,
+  "text": "Ma molti scienziati non sono d'accordo.",
+  "start": 819.137,
+  "end": 821.526,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 4,
+  "text": "Il gruppo di esperti di canidi dell'Unione mondiale per la conservazione della natura ha detto chiaramente che non sono lupi terribili, ma lupi grigi geneticamente modificati.",
+  "start": 821.676,
+  "end": 831.98,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 5,
+  "text": "Venti modifiche, in un DNA fatto di miliardi di lettere.",
+  "start": 832.13,
+  "end": 836.12,
+  "pause_after": 0.15,
+  "score": 0.75
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 6,
+  "text": "Ricordi la scoperta del duemilaventuno?",
+  "start": 836.27,
+  "end": 838.353,
+  "pause_after": 0.5,
+  "score": 0.65
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 7,
+  "text": "Il lupo terribile si era separato dai lupi grigi milioni di anni fa.",
+  "start": 838.853,
+  "end": 843.115,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 8,
+  "text": "Le differenze tra le due specie sono molte di più di quelle che si possono cambiare oggi in laboratorio.",
+  "start": 843.265,
+  "end": 848.666,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 9,
+  "text": "Romolo e Remo hanno l'aspetto di un lupo terribile, ma dentro sono quasi interamente lupi grigi.",
+  "start": 848.816,
+  "end": 854.72,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 10,
+  "text": "E c'è un'altra cosa che il DNA non può restituire.",
+  "start": 854.87,
+  "end": 857.65,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 11,
+  "text": "Nessun lupo terribile ha mai insegnato loro come si caccia un cavallo, o come si vive in un branco.",
+  "start": 857.8,
+  "end": 863.373,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 12,
+  "text": "Il vero lupo terribile è scomparso circa tredicimila anni fa, insieme ai cavalli, ai cammelli e ai bradipi giganti che cacciava.",
+  "start": 863.523,
+  "end": 871.373,
+  "pause_after": 0.15,
+  "score": 0.86
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 13,
+  "text": "Gli scienziati discutono ancora sulle cause.",
+  "start": 871.523,
+  "end": 873.784,
+  "pause_after": 0.15,
+  "score": 0.68
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 14,
+  "text": "Alla fine dell'Era Glaciale il clima cambiò in fretta, le praterie si trasformarono in foreste, e in poche migliaia di anni sparirono quasi tutti i grandi erbivori del continente.",
+  "start": 873.934,
+  "end": 884.414,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 15,
+  "text": "Forse ebbero un ruolo anche i nuovi arrivati: gli esseri umani, che cacciavano le stesse prede, e i lupi grigi, più agili e meno esigenti.",
+  "start": 884.564,
+  "end": 892.832,
+  "pause_after": 0.15,
+  "score": 0.96
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 16,
+  "text": "Senza le sue grandi prede, un predatore così specializzato non poteva sopravvivere.",
+  "start": 892.982,
+  "end": 897.717,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 17,
+  "text": "Il lupo grigio, più piccolo e capace di mangiare quasi di tutto, invece ce l'ha fatta.",
+  "start": 897.867,
+  "end": 902.932,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 18,
+  "text": "E qui c'è un'ultima storia, molto più vicina a noi.",
+  "start": 903.082,
+  "end": 906.467,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 19,
+  "text": "Negli anni settanta, in Italia, i lupi erano quasi scomparsi: ne restava forse un centinaio, nascosti sull'Appennino.",
+  "start": 906.617,
+  "end": 913.687,
+  "pause_after": 0.15,
+  "score": 0.94
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 20,
+  "text": "Nessun laboratorio li ha riportati indietro.",
+  "start": 913.837,
+  "end": 916.277,
+  "pause_after": 0.15,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 21,
+  "text": "È bastato proteggerli.",
+  "start": 916.427,
+  "end": 917.801,
+  "pause_after": 0.7,
+  "score": 1.0
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 22,
+  "text": "Oggi in Italia vivono più di tremila lupi, dalle Alpi alla Calabria.",
+  "start": 918.501,
+  "end": 923.013,
+  "pause_after": 0.15,
+  "score": 0.92
+ },
+ {
+  "chapter": 10,
+  "take": "it",
+  "n": 23,
+  "text": "Forse il modo migliore per non dover mai resuscitare un animale è non lasciarlo scomparire.",
+  "start": 923.163,
+  "end": 928.52,
+  "pause_after": 1.25,
+  "score": 1.0
+ }
+]

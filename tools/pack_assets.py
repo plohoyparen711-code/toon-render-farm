@@ -58,6 +58,14 @@ def files_ep4b():
     yield from (p for p in (PUB / 'iceage' / 'ep4' / 'art').glob('st_*.jpg'))
 
 
+def files_ep5():
+    """эп.5: озвучка, музыка Scott Buckley, вся папка ep5 (3D-клипы 1440, съёмка, фото), шрифты latin-ext"""
+    yield PUB / 'iceage' / 'narration_ep5_it.wav'
+    yield from (p for p in (PUB / 'iceage' / 'music_sb').rglob('*') if p.is_file())
+    yield from (p for p in (PUB / 'iceage' / 'ep5').rglob('*') if p.is_file())
+    yield from (PUB / 'fonts').glob('*latin-ext*')
+
+
 def convert(p: Path):
     """returns (arcname, bytes) for one move frame"""
     rel = p.relative_to(PUB).as_posix()
@@ -156,7 +164,7 @@ def main():
     for part in parts:
         for old in OUT.glob(f'{part}_*.tar'): old.unlink()
         pk = Packer(part)
-        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b}.get(part, files_footage)(): pk.add_file(p)
+        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b, 'ep5': files_ep5}.get(part, files_footage)(): pk.add_file(p)
         names = pk.close(); made += names
         print(part, [f'{n.name} {n.stat().st_size // 2**20} MB' for n in names], flush=True)
     if not a.no_upload: upload(made)

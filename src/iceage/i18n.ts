@@ -1,7 +1,7 @@
 // Локализация экранных надписей и титров (EN / DE).
 import React from 'react';
 
-export type Lang = 'en' | 'de' | 'it';
+export type Lang = 'en' | 'de' | 'it' | 'pl';
 export const LangContext = React.createContext<Lang>('en');
 
 export const DE: Record<string, string> = {

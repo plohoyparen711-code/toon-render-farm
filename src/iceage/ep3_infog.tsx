@@ -8,6 +8,7 @@ import {BEAR} from './bear';
 import {CaveLionFront} from './cavelion_views';
 import {HAND, k01, pop} from './scenes';
 import {SP, Note} from './ep3_kit';
+import {LangContext} from './i18n';
 
 const INK = '#3d2416', PAPER = '#f2eadb', RED = '#a64a30', SOFT = '#c9b48d';
 const stand = (sp: Species, t: number, blinkAt = 9): QuadPose => ({dy: 0, head: 0, jaw: 0, tail: Math.sin(t * 1.4) * 3, legs: quadStand(sp), blink: t > blinkAt && t < blinkAt + 0.14});
@@ -106,11 +107,12 @@ export const Timeline: React.FC<SP & {marks: {y: number; text: string}[]; hi: nu
   const X0 = 220, X1 = 1700, Y = 560, Y0 = 50000, Y1 = 10000;
   const X = (y: number) => X0 + ((Y0 - y) / (Y0 - Y1)) * (X1 - X0);
   const g = k01(t, 0.1, 1.2, Easing.out(Easing.quad));
+  const pl = React.useContext(LangContext) === 'pl';
   return (
     <Dolly t={t} d={d} z={0.04}>
       <line x1={X0} y1={Y} x2={X0 + (X1 - X0) * g} y2={Y} stroke={INK} strokeWidth={6} strokeLinecap="round" />
-      {[50000, 40000, 30000, 20000, 10000].map((y) => <g key={y} opacity={k01(t, 0.3, 0.8)}><line x1={X(y)} y1={Y - 14} x2={X(y)} y2={Y + 14} stroke={INK} strokeWidth={4} /><Txt x={X(y)} y={Y + 64} s={34} o={0.7}>{(y / 1000).toFixed(0)}.000</Txt></g>)}
-      <Txt x={X1 + 40} y={Y + 12} s={34} a="start" o={0.7}>anni fa</Txt>
+      {[50000, 40000, 30000, 20000, 10000].map((y) => <g key={y} opacity={k01(t, 0.3, 0.8)}><line x1={X(y)} y1={Y - 14} x2={X(y)} y2={Y + 14} stroke={INK} strokeWidth={4} /><Txt x={X(y)} y={Y + 64} s={34} o={0.7}>{(y / 1000).toFixed(0)}{pl ? '\u00a0000' : '.000'}</Txt></g>)}
+      <Txt x={X1 + 40} y={Y + 12} s={34} a="start" o={0.7}>{pl ? 'lat temu' : 'anni fa'}</Txt>
       {marks.map((m, i) => {
         const s = pop(t, 0.6 + i * 0.35, 0.35); const on = i === hi;
         return s > 0 && <g key={i} transform={`translate(${X(m.y)} ${Y}) scale(${s})`}>

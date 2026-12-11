@@ -58,7 +58,9 @@ export const FONT = 'IAE Rubik';
 export const HAND = 'IAE Caveat';
 export const Fonts: React.FC = () => (
   <style>{`@font-face{font-family:'${FONT}';src:url(${staticFile('fonts/Rubik-normal-900-latin.woff2')}) format('woff2');font-weight:900}
-@font-face{font-family:'${HAND}';src:url(${staticFile('fonts/Caveat-normal-700-latin.woff2')}) format('woff2');font-weight:700}`}</style>
+@font-face{font-family:'${HAND}';src:url(${staticFile('fonts/Caveat-normal-700-latin.woff2')}) format('woff2');font-weight:700}
+@font-face{font-family:'${FONT}';src:url(${staticFile('fonts/Rubik-var-latin-ext.woff2')}) format('woff2');font-weight:300 900;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'${HAND}';src:url(${staticFile('fonts/Caveat-700-latin-ext.woff2')}) format('woff2');font-weight:700;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}`}</style>
 );
 
 /* кадрирование: масштаб s вокруг точки (cx,cy) мира → центр экрана (статично) */

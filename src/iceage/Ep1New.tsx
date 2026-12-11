@@ -7,6 +7,7 @@ import {EP1_NEW_SHOTS, isMove} from './ep1_new_shots';
 import {EpCtx} from './ep3_kit';
 import {Fonts} from './scenes';
 import {LangContext} from './i18n';
+import {loadFont as loadAnton} from '@remotion/google-fonts/Anton';
 
 type T = {chapter: number; n: number; text: string; start: number; end: number; pause_after: number};
 const TT = timings as T[];
@@ -175,6 +176,75 @@ export const Ep1PartCheck: React.FC = () => {
           <Fonts />
           <ShotAt c={c} fr={mid} />
           <div style={{position: 'absolute', left: 20, top: 20, color: '#fff', font: '900 40px sans-serif', background: '#000a', padding: '4px 14px'}}>{c.key}{c.sub >= 0 ? `/${c.sub}` : ''}</div>
+        </AbsoluteFill>
+      </EpCtx.Provider>
+    </LangContext.Provider>
+  );
+};
+/* ================= Shorts 9:16 из эпизода: заголовок сверху, кадр эпизода по центру, субтитры снизу ================= */
+export type ShortDef = {a: number; b: number; t1: string; t2: string};
+export const EP1_SHORTS: Record<string, ShortDef> = {
+  s1: {a: 0, b: 51.6, t1: '20.000 ANNI FA', t2: 'COSA TI STA GUARDANDO?'},
+  s2: {a: 169.6, b: 219.2, t1: 'LA POZZA CHE', t2: 'MANGIAVA I PREDATORI'},
+  s3: {a: 359.4, b: 417.6, t1: 'DENTI A SCIABOLA,', t2: 'MA UN MORSO DEBOLE?!'},
+};
+const chunksOf = (e: T) => {
+  const w = e.text.split(' '), out: {s: string; a: number; b: number}[] = [];
+  const groups: string[] = [];
+  const weak = /^(il|lo|la|i|gli|le|un|una|uno|e|di|a|da|in|con|su|per|che|del|della|non|si|ma|o|l'.*|un'.*)$/i;
+  let cur: string[] = [];
+  w.forEach((x) => { if (cur.length && (cur.join(' ').length + x.length > 16) && !weak.test(cur[cur.length - 1])) { groups.push(cur.join(' ')); cur = []; } cur.push(x); if (/[.,:;?!]$/.test(x)) { groups.push(cur.join(' ')); cur = []; } });
+  if (cur.length) groups.push(cur.join(' '));
+  const tot = groups.reduce((s, g) => s + g.length, 0);
+  let acc = 0;
+  groups.forEach((g) => { const a = e.start + (acc / tot) * (e.end - e.start); acc += g.length; out.push({s: g, a, b: e.start + (acc / tot) * (e.end - e.start)}); });
+  return out;
+};
+const VW = 1188, VH = VW * 9 / 16, VX = (1080 - VW) / 2, VY = 640;
+const ANTON = loadAnton().fontFamily;
+export const Ep1Short: React.FC<{id: string}> = ({id}) => {
+  const {fps, durationInFrames} = useVideoConfig();
+  const fr = useCurrentFrame();
+  const S = EP1_SHORTS[id];
+  const now = S.a + fr / fps;
+  const my = cuts.filter((c) => c.to > S.a && c.from < S.b);
+  const lines = TT.filter((e) => e.end > S.a && e.start < S.b).flatMap(chunksOf);
+  const cap = lines.find((c) => now >= c.a - 0.05 && now < c.b + 0.25);
+  const mus = MUSIC_SPANS.filter((m) => m.to > S.a && m.from < S.b)[0];
+  const fade = (f: number, inS: number, outS: number) => interpolate(f, [0, inS * fps], [0, 1], {extrapolateRight: 'clamp'}) *
+    interpolate(f, [durationInFrames - outS * fps, durationInFrames], [1, 0], {extrapolateLeft: 'clamp'});
+  const endO = interpolate(fr, [durationInFrames - 2.2 * fps, durationInFrames - 1.8 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const shots = my.map((c, i) => (
+    <Sequence key={i} from={Math.round((c.from - S.a) * fps)} durationInFrames={Math.max(1, Math.round((c.to - c.from) * fps))}>
+      <ShotView c={c} />
+    </Sequence>
+  ));
+  const sh = '0 4px 18px rgba(0,0,0,0.75)';
+  return (
+    <LangContext.Provider value="it">
+      <EpCtx.Provider value="ep1">
+        <AbsoluteFill style={{background: '#000', fontFamily: ANTON}}>
+          <Fonts />
+          {/* фон: тот же кадр, растянут на весь экран, размыт и затемнён */}
+          <div style={{position: 'absolute', left: -1167, top: -60, width: 3414, height: 2040, filter: 'blur(38px) brightness(0.42) saturate(1.15)'}}>{shots}</div>
+          <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.1) 30%, rgba(0,0,0,0.1) 70%, rgba(0,0,0,0.6) 100%)'}} />
+          <div style={{position: 'absolute', top: 300, width: '100%', textAlign: 'center', lineHeight: 1.08, textShadow: sh}}>
+            <div style={{fontSize: 92, color: '#fff'}}>{S.t1}</div>
+            <div style={{fontSize: 92, color: '#E3201B'}}>{S.t2}</div>
+          </div>
+          <div style={{position: 'absolute', left: VX, top: VY, width: VW, height: VH, overflow: 'hidden', boxShadow: '0 20px 60px rgba(0,0,0,0.7)'}}>{shots}</div>
+          {cap && <div style={{position: 'absolute', top: VY + VH + 120, left: 60, right: 60, textAlign: 'center', color: '#fff', fontSize: 78, lineHeight: 1.1, textTransform: 'uppercase', textShadow: sh}}>{cap.s}</div>}
+          <div style={{position: 'absolute', bottom: 230, width: '100%', textAlign: 'center', opacity: endO}}>
+            <span style={{background: '#E3201B', color: '#fff', fontSize: 50, padding: '8px 28px', letterSpacing: 1}}>VIDEO COMPLETO SUL CANALE</span>
+          </div>
+          <Audio src={staticFile('iceage/narration_it.wav')} trimBefore={Math.round(S.a * fps)} volume={(f) => fade(f, 0.05, 0.25)} />
+          {mus && <Audio src={staticFile(`iceage/audio/${mus.file}.wav`)} loop trimBefore={Math.round(Math.max(0, S.a - mus.from) * fps)} volume={(f) => mus.vol * fade(f, 0.8, 1.2)} />}
+          {SFX.map((s, i) => {
+            const e = TT.find((x) => `${x.chapter}.${x.n}` === s.key);
+            const at = e ? e.start - LEAD + s.at : -1;
+            if (at < S.a || at > S.b - 0.5) return null;
+            return <Sequence key={`sx${i}`} from={Math.round((at - S.a) * fps)} durationInFrames={Math.round(2 * fps)}><Audio src={staticFile(`iceage/audio/${s.file}.wav`)} volume={s.vol} /></Sequence>;
+          })}
         </AbsoluteFill>
       </EpCtx.Provider>
     </LangContext.Provider>
