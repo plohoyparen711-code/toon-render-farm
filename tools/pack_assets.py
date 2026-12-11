@@ -66,6 +66,11 @@ def files_ep5():
     yield from (PUB / 'fonts').glob('*latin-ext*')
 
 
+def files_pl():
+    """польские версии: озвучка PL (тайминги и строки идут с кодом)"""
+    yield from (p for p in (PUB / 'iceage' / 'pl').rglob('*') if p.is_file())
+
+
 def convert(p: Path):
     """returns (arcname, bytes) for one move frame"""
     rel = p.relative_to(PUB).as_posix()
@@ -164,7 +169,7 @@ def main():
     for part in parts:
         for old in OUT.glob(f'{part}_*.tar'): old.unlink()
         pk = Packer(part)
-        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b, 'ep5': files_ep5}.get(part, files_footage)(): pk.add_file(p)
+        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b, 'ep5': files_ep5, 'pl': files_pl}.get(part, files_footage)(): pk.add_file(p)
         names = pk.close(); made += names
         print(part, [f'{n.name} {n.stat().st_size // 2**20} MB' for n in names], flush=True)
     if not a.no_upload: upload(made)
