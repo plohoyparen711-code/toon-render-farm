@@ -43,9 +43,21 @@ const CH_MUSIC: [number, string, number][] = [
   [1, 'ep1_music_presence', 0.16], [2, 'ep1_music_earth', 0.14], [3, 'ep1_music_mystery', 0.15], [4, 'ep1_music_earth', 0.14],
   [5, 'ep1_music_mystery', 0.15], [6, 'ep1_music_himalaya', 0.15], [7, 'ep1_music_presence', 0.16], [8, 'ep1_music_desolation', 0.16], [9, 'ep1_music_himalaya', 0.16],
 ];
-const MUSIC_SPANS = CH_MUSIC.map(([ch, file, vol]) => {
+// 12-11: громкость по LUFS трека (голос PL ≈ -19,4 LUFS → музыка в паузах ≈ -34), под голосом ×0,35 (как в эп. 5)
+const TRACK_LUFS: Record<string, number> = {ep1_music_presence: -15.5, ep1_music_earth: -27.5, ep1_music_mystery: -15.5, ep1_music_himalaya: -23.6, ep1_music_desolation: -18.4};
+const MUSIC_TARGET = -34, DUCK = 0.35;
+const gainFor = (file: string) => Math.pow(10, (MUSIC_TARGET - (TRACK_LUFS[file] ?? -16)) / 20);
+const STEP = 0.05, DUCK_GRID: number[] = (() => {
+  const n = Math.ceil(EP1N_SEC / STEP) + 1, g = new Array(n).fill(1);
+  TT.forEach((e) => { for (let i = Math.floor((e.start - 0.1) / STEP); i <= Math.ceil((e.end + 0.2) / STEP); i++) if (i >= 0 && i < n) g[i] = DUCK; });
+  const r = Math.round(0.35 / STEP), out = g.slice();
+  for (let i = 0; i < n; i++) { let m = 1; for (let j = Math.max(0, i - r); j <= Math.min(n - 1, i + r); j++) if (g[j] < 1) m = Math.min(m, DUCK + (1 - DUCK) * (Math.abs(j - i) / r)); out[i] = m; }
+  return out;
+})();
+const duckAt = (t: number) => DUCK_GRID[Math.max(0, Math.min(DUCK_GRID.length - 1, Math.round(t / STEP)))];
+const MUSIC_SPANS = CH_MUSIC.map(([ch, file]) => {
   const [a, b] = chBounds(ch);
-  return {from: Math.max(0, a - 0.5), to: b + 1.0, file, vol};
+  return {from: Math.max(0, a - 0.5), to: b + 1.0, file, vol: gainFor(file)};
 });
 
 // тихие звуки только на действиях в кадре (время — от начала фразы)
@@ -99,7 +111,7 @@ export const Ep1NewPl: React.FC = () => {
             return (
               <Sequence key={`mus_${i}`} from={Math.round(m.from * fps)} durationInFrames={dur}>
                 <Audio src={staticFile(`iceage/audio/${m.file}.wav`)} loop
-                  volume={(fr) => m.vol * interpolate(fr, [0, fadeF], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) *
+                  volume={(fr) => m.vol * duckAt(m.from + fr / fps) * interpolate(fr, [0, fadeF], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) *
                     interpolate(fr, [Math.max(0, dur - fadeF), dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
               </Sequence>
             );

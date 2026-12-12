@@ -7,7 +7,8 @@ import {EP5_SHOTS} from './ep5_shots';
 import {Fonts} from './scenes';
 import {LangContext} from './i18n';
 import {EpCtx, ThemeCtx} from './ep3_kit';
-import {InterFonts} from './ep5_infog';
+import {InterFonts, IBgCtx, IBgTheme} from './ep5_infog';
+import {LayoutProbe} from './lint_probe';
 
 type T = {chapter: number; n: number; text: string; start: number; end: number; pause_after: number};
 const TT = timings as T[];
@@ -44,13 +45,30 @@ const CH_MUSIC: [number, string, number, number][] = [
   [1, 'Penumbra', 0.16, 0], [2, 'chronicle', 0.15, 0], [3, 'Anabasis_I', 0.16, 0], [4, 'Anabasis_I', 0.16, 280], [5, 'sbeor', 0.14, 0],
   [6, 'Penumbra', 0.15, 220], [7, 'MemoriesOfStone', 0.15, 0], [8, 'chronicle', 0.15, 120], [9, 'EyesInTheVoid', 0.15, 0], [10, 'TheGreatSea', 0.15, 0],
 ];
-const MUSIC_SPANS = CH_MUSIC.map(([ch, file, vol, off]) => {
+// 12-11 «музыка на 5-й минуте слишком громкая, голос плохо слышно»: громкость считается от громкости трека (LUFS),
+// чтобы все треки сидели одинаково: в паузах ≈ -31 LUFS, под голосом приглушаются ещё на ~9 дБ (голос ≈ -16 LUFS).
+const TRACK_LUFS: Record<string, number> = {Penumbra: -15.4, chronicle: -18.3, Anabasis_I: -20.4, sbeor: -14.8, MemoriesOfStone: -14.6, EyesInTheVoid: -14.1, TheGreatSea: -14.1};
+const MUSIC_TARGET = -31, DUCK = 0.35;
+const gainFor = (file: string) => Math.pow(10, (MUSIC_TARGET - (TRACK_LUFS[file] ?? -15)) / 20);
+// сетка 0,05 с: 1 = пауза, DUCK = говорит; плавные склоны 0,35 с
+const STEP = 0.05, DUCK_GRID: number[] = (() => {
+  const n = Math.ceil(EP5_SEC / STEP) + 1, g = new Array(n).fill(1);
+  TT.forEach((e) => { for (let i = Math.floor((e.start - 0.1) / STEP); i <= Math.ceil((e.end + 0.2) / STEP); i++) if (i >= 0 && i < n) g[i] = DUCK; });
+  const r = Math.round(0.35 / STEP), out = g.slice();
+  for (let i = 0; i < n; i++) { let m = 1; for (let j = Math.max(0, i - r); j <= Math.min(n - 1, i + r); j++) if (g[j] < 1) m = Math.min(m, DUCK + (1 - DUCK) * (Math.abs(j - i) / r)); out[i] = m; }
+  return out;
+})();
+const duckAt = (t: number) => DUCK_GRID[Math.max(0, Math.min(DUCK_GRID.length - 1, Math.round(t / STEP)))];
+const MUSIC_SPANS = CH_MUSIC.map(([ch, file, , off]) => {
   const [a, b] = chBounds(ch);
-  return {from: Math.max(0, a - 0.5), to: b + 1.0, file, vol, off};
+  return {from: Math.max(0, a - 0.5), to: b + 1.0, file, vol: gainFor(file), off};
 });
 
 // тихие звуки только на действиях в кадре
 const SFX: {key: string; at: number; file: string; vol: number}[] = [];   // звуки — после того, как встанут 3D-сцены
+
+// фон схем по главам (шаблон для следующих эпизодов): {глава: {src: стоп-кадр 3D этой главы, dim, tint}}. Эп. 5 — пусто (финал уже отрендерен).
+const CH_BG: Record<number, IBgTheme> = {};
 
 const ShotAt: React.FC<{c: Cut; fr: number}> = ({c, fr}) => {
   const {fps} = useVideoConfig();
@@ -59,9 +77,9 @@ const ShotAt: React.FC<{c: Cut; fr: number}> = ({c, fr}) => {
   const entry = EP5_SHOTS[c.key];
   const shot = !entry ? null : Array.isArray(entry) ? entry[c.sub][1] : entry;
   return (
-    <svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{position: 'absolute'}}>
+    <IBgCtx.Provider value={CH_BG[+c.key.split('.')[0]] ?? {}}><svg viewBox="0 0 1920 1080" width="100%" height="100%" style={{position: 'absolute'}}>
       {shot ? shot({t, f: f30, d: c.to - c.from}) : <rect width={1920} height={1080} fill="#400" />}
-    </svg>
+    </svg></IBgCtx.Provider>
   );
 };
 const ShotView: React.FC<{c: Cut}> = ({c}) => <ShotAt c={c} fr={useCurrentFrame()} />;
@@ -84,7 +102,7 @@ export const Ep5Lupo: React.FC = () => {
           return (
             <Sequence key={`mus_${i}`} from={Math.round(m.from * fps)} durationInFrames={dur}>
               <Audio src={staticFile(`iceage/music_sb/${m.file}.mp3`)} trimBefore={Math.round(m.off * fps)} loop
-                volume={(fr) => m.vol * interpolate(fr, [0, fadeF], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) *
+                volume={(fr) => m.vol * duckAt(m.from + fr / fps) * interpolate(fr, [0, fadeF], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) *
                   interpolate(fr, [Math.max(0, dur - fadeF), dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
             </Sequence>
           );
@@ -114,6 +132,7 @@ export const Ep5Check: React.FC = () => {
       <AbsoluteFill style={{background: '#000'}}>
         <Fonts /><InterFonts />
         <ShotAt c={c} fr={mid} />
+        <LayoutProbe tag={`${c.key}${c.sub >= 0 ? '/' + c.sub : ''}`} />
         <div style={{position: 'absolute', left: 20, top: 20, color: '#fff', font: '900 40px sans-serif', background: '#000a', padding: '4px 14px'}}>
           {c.key}{c.sub >= 0 ? `/${c.sub}` : ''}
         </div>

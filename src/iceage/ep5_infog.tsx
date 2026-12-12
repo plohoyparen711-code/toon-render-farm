@@ -11,19 +11,18 @@ import {Human, humanStand, HumanPose} from './human';
 import {SP} from './ep3_kit';
 
 /* <image> в SVG не ждёт загрузки → в рендере мигает пустая рамка. SvgImage держит кадр, пока картинка не загружена и не декодирована */
-const LOADED = new Set<string>();
+// 12-11: отдельный new Image() не гарантирует, что сам <image> уже нарисован (вкладки рендера параллельные) →
+// держим кадр до события load самого элемента; страховка 4 с, чтобы рендер не повис, если load не придёт
 export const SvgImage: React.FC<React.SVGProps<SVGImageElement> & {href: string}> = (props) => {
   const {href} = props;
-  const [handle] = React.useState(() => (LOADED.has(href) ? null : delayRender('img ' + href, {timeoutInMilliseconds: 120000})));
+  const [handle] = React.useState(() => delayRender('img ' + href, {timeoutInMilliseconds: 120000}));
+  const done = React.useRef(false);
+  const finish = React.useCallback(() => { if (!done.current) { done.current = true; continueRender(handle); } }, [handle]);
   React.useEffect(() => {
-    if (handle === null) return;
-    const im = new Image();
-    const done = () => { LOADED.add(href); continueRender(handle); };
-    im.onload = () => { im.decode().then(done, done); };
-    im.onerror = done;
-    im.src = href;
-  }, [handle, href]);
-  return <image {...props} />;
+    const tm = setTimeout(finish, 4000);
+    return () => { clearTimeout(tm); finish(); };
+  }, [href, finish]);
+  return <image {...props} onLoad={() => requestAnimationFrame(() => requestAnimationFrame(finish))} onError={finish} />;
 };
 
 export const W = '#FFFFFF', RED = '#E3201B', MUTE = 'rgba(255,255,255,0.58)', LINE = 'rgba(255,255,255,0.32)';
@@ -38,7 +37,13 @@ export const InterFonts: React.FC = () => (
 );
 
 /* подложка: кадр нашей прерии (или другой still), размыт и приглушён */
-export const IBg: React.FC<{src?: string; dim?: number}> = ({src = 'iceage/ep5/prairie_still.png', dim = 0.3}) => (
+/* фон схем по главам: эпизод кладёт в IBgCtx {src, dim, tint} для текущей главы (CH_BG в Ep*.tsx); без него — общий фон */
+export type IBgTheme = {src?: string; dim?: number; tint?: string; tintO?: number};
+export const IBgCtx = React.createContext<IBgTheme>({});
+export const IBg: React.FC<{src?: string; dim?: number}> = (props) => {
+  const ctx = React.useContext(IBgCtx);
+  const src = props.src ?? ctx.src ?? 'iceage/ep5/prairie_still.png', dim = props.dim ?? ctx.dim ?? 0.3;
+  return (
   <g>
     <defs>
       <filter id="ib-blur" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation={14} /></filter>
@@ -46,9 +51,11 @@ export const IBg: React.FC<{src?: string; dim?: number}> = ({src = 'iceage/ep5/p
     </defs>
     <rect width={1920} height={1080} fill="#0b0907" />
     <SvgImage href={staticFile(src)} x={-60} y={-40} width={2040} height={1160} preserveAspectRatio="xMidYMid slice" filter="url(#ib-blur)" opacity={dim} />
+    {ctx.tint && <rect width={1920} height={1080} fill={ctx.tint} opacity={ctx.tintO ?? 0.35} style={{mixBlendMode: 'color'}} />}
     <rect width={1920} height={1080} fill="url(#ib-vig)" />
   </g>
-);
+  );
+};
 
 export const Lab: React.FC<{x: number; y: number; s?: number; c?: string; a?: 'start' | 'middle' | 'end'; o?: number; children: React.ReactNode}> = ({x, y, s = 26, c = MUTE, a = 'start', o = 1, children}) =>
   <text x={x} y={y} fontFamily={IF} fontWeight={600} fontSize={s} fill={c} textAnchor={a} letterSpacing={s * 0.16} opacity={o}>{children}</text>;
@@ -124,8 +131,8 @@ export const SizeScale: React.FC<SP & {title: string; items: SItem[]; chip?: str
 };
 
 /* ===== поле точек: одна точка = per особей ===== */
-export const DotField: React.FC<SP & {title: string; per: number; rows: {lab: string; n: number; hi?: boolean; plus?: boolean}[]; chip?: string}> = ({t, title, per, rows, chip}) => {
-  const COLS = 25, R = 9.5, GAP = 27, y0 = 360;
+export const DotField: React.FC<SP & {title: string; per: number; rows: {lab: string; n: number; hi?: boolean; plus?: boolean}[]; chip?: string; big?: boolean}> = ({t, title, per, rows, chip, big}) => {
+  const COLS = big ? 12 : 25, R = big ? 21 : 9.5, GAP = big ? 58 : 27, y0 = big ? 330 : 360;   // big: мало точек — крупнее, на пол-экрана
   return (
     <g>
       <IBg />

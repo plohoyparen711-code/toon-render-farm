@@ -58,6 +58,20 @@ def files_ep4b():
     yield from (p for p in (PUB / 'iceage' / 'ep4' / 'art').glob('st_*.jpg'))
 
 
+def files_ep6():
+    """эп.6: озвучка, своя съёмка/ИИ-клипы и фото (3D-клипы bl/ отдельно — ep6bl)"""
+    yield PUB / 'iceage' / 'narration_ep6_it.wav'
+    for d in ('footage', 'photos'):
+        yield from (p for p in (PUB / 'iceage' / 'ep6' / d).rglob('*') if p.is_file())
+    for c in ('grizzly_cubs_grass', 'grizzly_lake'):   # съёмка эп.2, используется в эп.6 (DOC2)
+        yield PUB / 'iceage' / 'ep2' / 'footage' / f'{c}.mp4'
+
+
+def files_ep6bl():   # BL=a,b — только эти шоты, BLSKIP=a,b — все, кроме этих
+    only = [x for x in os.environ.get('BL', '').split(',') if x]; skip = os.environ.get('BLSKIP', '').split(',')
+    yield from (p for p in (PUB / 'iceage' / 'ep6' / 'bl').glob('*.mp4') if (p.stem in only if only else p.stem not in skip))
+
+
 def files_ep5():
     """эп.5: озвучка, музыка Scott Buckley, вся папка ep5 (3D-клипы 1440, съёмка, фото), шрифты latin-ext"""
     yield PUB / 'iceage' / 'narration_ep5_it.wav'
@@ -169,7 +183,7 @@ def main():
     for part in parts:
         for old in OUT.glob(f'{part}_*.tar'): old.unlink()
         pk = Packer(part)
-        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b, 'ep5': files_ep5, 'pl': files_pl}.get(part, files_footage)(): pk.add_file(p)
+        for p in {'base': files_base, 'ep1': files_ep1, 'ep4a': files_ep4a, 'ep4b': files_ep4b, 'ep5': files_ep5, 'ep6': files_ep6, 'ep6bl': files_ep6bl, 'ep6blz': files_ep6bl, 'pl': files_pl}.get(part, files_footage)(): pk.add_file(p)
         names = pk.close(); made += names
         print(part, [f'{n.name} {n.stat().st_size // 2**20} MB' for n in names], flush=True)
     if not a.no_upload: upload(made)
